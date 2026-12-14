@@ -1,6 +1,6 @@
 # P010-B · SSA Direct Deposit — Master Demo Runbook
 
-**December 14, 2026 revision · 40 minutes excluding Q&A · Fictional constituent and demonstration data.** Audience: public-sector service modernization stakeholders. The lead presenter speaks throughout, switching between caller, chat participant, representative and specialist views. No live agency/payment connectivity or transaction authority is claimed. The enhanced voice draft is not accepted/published; specialist investigation is active with no saved human findings. Source content reviewed against December 11 narrative and December 14 specialist/voice receipts; operational identifiers and private source references are intentionally excluded. No real payment, identity override, outbound send, duplicate referral or Case closure.
+**December 14, 2026 revision · 40 minutes excluding Q&A · Fictional constituent and demonstration data.** Audience: public-sector service modernization stakeholders. The lead presenter speaks throughout, switching between caller, chat participant, representative and specialist views. No live agency/payment connectivity or transaction authority is claimed. Rehearsal included Spanish and a return to English. Confirm the telephone version before presenting. The specialist investigation is active with no saved human findings. Source content reviewed against December 11 narrative and December 14 specialist/voice receipts; operational identifiers and private source references are intentionally excluded. No real payment, identity override, outbound send, duplicate referral or Case closure.
 
 [Current HTML](p010-11-presenter-40min.html) · [Collection](index.html) · [Quality](p010-q-quality.md) · [Grade](p010-g-grade.md) · [Score](p010-s-score.json) · [Improvements](p010-i-improvements.md)
 
@@ -62,9 +62,9 @@ Follow Elena's reported missing payment and unsuccessful online direct deposit c
 
 **Presenter:** Lead presenter. **Screen:** Telephone or rehearsed voice preview.
 
-**Say this:** Before Elena asks about her account, listen for how Sam handles a general question. I’ll jump in with a follow-up and ask Sam to explain the answer in simpler terms.
+**Say this:** Listen for what happens when Elena interrupts, asks for simpler wording and switches languages. Can Sam keep track of the question without making her start over?
 
-### A. 04:00–04:45 · Holiday question
+### A. 04:00–04:40 · Holiday question
 
 **Action:** Call the rehearsed number and let Sam finish the greeting. Ask a general question before mentioning Elena’s account.
 
@@ -72,25 +72,39 @@ Follow Elena's reported missing payment and unsuccessful online direct deposit c
 
 **Expected / verify:** Listen for the business day before the scheduled date. If Sam asks for personal information, skip the warm-up. Reference: [SSA FAQ KA-02531](https://www.ssa.gov/faqs/en/questions/KA-02531.html).
 
-### B. 04:45–05:05 · Interrupt once
+### B. 04:40–05:00 · Interrupt once
 
-**Action:** After Sam starts explaining, speak over the next phrase. If Sam has already finished, ask this as a follow-up.
+**Action:** As Sam starts explaining, ask the weekend question in one breath. If the answer is already complete, use it as a follow-up.
 
 > Sorry, Sam, does that apply to weekends too?
 
 **Expected / verify:** Listen for Sam to yield and apply the same rule to Saturday and Sunday. Only describe an interruption if Sam actually stopped.
 
-### C. 05:05–05:30 · Ask for simpler wording
+### C. 05:00–05:20 · Ask for simpler wording
 
 **Action:** Let Sam finish this answer. Ask for a clearer explanation without restating the question.
 
 > Could you say that a little more slowly, in simpler words?
 
-**Expected / verify:** Listen for a shorter explanation in plain language. A change in speaking speed is optional. By 05:30, move to Elena’s two concerns.
+**Expected / verify:** Listen for an everyday example, such as getting paid on Friday. Mention a change in pace only if you hear one.
 
-**Optional Spanish · Only after a successful rehearsal and if time permits before 05:30. Ask “Could you explain that in Spanish?” Then say “Thank you, Sam. Let’s continue in English.” Skip this if the call is running long.**
+### D. 05:20–05:50 · Switch to Spanish
 
-### D. 05:30–08:00 · Describe both concerns
+**Action:** Ask for the same explanation without repeating the question. If you reach 05:50 before starting, skip both language cues and go to F.
+
+> Could you explain that in Spanish?
+
+**Expected / verify:** Listen for the payment rule in Spanish. If Sam only announces a language change, wait for the explanation. If it stalls, return to English.
+
+### E. 05:50–06:10 · Return to English
+
+**Action:** Let Sam finish, then switch back. If Sam offers another example, go straight to Elena’s concerns.
+
+> Thank you, Sam. Let’s go back to English.
+
+**Expected / verify:** Listen for English. If the switch fails, use the prepared scenario and move to chat.
+
+### F. 06:10–06:45 · Describe both concerns
 
 **Action:** Return to English if needed. State both concerns together so Sam hears the complete request.
 
@@ -100,9 +114,9 @@ Follow Elena's reported missing payment and unsuccessful online direct deposit c
 
 > Thank you. My latest Social Security payment is missing. I did not receive it. I recently changed banks, and when I tried to update my direct deposit online, the website said I needed additional verification.
 
-### E. Respond only to prompts
+### G. 06:45–07:30 · Check the readback
 
-**Action:** Use the fictional identity only when prompted. Confirm an accurate readback with Yes. If incorrect, say No and repeat only what Sam requests.
+**Action:** **Listen for MAY 14, 1958.** Give the fictional name and date together when asked. If you hear March or any other mismatch, say No, wait for the prompt and repeat the correct details. Confirm only when both match.
 
 **Expected / verify:** Prompts can differ by version. Preliminary information does not verify identity.
 
@@ -118,15 +132,15 @@ Follow Elena's reported missing payment and unsuccessful online direct deposit c
 
 > No.
 
-### F. STOP · End the phone call
+### H. 07:30–08:00 · STOP · End the phone call
 
-**Action:** Once Sam acknowledges both concerns, hang up before routing. If routing starts sooner, end the call and check availability for chat. Do not wait for a voice assignment.
+**Action:** After the readback, listen for Sam’s closing announcement naming both concerns. End the call as soon as you hear it. If routing starts earlier, hang up immediately. Check that the representative is available for chat.
 
 **Expected / verify:** The call has ended. Open the portal separately.
 
 **Fallback:** If Sam stalls or misses the question, skip the remaining warm-up. State Elena’s two concerns once. If voice remains unavailable, explain the scenario and start the separate portal chat.
 
-**Transition:** You’ve heard how Elena can explain both concerns by phone. Now let’s go back to where she ran into trouble online. We’ll start a separate chat and follow that conversation into the representative’s workspace.
+**Transition:** Elena started with a general question about payment dates. Her own missing payment and the verification notice need a closer look. Let’s go back to the website, start a separate chat and follow that conversation into the representative’s workspace.
 
 ## 4. Stage 1B · Portal chat (2 min)
 
