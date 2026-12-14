@@ -3,14 +3,14 @@
   "collection_id": "P010",
   "artifact_id": "P010-S",
   "title": "SSA Direct Deposit — Numeric Presenter Quality Score",
-  "assessment_date": "2026-11-12",
+  "assessment_date": "2026-12-14",
   "source_readiness": "READY",
   "scope": "presentation-artifact-quality-only",
   "category_scores": [
     {
       "id": "source_fidelity",
       "label": "Source fidelity and evidence",
-      "earned": 24,
+      "earned": 23,
       "max": 25
     },
     {
@@ -22,7 +22,7 @@
     {
       "id": "runbook",
       "label": "Runbook completeness and presenter usefulness",
-      "earned": 13,
+      "earned": 14,
       "max": 15
     },
     {
@@ -46,14 +46,14 @@
     {
       "id": "maintainability",
       "label": "Maintainability and standards",
-      "earned": 4,
+      "earned": 5,
       "max": 5
     }
   ],
-  "earned_total": 89,
+  "earned_total": 90,
   "max_total": 100,
-  "percentage": 89,
-  "letter_grade": "B+",
+  "percentage": 90,
+  "letter_grade": "A-",
   "grade_thresholds": {
     "A+": [
       97,
@@ -116,7 +116,7 @@
     "html_js_static": "PASS",
     "browser_visual": "NOT_VERIFIED",
     "keyboard_accessibility": "NOT_VERIFIED",
-    "pages_live": "HTTP_200_VERIFIED_2026-11-12",
+    "pages_live": "PENDING_NEW_DEPLOYMENT",
     "live_integration": "PARTIAL_NOT_GRADED"
   },
   "scoring_note": "This score measures source-grounded public presenter quality, not live operational, financial, identity or agency integration acceptance.",
@@ -131,43 +131,27 @@
     "format": "per-rubric short why-and-improve bullets"
   },
   "narrative_revision": {
-    "reviewed_on": "2026-11-12",
+    "reviewed_on": "2026-12-14",
     "artifacts": [
-      "P010-1",
-      "P010-B",
-      "P010-5"
+      "P010-11",
+      "P010-12",
+      "P010-B"
     ],
-    "change": "Portal Overview and Direct Deposit navigation; two copyable ASCII citizen prompts; agent workspace features; conditional AI agents; Contact Timeline and actual chat history if stored.",
     "timings_minutes": [
-      5,
-      5,
+      2,
+      2,
       4,
-      8,
-      10,
-      4,
-      4
+      3,
+      3,
+      3,
+      3,
+      6,
+      6,
+      3,
+      2,
+      3
     ],
-    "score_change": 0,
-    "browser_validation": "NOT_VERIFIED",
-    "intent_agent": {
-      "observed": "Intent-based suggestions displayed in Copilot pane",
-      "issue_label": "SSA FAQ",
-      "agent_control": "Suggested text can be reviewed and adapted in the left-hand chat composer",
-      "case_management_agent": "creation_not_verified",
-      "reference": "owner screenshot 2026-11-12"
-    },
-    "sidebar_order": {
-      "section": 3,
-      "sequence": [
-        "Conversation and summary",
-        "Quick Replies and consult or transfer",
-        "Intent-based SSA FAQ suggestions",
-        "SSA Agent Support custom sidebar",
-        "my Social Security Assistant as last highlight"
-      ],
-      "public_facing_agent": "same configured assistant identified by owner",
-      "shared_authentication": "not asserted",
-      "score_change": 0
-    }
+    "copy_button_count": 21,
+    "browser_validation": "NOT_VERIFIED"
   }
 }

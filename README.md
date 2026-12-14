@@ -11,9 +11,9 @@ Reusable, **public presentation-only** walkthroughs created from source-reposito
 
 | Demo collection | Main presenter | Alternatives | Runbook | Artifact grade | Improve |
 | --- | --- | --- | --- | --- | --- |
-| **[P010 · SSA Direct Deposit](demos/p010-ssa-direct-deposit/)** | [P010-1 · 40 min](demos/p010-ssa-direct-deposit/p010-1-presenter-40min.html) | [P010-2 · 13 min](demos/p010-ssa-direct-deposit/p010-2-presenter-13min.html) · [P010-3 · 52 min](demos/p010-ssa-direct-deposit/p010-3-presenter-52min.html) | [P010-B](demos/p010-ssa-direct-deposit/p010-b-runbook.md) | [P010-G · B+](demos/p010-ssa-direct-deposit/p010-g-grade.md) · [P010-S · 89%](demos/p010-ssa-direct-deposit/p010-s-score.json) | [P010-I](demos/p010-ssa-direct-deposit/p010-i-improvements.md) |
+| **[P010 · SSA Direct Deposit](demos/p010-ssa-direct-deposit/)** | [P010-11 · Dec 17 · 40 min](demos/p010-ssa-direct-deposit/p010-11-presenter-40min.html) | [P010-1 · earlier 40 min](demos/p010-ssa-direct-deposit/p010-1-presenter-40min.html) · [P010-2 · 13 min](demos/p010-ssa-direct-deposit/p010-2-presenter-13min.html) · [P010-3 · 52 min](demos/p010-ssa-direct-deposit/p010-3-presenter-52min.html) | [P010-B](demos/p010-ssa-direct-deposit/p010-b-runbook.md) | [P010-G · A−](demos/p010-ssa-direct-deposit/p010-g-grade.md) · [P010-S · 90%](demos/p010-ssa-direct-deposit/p010-s-score.json) | [P010-I](demos/p010-ssa-direct-deposit/p010-i-improvements.md) |
 
-The grade measures source-grounded public presenter/runbook quality, **not** whether a live SSA, banking, chatbot or Dataverse integration is operating. The older 13- and 52-minute editions are labeled historical.
+The grade measures source-grounded public presenter/runbook quality, **not** whether a live SSA, banking, chatbot or Dataverse integration is operating. The earlier 40-, 13- and 52-minute editions are labeled historical.
 
 ## Permanent P identifier standard
 
@@ -54,7 +54,9 @@ Example: P010-B / P010-Q / P010-G / P010-S / P010-I / P010-R / P010-M. These are
 └── demos/
     └── p010-ssa-direct-deposit/
         ├── index.html                   # Collection home (P010)
-        ├── p010-1-presenter-40min.html  # P010-1 current
+        ├── p010-11-presenter-40min.html # P010-11 current
+        ├── p010-12-presenter-40min.md   # P010-12 notes
+        ├── p010-1-presenter-40min.html  # P010-1 historical
         ├── p010-2-presenter-13min.html  # P010-2 historical
         ├── p010-3-presenter-52min.html  # P010-3 historical
         ├── p010-5-presenter-40min.md    # P010-5 notes

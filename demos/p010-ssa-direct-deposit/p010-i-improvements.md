@@ -1,57 +1,39 @@
-# P010-I · SSA Direct Deposit — Improvement Plan
+# P010-I · Improvement plan
 
-**Artifact grade:** [B+](p010-g-grade.md) · **Score:** [89%](p010-s-score.json) · [Quality evidence](p010-q-quality.md) · [Master runbook](p010-b-runbook.md)
+[90% / A−](p010-g-grade.md) · [Quality](p010-q-quality.md) · [Score](p010-s-score.json)
 
-The improvements below concern **presentation quality**, not whether Dynamics, chat routing, identity verification, or banking transactions are live.
+### 1. Source fidelity and evidence — 23/25
+- **Why:** Current source reflects voice draft and specialist request; native acceptance remains open.
+- **Improve:** Reconcile actual native voice and specialist results after rehearsal.
 
-## Seven scoring criteria
+### 2. Storyline, goals and exact transitions — 19/20
+- **Why:** Twelve ordered phases, explicit transitions and six specialist substeps; timed dress rehearsal pending.
+- **Improve:** Rehearse the 40-minute sequence and adjust pace if needed.
 
-### 1. Source fidelity and evidence — 24/25
-- **Why:** The 40-minute source now includes copyable portal prompts and Timeline history; 13- and 52-minute versions retain older story details.
-- **Improve:** Reconcile the alternative scripts with today's source, or clearly keep them historical.
+### 3. Runbook completeness and presenter usefulness — 14/15
+- **Why:** Matching notes and runbook, 21 copy controls and fallbacks; historical editions differ.
+- **Improve:** Rehearse using the new notes and record timing corrections.
 
-### 2. Storyline, goals and transitions — 19/20
-- **Why:** The chat handoff, two Contact forms and seven question cues are scripted; the new Copy buttons and chat-history drill-in lack browser validation.
-- **Improve:** Rehearse the visible Intent-based suggestion, editing guidance in chat, the Copy buttons and the Contact chat-history drill-in. Keep Case creation conditional.
+### 4. Visual design, responsiveness and accessibility — 11/15
+- **Why:** Responsive styling and keyboard controls exist; mobile, keyboard and contrast not browser-verified.
+- **Improve:** Exercise controls at desktop and mobile sizes, including focus mode.
 
-### 3. Runbook completeness and presenter utility — 13/15
-- **Why:** HTML, runbook and notes now match the portal/chat and current Case storyline; historical variants remain separate.
-- **Improve:** Keep older timeboxes clearly historical and check the new portal and Timeline cues in rehearsal.
+### 5. Technical integrity, links and timebox variants — 9/10
+- **Why:** Static timing, anchor targets, IDs and JS syntax pass; browser runtime unverified.
+- **Improve:** Run clipboard, timer, navigation and print in Edge.
 
-### 4. Visual design and accessibility — 11/15
-- **Why:** Responsive styling exists, but public mobile, keyboard, focus and contrast checks were not rerun.
-- **Improve:** Test all three HTML versions on phone and desktop; fix documented usability issues.
+### 6. Public privacy and truthful capability claims — 9/10
+- **Why:** Targeted public identifier scan passes; fictional script and conditional claims are explicit.
+- **Improve:** Review published content and links independently.
 
-### 5. Technical integrity and variants — 9/10
-- **Why:** HTML scripts, timings and primary links passed static checks; complete browser navigation was not tested.
-- **Improve:** Test every Next/Previous, timer, notes and runbook link in an actual browser.
+### 7. Maintainability, manifest/registry and standards — 5/5
+- **Why:** New unique child IDs, coordinated manifests, notes and catalog.
+- **Improve:** Keep older versions historical and update metadata with each revision.
 
-### 6. Public privacy and truthful claims — 9/10
-- **Why:** Known private URLs and identifiers were removed; independent full content review remains outstanding.
-- **Improve:** Run a second public-safety review of text, metadata and outbound links before wider sharing.
+## Originating demo / workflow improvements
 
-### 7. Reusability and maintenance — 4/5
-- **Why:** P010 has a stable collection, manifest and grading system; automated consistency checks are not yet established.
-- **Improve:** Validate manifest, registry, grade, runbook and file links with one repeatable static check.
+- Rehearse actual representative receipt and the authorized specialist lifecycle; do not consume the protected presentation investigation.
 
-## Improvements by owner and artifact type
+## HTML presenter / runbook improvements
 
-**Originating demo / workflow (source-repo changes — suggestions only)**
-- **Human handoff:** Preserve the working live route and a clearly labeled fallback for showtime interruptions.
-- **Contact alert:** The SSA form visibly shows an alert; confirm underlying record sourcing only if a future demo explicitly claims synchronization.
-- **Case resolution:** Keep Case CAS-01523-T1R7X6 open and distinguish pending authorization from the older Case's Review & Resolution example.
-
-**Public presenter HTML / talk track (library changes)**
-- **Script:** Rehearse the Intent suggestion first, then the custom SSA Agent Support sidebar, ending on the public-facing my Social Security Assistant; preserve Timeline and two-form transitions.
-- **Timeboxes:** Align historical 13- and 52-minute notes with the current seven-section narrative, or label differences explicitly.
-- **QA:** Check the two copy buttons, mobile layout, keyboard controls, timers and all public runbook/notes links.
-
-These are recommendations, not approval to deploy or change source systems.
-
-## Priority for next revision
-
-- **First:** Browser/mobile accessibility testing and link verification.
-- **Next:** Refresh or retain historical labels on the 13- and 52-minute versions.
-- **Then:** Reassess [P010-Q](p010-q-quality.md), [P010-G](p010-g-grade.md), and [P010-S](p010-s-score.json) together.
-
-**Assessment basis:** November 12, 2026. Points remain **89/100 · B+** until new checks justify a documented reassessment. No live customer or banking operation is authorized.
+- Verify clipboard, timer, checkmarks, focus, keyboard, printing and mobile in a real browser.

@@ -4,10 +4,10 @@
   "slug": "ssa-direct-deposit",
   "folder": "p010-ssa-direct-deposit",
   "title": "SSA Direct Deposit",
-  "description": "Seven-section presenter journey from fictional portal alert to Dynamics representative, Contact, Case, reporting and governance.",
+  "description": "Twelve-phase voice-first December 17 constituent journey with research and specialist handoff.",
   "visibility": "public-presentation-only",
   "source_readiness": "READY",
-  "default_variant": "P010-1",
+  "default_variant": "P010-11",
   "index": "index.html",
   "runbook": {
     "id": "P010-B",
@@ -16,20 +16,30 @@
   "quality": {
     "id": "P010-Q",
     "source": "p010-q-quality.md",
-    "percentage": 89,
-    "letter": "B+",
-    "reviewed_on": "2026-11-12"
+    "percentage": 90,
+    "letter": "A-",
+    "reviewed_on": "2026-12-14"
   },
   "versions": [
     {
+      "id": "P010-11",
+      "label": "December 17 40-minute presenter",
+      "duration_minutes": 40,
+      "html": "p010-11-presenter-40min.html",
+      "notes_id": "P010-12",
+      "notes": "p010-12-presenter-40min.md",
+      "current": true,
+      "status": "current"
+    },
+    {
       "id": "P010-1",
-      "label": "40-minute current presenter",
+      "label": "Earlier 40-minute presenter",
       "duration_minutes": 40,
       "html": "p010-1-presenter-40min.html",
       "notes_id": "P010-5",
       "notes": "p010-5-presenter-40min.md",
-      "current": true,
-      "status": "current"
+      "current": false,
+      "status": "historical"
     },
     {
       "id": "P010-2",
@@ -122,6 +132,16 @@
       "id": "P010-I",
       "type": "improvement-plan",
       "path": "p010-i-improvements.md"
+    },
+    {
+      "id": "P010-11",
+      "type": "html-presenter",
+      "path": "p010-11-presenter-40min.html"
+    },
+    {
+      "id": "P010-12",
+      "type": "speaker-notes",
+      "path": "p010-12-presenter-40min.md"
     }
   ],
   "owner_approval_required_for_public_updates": true,
@@ -130,18 +150,18 @@
     "inline_javascript": "passed",
     "link_targets": "source_verified",
     "browser_visual": "not_verified",
-    "pages_live": "http_200_verified_2026-11-12"
+    "pages_live": "pending_new_deployment"
   },
   "redirects_required": false,
   "grade": {
     "id": "P010-G",
     "source": "p010-g-grade.md",
-    "letter": "B+"
+    "letter": "A-"
   },
   "score": {
     "id": "P010-S",
     "source": "p010-s-score.json",
-    "percentage": 89
+    "percentage": 90
   },
   "collection_readme": {
     "id": "P010-R",
@@ -154,51 +174,25 @@
     "format": "two concise bullets for each scoring category"
   },
   "presentation_revision": {
-    "date": "2026-11-12",
-    "portal_path": [
-      "Overview",
-      "Direct Deposit",
-      "Chat"
-    ],
-    "customer_copy_messages": 2,
-    "agent_controls": true,
-    "intent_and_case_agents": "intent_based_suggestion_observed__case_management_agent_creation_conditional",
-    "contact_timeline_chat": "show actual stored history when present",
-    "case_reference": "CAS-01523-T1R7X6",
-    "related_request": "DD-DEMO-H095-01523",
+    "date": "2026-12-14",
     "timing_minutes": [
-      5,
-      5,
+      2,
+      2,
       4,
-      8,
-      10,
-      4,
-      4
+      3,
+      3,
+      3,
+      3,
+      6,
+      6,
+      3,
+      2,
+      3
     ],
-    "question_checkpoints_per_section": true,
-    "prior_version_branch": "backup/p010-before-portal-chat-copy-2026-11-12",
-    "grade_unchanged": true,
-    "citizen_message_1": "I see a notice when logged into the mySSA portal that my direct deposit change needs additional verification. Can you explain what that means?",
-    "message_1_change": "Clarifies that the constituent noticed the verification message while logged into the fictional mySSA-style portal; common spelling typos corrected.",
     "total_minutes": 40,
-    "copy_button_count": 2,
-    "intent_suggestion": {
-      "section": 3,
-      "step": 3,
-      "issue_label": "SSA FAQ",
-      "visual_pane": "right-side Copilot",
-      "use": "representative may adapt suggested guidance in left-side conversation before sending",
-      "capture_status": "owner screenshot"
-    },
-    "custom_agent_sidebar": {
-      "section": 3,
-      "sequence": [
-        "Intent-based suggestions near end",
-        "Custom SSA Agent Support sidebar",
-        "my Social Security Assistant final highlight"
-      ],
-      "same_public_agent": "owner-confirmed designation; source-specific access not implied",
-      "case_management_agent_creation": "conditional"
-    }
+    "copy_button_count": 21,
+    "phase_count": 12,
+    "voice": "enhanced draft conditional",
+    "specialist": "existing in-progress investigation; human findings and native return unverified"
   }
 }

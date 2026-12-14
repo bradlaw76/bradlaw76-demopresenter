@@ -10,7 +10,7 @@
       "slug": "ssa-direct-deposit",
       "folder": "p010-ssa-direct-deposit",
       "url_path": "demos/p010-ssa-direct-deposit/",
-      "default_presenter": "P010-1",
+      "default_presenter": "P010-11",
       "runbook": "P010-B",
       "quality": "P010-Q",
       "grade": "P010-G",
@@ -19,13 +19,13 @@
       "readme": "P010-R",
       "manifest": "P010-M",
       "assessment": {
-        "percentage": 89,
-        "letter": "B+",
-        "reviewed_on": "2026-11-12",
+        "percentage": 90,
+        "letter": "A-",
+        "reviewed_on": "2026-12-14",
         "scope": "presentation/source artifact quality; not live integrations"
       },
       "source_readiness": "READY",
-      "publication": "GitHub Pages live; HTTP 200 verified 2026-11-12 for homepage and all P010 registered artifacts",
+      "publication": "December 14 revision; new Pages deployment requires verification",
       "artifacts": [
         {
           "id": "P010",
@@ -34,7 +34,7 @@
         },
         {
           "id": "P010-1",
-          "type": "presenter-current-40min",
+          "type": "presenter-historical-40min",
           "path": "demos/p010-ssa-direct-deposit/p010-1-presenter-40min.html"
         },
         {
@@ -49,7 +49,7 @@
         },
         {
           "id": "P010-5",
-          "type": "notes-current-40min",
+          "type": "notes-historical-40min",
           "path": "demos/p010-ssa-direct-deposit/p010-5-presenter-40min.md"
         },
         {
@@ -96,6 +96,16 @@
           "id": "P010-M",
           "type": "manifest",
           "path": "demos/p010-ssa-direct-deposit/p010-m-manifest.json"
+        },
+        {
+          "id": "P010-11",
+          "type": "presenter-current-40min",
+          "path": "demos/p010-ssa-direct-deposit/p010-11-presenter-40min.html"
+        },
+        {
+          "id": "P010-12",
+          "type": "notes-current-40min",
+          "path": "demos/p010-ssa-direct-deposit/p010-12-presenter-40min.md"
         }
       ],
       "aliases": []

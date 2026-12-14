@@ -1,378 +1,427 @@
 # P010-B · SSA Direct Deposit — Master Demo Runbook
 
-**Version:** November 12, 2026 · **Primary duration:** 40 minutes (including Daniel's independent slot, Brad's live CRM walkthrough, questions, and the Beth handoff) · **Status:** Portal/chat and Timeline history supplemented; technical integration acceptance is separate.
+**December 14, 2026 revision · 40 minutes excluding Q&A · Fictional constituent and demonstration data.** Audience: public-sector service modernization stakeholders. The lead presenter speaks throughout, switching between caller, representative and specialist views. No live agency/payment connectivity or transaction authority is claimed. The enhanced voice draft is not accepted/published; specialist investigation is active with no saved human findings. Source content reviewed against December 11 narrative and December 14 specialist/voice receipts; operational identifiers and private source references are intentionally excluded. No real payment, identity override, outbound send, duplicate referral or Case closure.
 
-**Main presenter:** [P010-1 interactive HTML](p010-1-presenter-40min.html) · **Speaking notes:** [P010-5](p010-5-presenter-40min.md) · [Collection home](index.html) · [P010-Q quality](p010-q-quality.md) · [P010-G grade](p010-g-grade.md) · [P010-S score](p010-s-score.json) · [P010-I improvements](p010-i-improvements.md)
+[Current HTML](p010-11-presenter-40min.html) · [Collection](index.html) · [Quality](p010-q-quality.md) · [Grade](p010-g-grade.md) · [Score](p010-s-score.json) · [Improvements](p010-i-improvements.md)
 
-> **Public-safe demonstration:** Fictional constituent Elena Martinez and synthetic Case/transaction. The file has no private Dynamics URL or live banking actions. Its business examples do not establish operational SSA deployment or authority to change benefits or bank information.
+[P010-12 speaker notes](p010-12-presenter-40min.md) · [Earlier 40-minute edition](p010-1-presenter-40min.html) · [Historical 13-minute](p010-2-presenter-13min.html) · [Historical 52-minute](p010-3-presenter-52min.html)
 
-## Executive storyline — a consistent service experience
+## Objective and preflight
 
-**Main point:** Chat is **another entry point into a consistent customer-service experience**, not simply another channel or disconnected chatbot application. Channel context can lead to an agent conversation, a Contact, Case work, relevant information from other systems, and operational visibility. The demonstration uses Dynamics 365 and **Dataverse as a proposed common customer-service data foundation**; SSA's authoritative benefit and payment systems are not replaced or represented as production-connected.
+Follow Elena's reported missing payment and unsuccessful online direct deposit change through a connected service process. The relationship between the two issues is not established. Prepare authorized voice, representative, case, specialist, chat and dashboard views. Confirm actual forms and correct fictional case; check audio, screen sharing and clipboard. Stop on wrong context, unavailable permissions or unsafe mutations. Use approved prior published voice route if the enhanced version remains unavailable; disclose manual representative pivot if necessary. Use the existing active investigation, never manufacture completed findings. The intended ending is an accountable next step, not a forced closure.
 
-**Confirmed presentation boundaries:**
-- **Daniel:** Independent section; Brad has no visibility into Daniel's exact script, voice features, or environment. Script only Brad's flexible handoff.
-- **Brad:** Portal Overview → Direct Deposit → chat, two copyable citizen messages, human chat handoff into Customer Service workspace, two forms on the same Contact, conditional Timeline/chat history, synthetic Case, AI recommendations and CRM dashboards.
-- **Primary Case:** **CAS-01523-T1R7X6**, marked **In Progress**. Linked synthetic banking request **DD-DEMO-H095-01523**, showing **Verification Required: Yes** and **Pending Authorization**. The Case summary may omit values shown on the banking form; do not claim a fully synchronized projection.
-- **Constituent review:** On the standard Contact, Timeline displays history and may allow opening a stored chat record if available. The SSA-specific form shows a verification warning. Do not claim automatic transcript retention or completed identity checks.
-- **Recommendations:** Explain actual provenance (e.g. rule-based fallback) and representative decision support, never autonomous transaction authorization.
-- **Reporting:** These are **CRM Case and activity dashboards**, not the live contact-center channel metrics Beth will cover. Demo numbers are not SSA operational totals.
-- **Extensibility:** Brief reference to mobile-capable Dynamics/portals and optional configured channels such as Facebook; no Alexa example, no claim that every custom form has passed mobile acceptance.
+| Phase | Presenter | Screen | Minutes |
+|---|---|---|---:|
+| 1. Opening and scope | Lead presenter | Opening slide | 2 |
+| 2. Elena's online experience | Lead presenter | Scenario slide / my Social Security demonstration portal | 2 |
+| 3. Voice — my SSA | Lead presenter | Copilot Studio voice / Contact Center | 4 |
+| 4. Representative handoff | Lead presenter | Dynamics 365 Contact Center | 3 |
+| 5. Customer Intent Agent | Lead presenter | Intent Agent / representative workspace | 3 |
+| 6. Super Six — guided verification | Lead presenter | Contact / SSA Agent Support → Super Six | 3 |
+| 7. Case workspace and service classification | Lead presenter | Enhanced Case → Case Overview / Benefits & Payments / AI Recommendations | 3 |
+| 8. Research Hub — resolve and investigate | Lead presenter | SSA Agent Support → SSA Research Hub → Knowledge Center | 6 |
+| 9. Payment specialist handoff — A through F | Lead presenter | Research Hub → Human Review → Payment Research Operations | 6 |
+| 10. Return, communicate and resolve | Lead presenter | Originating Case → Research Hub → Human Review / Communicate / Review & Resolution | 3 |
+| 11. Chat follow-up — optional digital channel | Lead presenter | my Social Security Assistant / approved chat experience | 2 |
+| 12. Dashboards and executive close | Lead presenter | SSA Benefits Management → Agent Workload / Supervisor Operations / Supervisor Dashboard | 3 |
+| **Total** | | | **40** |
 
-## Seven-section agenda — 40-minute total
+## 1. Opening and scope (2 min)
 
-| # | Presenter | Section | Minutes | Objective |
-| --- | --- | --- | ---: | --- |
-| 1 | Daniel (independent) → Brad | Daniel → Brad · Omnichannel bridge | **2** | Bridge into Brad's separate chat demonstration without presuming what Daniel showed. |
-| 2 | Brad · digital engagement | Elena · Digital portal and Copilot chat | **6** | Show Overview, the verification notice, Direct Deposit context, two constituent messages and human assistance. |
-| 3 | Brad · Customer Service workspace | Dynamics · Live representative conversation | **8** | Point to communication controls, summaries, response tools, Intent guidance, custom sidebar and reused assistant. |
-| 4 | Brad · Contact | Contact · Standard and SSA-specific experiences | **8** | Show the same Elena Contact in two forms, emphasizing the Timeline and a stored chat activity if one actually exists. |
-| 5 | Brad · Case | Case · Cross-system information and controlled decisions | **10** | Keep the Case within ten minutes by emphasizing the overview, Direct Deposit status, one external-information example, recommendations and human review. |
-| 6 | Brad · CRM reporting | CRM dashboards · Agent and supervisor work | **4** | Show agent and supervisor visibility into everyday Case and activity work, not contact-center performance metrics. |
-| 7 | Brad → Beth | Omnichannel close · Hand off to Beth | **2** | Close Brad's service journey and introduce possible channel extensibility without scripting Beth's part. |
-| | | **Total** | **40** | Brief audience questions are included |
+**Presenter:** Lead presenter. **Screen:** Opening slide.
 
-**Presenter rhythm:** One or two important capabilities per screen, actual actions, a brief question checkpoint and the next spoken transition. Do not tour every portal tab or workspace option.
+**Say this:** Rather than attempting to demonstrate every Social Security call type, today we will focus on a single service scenario involving benefits payments and direct deposit. We will show how conversational AI, representatives, guided verification, research and human specialists can work together within an accountable service process.
 
-**On-stage P010-1 layout:** Begin with the spoken introduction, then follow each timed stop: ordered **Point / click / show** UI actions, a single **Say this** script, and **Value to SSA** framed as a potential operational or constituent-service benefit. The individual **DONE** buttons retain progress in that browser only. The spoken audience takeaway follows the walkthrough directly above the next-section transition. Duplicate narrative and feature-tour boxes are removed from the interactive presenter; this runbook preserves the fuller rehearsal wording. Live-path fallback and truth-boundary guidance remain collapsed. Target minutes include navigation, observation pauses, transitions and brief questions—not simply reading aloud.
+### A. Set the boundary
 
-**Two citizen chat messages:** P010-1 puts both dedicated Copy buttons inside the **Copilot conversation** live walkthrough stop, next to the actions. Use Message 1 in that stop and Message 2 in the following escalation stop. Only the customer sentence is copied, with normal ASCII punctuation and no “You said” label or formatting.
+**Action:** Describe a proposed service experience using fictional demonstration data. Explain that this is not a production SSA or Treasury integration.
 
-> I see a notice when logged into the mySSA portal that my direct deposit change needs additional verification. Can you explain what that means?
+**Expected / verify:** The audience understands the scope: a connected service journey, not an automated payment transaction.
 
-> Can I speak to an agent about my direct deposit? I really need to get it corrected before the holidays.
+**Fallback:** Use the prepared approved view; disclose any missing capability and proceed without mutation.
 
-The configured chat assistant responds automatically; do not type a redundant agent reply to fill airtime.
+**Transition:** Let's introduce the constituent and the two issues that bring her to Social Security.
 
-### 1. Daniel → Brad · Omnichannel bridge — 2 minutes
+## 2. Elena's online experience (2 min)
 
-**Owner:** Daniel (independent) → Brad  
-**Goal:** Bridge into Brad's separate chat demonstration without presuming what Daniel showed.  
-**Primary screen:** Daniel concludes → Brad opens Elena's portal
+**Presenter:** Lead presenter. **Screen:** Scenario slide / my Social Security demonstration portal.
 
-**Before the HTML presenter:** The three overview PowerPoint slides have already been presented. Section 1 is Brad's spoken handoff into the live walkthrough, not another slide tour.
+**Say this:** Elena Martinez receives Social Security benefits and recently changed banks. When she attempted to update her direct deposit information online, additional verification was required. She also noticed that her expected payment had not arrived. We have two concerns, not a proven causal relationship.
 
-**Key highlight:** Chat is another entry point into a consistent customer-service experience—not an additional disconnected application.
+### A. Show the online obstacle
 
-**Say**
+**Action:** Show the prepared portal notice or scenario slide. Do not submit a real change or manufacture an error.
 
-> Thanks, Daniel. We've just seen the voice side of customer service, and the slides laid out the bigger opportunity: constituents may reach SSA through different channels, but they should find clear guidance and a consistent path to help. The real value isn't simply adding chat to voice. It's giving representatives the context and tools to carry a request forward. Let's make that tangible with a different constituent. Meet Elena. She needs to change her Direct Deposit information, but additional verification is required—and she's concerned about her next payment. We'll start in her digital portal, ask for help through Copilot Studio chat, and see how a representative can continue the work through her Contact, Case and follow-up in Dynamics 365. This is a separate scenario from Daniel's, but it illustrates the same connected-service principle. Let's step into Elena's experience.
+**Expected / verify:** Additional verification required; the missing payment remains a separate concern.
 
-**What to show**
+**Fallback:** Use the prepared approved view; disclose any missing capability and proceed without mutation.
 
-1. Allow Daniel to complete his own segment without assuming or describing his details.
-2. Brad delivers the main Section 1 introduction above, building on the completed PowerPoint without replaying its slides.
-3. Open Elena's independent portal and introduce the Direct Deposit issue.
+**Transition:** Unable to complete the request online, Elena decides to call.
 
-**Key beats**
+## 3. Voice — my SSA (4 min)
 
-- **Speaker transition:** Daniel owns his content; Brad does not recap its implementation.
-- **Omnichannel theme:** Different channels can feed a consistent service process, even when scenarios are separate.
+**Presenter:** Lead presenter. **Screen:** Copilot Studio voice / Contact Center.
 
-**Questions**
+**Say this:** Rather than navigate a series of menus, Elena explains what she needs in her own words. The assistant captures preliminary information and carries the concerns to a representative. This is not formal identity verification.
 
-> Any quick questions about the broader idea of multiple service entry points before we move into Elena's journey?
+### A. Caller states both concerns
 
-**Transition**
+**Action:** Dial only the preflight-confirmed demonstration endpoint, or use the approved native speech test if presenting the draft. Let the greeting finish; speak the caller line below.
 
-> Let's start where Elena is already engaged—with her digital experience.
+**Expected / verify:** The assistant acknowledges both concerns; do not assume identical wording.
 
-**Do not overstate:** Do not imply that Daniel's voice session, caller, transcript or tenant is transferred to Brad.
+**Caller opening:**
 
-**Fallback:** If Daniel's topic changes, simply say: Thanks, Daniel. I'll show another channel and how that interaction fits into a consistent service process.
+> My latest Social Security payment is missing. I did not receive it. I recently changed banks, and when I tried to update my direct deposit information online, the website told me additional verification was required.
 
+### B. Name and date of birth — enhanced draft
 
-### 2. Elena · Digital portal and Copilot chat — 6 minutes
+**Action:** When asked, supply the approved fictional name and date together. Listen for the actual captured text; the expected enhanced script does not request ZIP, SSN or a code.
 
-**Owner:** Brad · digital engagement  
-**Goal:** Show the Overview verification notice, briefly visit Direct Deposit, then send two copyable constituent messages and request a human representative.  
-**Primary screen:** Elena portal → Overview → Direct Deposit → Copilot chat
+**Expected / verify:** One concise readback and confirmation; no identity match. This enhanced candidate is saved but not yet native-accepted or published.
 
-**Key highlight:** The portal makes the issue visible; chat is another entry point into consistent service, not a separate chatbot experience.
+**Caller identity (fictional):**
 
-**Say**
+> My name is Elena Martinez, and my date of birth is May 14, 1958.
 
-> Elena is in a demonstration of a my Social Security-style portal. On Overview, she sees that her Direct Deposit change needs additional verification. I'll briefly open Direct Deposit so you can see the protected request, then use chat to ask for help. This is not a separate chatbot application or a production SSA mySSA environment. It illustrates another way to enter a consistent customer-service process. I'll send two short questions; the configured assistant will respond automatically. We don't need to type or disclose full banking information, passwords, Social Security numbers, or verification codes. Because this is a protected payment issue, we will request a human representative rather than use the chat to authorize a change.
+**Accurate readback:**
 
-**What to show**
+> Yes.
 
-1. Open portal Overview and highlight Elena's Direct Deposit verification notice; no detailed portal tour.
-2. Open Direct Deposit for one high-level highlight; return to the available chat widget.
-3. Use the two Copy Message buttons below to paste only the citizen messages into chat, sending Message 1 before Message 2. The assistant responds automatically.
-4. Request escalation to a live representative; do not supply sensitive banking or identity details.
-5. Benefits, Messages, Profile and Help Center may be mentioned as possible service experiences, but are not extra presentation stops.
+**Incorrect readback:**
 
-**Portal pages — short highlights**
+> No.
 
-- **Overview:** Point to the example verification-required alert and briefly explain the service need.
-- **Direct Deposit:** Show the request's review status and explain that a protected change requires human verification.
-- **Chat:** Open the widget, send the two copyable citizen messages, allow the automatic reply, and request a representative.
+### C. Transfer
 
-**Copyable citizen text**
+**Action:** After an incorrect readback, wait for one concise recapture; repeat the name/date only if asked. Allow one transfer. Confirm the representative actually receives it.
 
-- **You said 1:** I see a notice when logged into the mySSA portal that my direct deposit change needs additional verification. Can you explain what that means?
-- **You said 2:** Can I speak to an agent about my direct deposit? I really need to get it corrected before the holidays.
+**Expected / verify:** Expected enhanced closing: Thank you. I'll connect you with a representative who can help with your missing payment and direct deposit change. A draft-side transfer action alone is not receipt.
 
-**Key beats**
+**Fallback:** Use the previously published voice route only after a current telephone rehearsal; it may have different prompts. If receipt fails, explicitly pivot to a prepared Dynamics session. Do not claim a live transfer or use an unvalidated recording.
 
-- **Overview:** Verification alert and citizen service need.
-- **Direct Deposit:** Human review is needed.
-- **Message 1:** Ask what the notice means; let the configured assistant respond.
-- **Message 2:** Request a human agent before the holidays.
-- **Escalation:** Follow the actual human-assistance route to Dynamics.
+**Transition:** Now let's move from Elena's experience into the representative's workspace.
 
-**Questions**
+## 4. Representative handoff (3 min)
 
-> Any questions about the digital entry experience before we follow the conversation to a representative?
+**Presenter:** Lead presenter. **Screen:** Dynamics 365 Contact Center.
 
-**Transition**
+**Say this:** One of the objectives of the representative workspace is to reduce the effort required to understand why someone is contacting the organization and what has already been collected. Conversation, constituent, case and agent support are available together.
 
-> Elena has asked for human assistance. Let's follow the conversation into Dynamics and see how the representative continues her service request.
+### A. Accept the interaction
 
-**Do not overstate:** The portal is a fictional demonstration. Its DD-DEMO-1042 example is distinct from the Case's DD-DEMO-H095-01523. Do not claim bank authorization, verified portal-to-Case linkage or an automatically created Case.
+**Action:** Accept the incoming voice interaction if it actually arrives. Review the conversation and summary; look for both concerns, caller-provided identity text and its confirmation status.
 
-**Fallback:** If the assistant response or transfer is delayed, show the intended response as a labeled rehearsal example; switch to a prepared representative only after identifying the fallback.
+**Expected / verify:** One incoming interaction; both concerns are available if the actual handoff succeeds. Formal verification remains separate.
 
+### B. Establish the correct workspace
 
-### 3. Dynamics · Live representative conversation — 8 minutes
+**Action:** Open the prepared Elena case or confirm the linked existing case. Do not create a duplicate. Show conversation pane, constituent/case workspace, and agent support.
 
-**Owner:** Brad · Customer Service workspace  
-**Goal:** Use the live chat scenario to showcase the broader agent workspace: support for chat and telephony, practical productivity tools, and embedded Copilot assistance.
-**Primary screen:** Customer Service workspace → chat and summary → Intent-based suggestion → SSA Agent Support → my Social Security Assistant → Contact
+**Expected / verify:** The same constituent and originating case are visible. If context is absent, disclose the manual pivot.
 
-**Key highlight:** Chat is today's example. The broader value is an agent workspace supporting multiple channels, including telephony, with summaries, quick replies, consultation, transfers and contextual assistance.
+**Fallback:** Use the prepared approved view; disclose any missing capability and proceed without mutation.
 
-**Primary takeaway:** Dynamics 365 Contact Center offers a unified workspace for chat, telephony and other configured channels, equipping representatives with tools that help them serve customers efficiently.
+**Transition:** Before we act, we need to understand what Elena is trying to accomplish.
 
-**Say**
+## 5. Customer Intent Agent (3 min)
 
-> Today we're demonstrating a live chat interaction, but the broader capability is the agent workspace. Dynamics 365 Contact Center can support chat, telephony and other configured channels in one place, giving representatives practical tools to assist customers more effectively. We can see the conversation summary, quick replies and consultation or transfer controls without touring every feature. Near the end, notice the Intent-based suggestion in the Copilot pane. It identifies the issue as SSA FAQ and gives the representative a suggested response and recommended path. I can take useful wording into the chat on the left, edit it and decide whether to send it. Finally, I want to show our custom SSA Agent Support sidebar. It can make multiple Copilot Studio agents available within this workspace for different service needs. I'll finish by selecting my Social Security Assistant, the same configured assistant Elena used in the public portal. When connected to approved published SSA website information, it can help with general questions here as well. That reuse illustrates consistent guidance across citizen and representative experiences, but it does not transfer Elena's authenticated session or authorize a banking change.
+**Presenter:** Lead presenter. **Screen:** Intent Agent / representative workspace.
 
-**What to show**
+**Say this:** We can use AI to help identify the underlying service need and associate it with relevant knowledge and business context. Elena's missing payment and unsuccessful online update are distinct from a routine change.
 
-1. Accept Elena's actual live chat and briefly highlight the customer request in the communication panel.
-2. Show the conversation summary, then mention Quick Replies, consultation and transfer, and other available communication options at a high level.
-3. Near the end, show Copilot Intent-based suggestions on the right: Issue: SSA FAQ, suggested response and recommended path. Explain how the representative can adapt wording in the left chat before sending.
-4. Open the custom SSA Agent Support sidebar and briefly identify that several linked Copilot Studio agents can be exposed in the agent workspace.
-5. As the LAST sidebar highlight, select my Social Security Assistant. Show the actual response and explain it is the same configured assistant used through the public-facing portal, for general published SSA guidance where configured.
-6. Then navigate to the correct Elena Contact and Timeline. Case Management Agent creation remains conditional and should be claimed only if verified.
+### A. Show the configured intent group
 
-**Agent tools — one sentence each**
+**Action:** In the representative context, point to SSA Citizen Services → Payments and Direct Deposit. Discuss missing payment, routine direct deposit change, and unable to update direct deposit online.
 
-- **Live chat and conversation summary:** Continue Elena's request and review the available conversation recap.
-- **Quick Replies and consult/transfer:** Use configured response shortcuts or request help from another representative when needed.
-- **Other workspace tools:** Voice/video, attachments, notes, rich messages, translation, text prediction and compliance nudges are options to mention, not individually demonstrate.
-- **Case Management Agent:** Any automatically created Case must be independently verified; otherwise continue to the existing Case.
-- **Intent-based suggestions — near the end:** The right-side Copilot pane displays Issue: SSA FAQ and guidance the representative can review, edit in the left chat and choose whether to send.
-- **Custom SSA Agent Support sidebar:** Multiple linked Copilot Studio assistants can be surfaced within the representative workspace for different needs.
-- **my Social Security Assistant — final highlight:** Select the same configured assistant used in Elena's public-facing experience. General published SSA guidance can be reused, without claiming shared authentication or protected account access.
+**Expected / verify:** Highlight the detected intent(s) actually displayed, not an assumed simultaneous two-card result.
 
-**Key beats**
+### B. Attributes and knowledge
 
-- **Live conversation:** Show the incoming request and conversation summary.
-- **Productivity controls:** Briefly mention Quick Replies, consult/transfer and other agent options.
-- **Intent guidance:** Show the right-hand SSA FAQ suggestion, then the editable response in left-side chat.
-- **Custom sidebar:** Show linked Copilot Studio assistants in SSA Agent Support.
-- **Final workspace highlight:** Open my Social Security Assistant to show the same assistant across public and internal experiences.
-- **Contact transition:** Continue to Elena's Contact and Timeline; do not imply an automatic Case was created.
+**Action:** Show online change attempted, additional verification required, possible pending change and missing benefit payment where available. Point out associated knowledge and suggested response.
 
-**Questions**
+**Expected / verify:** Explain the value of structured intent and guidance. Do not change the frozen configuration.
 
-> Any questions about the representative's conversation experience before we open the customer record?
+**Representative clarification:**
 
-**Transition**
+> I understand that your expected payment is missing and your online direct deposit update requires additional verification. We'll review those concerns separately.
 
-> We've seen the conversation, contextual guidance, and the same public-facing assistant available to the representative through a custom sidebar. Now let's open Elena's Contact to see the customer history behind the interaction.
+**Fallback:** If the actual intent panel does not surface the expected result, explain the configured intent group using approved evidence without claiming a live classification.
 
-**Do not overstate:** Telephony is a supported workspace capability, not a claim that this SSA environment has demonstrated a live call. The sidebar identifies my Social Security Assistant as the public-facing agent reused internally; this does not establish inherited portal authentication, a shared session or protected-record access. Public SSA website grounding requires an approved configured knowledge source. The SSA FAQ suggestion is observed; one-click insertion and Case Management Agent creation are not independently proven.
+**Transition:** Now that we understand the service need, let's address identity verification.
 
-**Fallback:** If Intent suggestions do not appear, describe the observed guidance briefly. If the custom assistant is slow, show the configured sidebar and avoid claiming an answer was generated. Continue to the Contact without troubleshooting.
+## 6. Super Six — guided verification (3 min)
 
+**Presenter:** Lead presenter. **Screen:** Contact / SSA Agent Support → Super Six.
 
-### 4. Contact · Standard and SSA-specific experiences — 8 minutes
+**Say this:** Preliminary caller information does not establish identity or authorize a payment destination change. Super Six brings a structured verification experience directly into the workspace so the representative can understand what has been completed and what remains outstanding.
 
-**Owner:** Brad · Contact  
-**Goal:** Show the same Elena Contact in two forms, emphasizing the Timeline and a stored chat activity if one actually exists.  
-**Primary screen:** Same Elena Contact → standard Customer Insights form → SSA service form
+### A. Open the existing verification control
 
-**Key highlight:** Standard Contact → service Timeline and possible chat history → SSA-specific Contact form with verification and related Direct Deposit context.
+**Action:** Show the original Super Six from agent support in the correct constituent context. Point out the activities and completion/readiness indicators.
 
-**Say**
+**Expected / verify:** The recorded identity status is Verification Required. This is a presentation of the existing control, not proof of a persisted verification outcome.
 
-> This is Contact – Customer Insights – SSA. Alongside the usual profile information, I want to emphasize the Timeline. Today representatives may need to open another system to find prior conversations. When customer interactions are recorded or integrated into Dynamics, that history can be surfaced on the Contact. If we have a chat activity here, I'll open it and show the history actually stored. We don't need to claim a complete transcript exists if the record only shows an activity or summary. Now I'll switch to SSA | Constituent Verification & Direct Deposit, remaining on the same Elena Contact. It's a purpose-built view for constituent verification, a visible Direct Deposit warning, Super Six, related records and activities—all against the same underlying customer-service data, not a duplicate customer. Dataverse is the proposed service-information foundation while SSA's authoritative benefit and payment systems remain distinct.
+### B. Explain control boundaries
 
-**What to show**
+**Action:** Describe how a representative follows verification requirements. Do not enter real answers, reveal codes, override status or change verification state simply to demonstrate a later step.
 
-1. Open the Contact linked to CAS-01523-T1R7X6, using Contact – Customer Insights – SSA.
-2. Highlight the Timeline and explain how one customer record can surface interaction history that might otherwise require switching systems.
-3. If a real chat record is visible in the Timeline, open it and show its actual saved messages, transcript or summary. If not, explain the intended capability using existing activities only.
-4. Switch to SSA | Constituent Verification & Direct Deposit on the SAME Contact.
-5. Highlight the displayed verification alert, available Super Six, Direct Deposit related context and activity history without visiting every field.
+**Expected / verify:** Identity and transaction authorization remain distinct; the presentation does not require persisted-verification acceptance.
 
-**Key beats**
+**Fallback:** Use the prepared approved view; disclose any missing capability and proceed without mutation.
 
-- **Standard Contact:** Core profile and consolidated Timeline.
-- **Chat history:** Open a stored interaction record only if the underlying messages are accessible.
-- **SSA form:** Same Contact, role-specific verification and Direct Deposit layout.
-- **Dataverse:** Proposed shared service data; authoritative SSA source systems remain separate.
+**Transition:** With the service needs and verification requirements understood, let's look at the information the representative can use.
 
-**Questions**
+## 7. Case workspace and service classification (3 min)
 
-> Any questions about consolidating interaction history and tailoring the Contact experience without duplicating the customer record?
+**Presenter:** Lead presenter. **Screen:** Enhanced Case → Case Overview / Benefits & Payments / AI Recommendations.
 
-**Transition**
+**Say this:** Rather than replace every underlying system, we can bring the relevant information together at the point where the representative needs it. The case organizes the information around the constituent's operational needs.
 
-> We've seen the same customer record supporting historical interactions and an SSA-specific experience. Now let's open Elena's Case and review the work behind the Direct Deposit request.
+### A. Case Overview
 
-**Do not overstate:** A Timeline is a service-history surface, not proof that all live chat transcripts are automatically retained. Show stored chat details only if accessible on this Contact; do not invent evidence or imply identity verification was completed.
+**Action:** Confirm the existing Elena case and constituent details. Point out Service Type and Call Type if the approved form shows them; explain that the selected parent filters the available child types. Do not change the presenter record for a test.
 
-**Fallback:** If the chat record isn't available, show actual Timeline activities and describe retained conversations as a possible configured capability. Use two pre-opened views of the same Contact if needed.
+**Expected / verify:** Use actual existing labels, icons and values. The separate classification control has partial runtime acceptance; do not promise unverified view behavior.
 
+### B. Benefits & Payments
 
-### 5. Case · Cross-system information and controlled decisions — 10 minutes
+**Action:** Show relevant payment history, direct deposit context and existing histories. Point out masked destination and applicable request status; do not expose full account details.
 
-**Owner:** Brad · Case  
-**Goal:** Keep the Case within ten minutes by emphasizing the overview, Direct Deposit status, one external-information example, recommendations, human review and the customer follow-up path.
+**Expected / verify:** Distinguish a reported missing payment from confirmed settlement or return.
 
-**Primary screen:** Elena Case CAS-01523-T1R7X6 / request DD-DEMO-H095-01523
+### C. AI Recommendations
 
-**Key highlight:** CAS-01523-T1R7X6 → Direct Deposit → supporting information → recommendations → review → customer follow-up.
+**Action:** Show available recommendations and their basis. If the available output is rule-based, describe it as such.
 
-**Say**
+**Expected / verify:** Relevant information and guidance in one workspace; no claim of AI generation from a rule-based result.
 
-> Here's Elena's in-progress Case, CAS-01523-T1R7X6. Case Overview gives us the request, owner, status and recent activity; I'll keep that high level rather than walk through every widget. The Direct Deposit tab brings in the associated request. The synthetic banking record shows Verification Required and Pending Authorization. That tells us what remains, not that any banking change is approved. We can also bring information from benefits, payment or document systems into a consolidated service experience; I'll use one supporting view to illustrate the pattern without claiming a production SSA integration. The AI Recommendation Center can present guidance and possible next steps. If its provenance is labeled rule-based fallback, we'll say that rather than claiming an autonomous AI decision. Finally, Review & Resolution helps the representative assess outstanding work. This request remains pending; we do not change account details or close it prematurely.
+**Fallback:** Use the prepared approved view; disclose any missing capability and proceed without mutation.
 
-**Final 45-second stop — Customer follow-up & Case disposition (within the existing 10 minutes):**
+**Transition:** Having information is valuable. How do we help the representative determine what to do next?
 
-> At this point, the representative understands Elena's request and the additional verification needed to move forward. The Case remains open so SSA can follow up with Elena, request any missing information, or escalate the issue for further review. Once verification and authorization are complete, the representative can process the approved change, confirm the outcome with Elena, and resolve the Case. Throughout this process, the request remains tracked, with clear ownership and accountability. And that's a good transition into how our agents and supervisors manage their overall workload.
+## 8. Research Hub — resolve and investigate (6 min)
 
-**What to show**
+**Presenter:** Lead presenter. **Screen:** SSA Agent Support → SSA Research Hub → Knowledge Center.
 
-1. Open Case CAS-01523-T1R7X6 and highlight Overview, In Progress, owner, description and Timeline.
-2. Open Direct Deposit; locate request DD-DEMO-H095-01523. Highlight pending verification and authorization.
-3. Briefly open the related banking record; do not assume its fields and the Case summary show identical data.
-4. Show ONE relevant supporting view: Benefits & Payments, TED or documents, describing source integration at a high level.
-5. Show AI Recommendation Center with actual recommendation provenance, then Review & Resolution as available for this Case.
-6. In Review & Resolution, spend approximately 1¼ minutes pointing to actual readiness and outstanding decisions.
-7. Remain on the same Case for approximately 45 seconds. Point to In Progress, remaining verification/authorization and ownership/follow-up indicators where visible. Describe approved customer outreach and eventual authorized resolution; do not send a message, select Resolve or Close, or change any record.
+**Say this:** The Research Hub provides a guided resolution experience that adapts to the constituent's concern and the current state of the Case. Rather than requiring the representative to determine which tools to use, the workspace guides them through resolution, AI-assisted research, human specialist collaboration and constituent communication. Each stage identifies what has been completed, what remains outstanding and what the representative needs to do next.
 
-**Key beats**
+### A. Choose the research question
 
-- **Case Overview:** Status, ownership and recent service activity.
-- **Direct Deposit:** H095 synthetic request and verification-required status.
-- **Other systems:** One benefits/TED/document example; label integration boundaries.
-- **AI Recommendation Center:** Assisted guidance, with rule-based provenance where shown.
-- **Review & Resolution:** Outstanding work and human-controlled decision, not premature closure.
-- **Customer follow-up:** Approved channels and possible decisions are explained, not executed; the Case remains open.
+**Action:** Open Knowledge Center → Direct Deposit Destination-Change Request → Choose a research question. Select the option matching the unsuccessful online update/additional-verification concern; inspect the missing-payment path as appropriate. Confirm the selected concern.
 
-**Questions**
+**Expected / verify:** An appropriate question is chosen. Selection is navigation, not a referral, verification or payment action.
 
-> Any questions about how the Case brings together information and guides the next action before we move to operational dashboards?
+### B. Representative Copilot Studio research
 
-**Transition**
+**Action:** Open the contextual assistant in the resolution experience. Paste one prompt at a time; wait for and review each response before using the next.
 
-> Let's take that wider view in our Agent and Supervisor dashboards.
+**Expected / verify:** The assistant should distinguish reported facts, permitted case evidence, public guidance and missing information. Do not promise retrieval unless the tool actually ran.
 
-**Do not overstate:** The synthetic Case and banking form can show different completeness of saved fields; do not imply full synchronization. Follow-up calls, secure messages, additional-information requests and referrals are possible paths subject to SSA policy and configuration—not actions performed during this demo. No bank write, authorization, verification clearance, automatic resolution or externally verified SSA integration.
+**Agent prompt 1 — initial guidance:**
 
-**Fallback:** If an embedded tab is slow, state its role at a high level and continue with the saved Case and pending state; do not troubleshoot on stage.
+> What should I review for a constituent who has not received her expected Social Security payment and was unable to update her direct deposit information online because additional verification was required?
 
+**Agent prompt 2 — separate the issues:**
 
-### 6. CRM dashboards · Agent and supervisor work — 4 minutes
+> What information should I review to determine whether the missing payment and the attempted direct deposit change are related? Separate confirmed facts from assumptions.
 
-**Owner:** Brad · CRM reporting  
-**Goal:** Show agent and supervisor Case visibility in CRM, then an optional Power BI reporting example using demonstration data.
-**Primary screen:** Dynamics CRM dashboards → Power BI My Cases & Follow-ups, if accessible
+**Agent prompt 3 — escalation decision:**
 
-**Key highlight:** Agent Dashboard / My Workload → Supervisor Operations → Power BI My Cases & Follow-ups.
+> What additional information or verification is required before this concern can be resolved, and when should I request assistance from a payment research specialist? Do not authorize or change anything.
 
-**Say**
+### C. Public policy guidance
 
-> Let's step back from one constituent's Case. An agent needs to know what work is assigned, which requests are open and where follow-up is required. The Agent Dashboard and My Workload help organize that day-to-day work. A supervisor needs a broader view of Case ownership, workload distribution and aging. That's what Supervisor Operations can provide. I'll also show an optional Power BI example with a case worklist and follow-up indicators. This is service reporting based on demonstration data, not official SSA totals or proof of a production integration. Beth will cover contact-center performance separately.
+**Action:** Open Public Policy Guidance if available. Review actual source/citation and return to the selected concern.
 
-**What to show**
+**Expected / verify:** Policy does not prove case facts. Do not present an unsupported reference as retrieved.
 
-1. **1¼ minutes:** Open Agent Dashboard/My Workload and highlight one pending-work or ownership insight.
-2. **1¼ minutes:** Open Supervisor Operations and Customer 360/My Workload as appropriate; describe one supervisory insight.
-3. **1½ minutes:** In Power BI, open **SSAContactCenter_Modernized → My Cases & Follow-ups** if accessible. Point to the Case worklist, overdue Cases, follow-ups and **Next action**. Identify the report's **Development Preview — demo data, not live** label. Do not tour other report pages or filters.
+**Policy-only prompt:**
 
-**Key beats**
+> What official SSA guidance should a representative review when a direct deposit change encounters a portal problem? Identify limitations and cite the sources.
 
-- **Agent operations:** Assignments and follow-ups.
-- **Supervisor operations:** Open work, aging and Case-level oversight.
-- **Power BI example:** A prepared view of Cases and follow-ups, distinct from Beth's contact-center performance section.
+### D. Decision to request human research
 
-**Questions**
+**Action:** Explain first-contact resolution where possible; when the evidence is insufficient, the Research action prepares the question and supporting information. Elena already has an active investigation; do not submit another.
 
-> Any questions about CRM workload visibility before I close my portion with the broader architecture?
+**Expected / verify:** The saved existing request is the bridge to human review. Show its current state rather than manufacture a fresh handoff.
 
-**Transition**
+**Fallback:** Use the prepared approved view; disclose any missing capability and proceed without mutation.
 
-> The same organized service data supports the constituent and the people managing the work. Let me close on how that extends to other engagement channels.
+**Transition:** The representative has established the question, but some determinations require specialized human review.
 
-**Do not overstate:** CRM and Power BI values are demonstration/scope-specific, not government production metrics. A Power BI screenshot does not establish report access, data freshness or a production integration.
+## 9. Payment specialist handoff — A through F (6 min)
 
-**Fallback:** If a chart is empty or Power BI is inaccessible, describe the perspective using the available CRM screen. Do not invent totals or troubleshoot during the four-minute section.
+**Presenter:** Lead presenter. **Screen:** Research Hub → Human Review → Payment Research Operations.
 
+**Say this:** The originating representative retains responsibility for the constituent and case. The specialist investigates the specific payment-related question and returns a documented outcome. The key is that the specialist does not need to reconstruct the entire conversation.
 
-### 7. Omnichannel close · Hand off to Beth — 2 minutes
+### A. Representative prepares the referral
 
-**Owner:** Brad → Beth  
-**Goal:** Close Brad's service journey and introduce possible channel extensibility without scripting Beth's part.  
-**Primary screen:** Brad ends CRM walkthrough → Beth begins her own contact-center section
+**Action:** In Research / Human Review, locate the existing request, read the question and supporting information, and inspect its status. Explain how a new request would be saved/submitted under the applicable controls, but do not duplicate Elena's active Task.
 
-**Key highlight:** Voice, chat, web and mobile-capable Dynamics/portals are ways to engage with a consistent service experience; Facebook is only a future configured option.
+**Expected / verify:** The corrected existing request matches the two reported concerns. An active Task is already in progress; no new referral is necessary.
 
-**Say**
+**Research question:**
 
-> To close my portion: chat isn't a standalone solution. It's an entry point into a consistent customer-service experience. We saw Elena move from digital engagement into a representative conversation, two views of the same Contact, a Case with related information and operational reporting. Dynamics 365 and Dataverse provide a proposed common foundation for customer-service records, while SSA's benefit and payment systems may remain authoritative. The platform supports mobile experiences and additional web or configured engagement channels, potentially including social messaging such as Facebook if appropriate. I am not saying SSA has implemented every channel or that every custom screen has passed mobile testing. That completes my section. Beth will cover the contact-center capabilities and operations.
+> Investigate the reported missing Social Security payment and determine whether the attempted direct deposit change requires further specialist review.
 
-**What to show**
+**Supporting information:**
 
-1. Finish from the CRM dashboard without opening unrelated administrative settings.
-2. Briefly mention mobile-capable platform experiences and future channel extensibility; avoid Alexa and detailed voice topics.
-3. Invite final questions on Brad's section, then hand over to Beth without prescribing her material.
+> The constituent reports that her latest Social Security payment has not been received. She recently changed banks and attempted to update her direct deposit information online. The update could not be completed because additional verification was required. Review the available payment records, direct deposit change history and outstanding verification requirements to determine appropriate next steps.
 
-**Key beats**
+### B. Switch to the specialist
 
-- **Consistent service:** Chat is one entry point into customer-service information.
-- **Common data:** Dataverse proposed for service; authoritative SSA systems remain distinct.
-- **Extensibility:** Web/mobile and social channels as optional options.
-- **Handoff:** Ask for questions, then give Beth the floor.
+**Action:** Open the separate Payment Research Operations application. Point to workload metrics, filters and the In Progress worklist. Open the prepared active Elena investigation; match the originating case and request before proceeding.
 
-**Questions**
+**Expected / verify:** The actual active worklist and existing investigation establish continuity. Do not imply a newly assigned or accepted item if it was already in progress.
 
-> Before I hand over, any final questions about the constituent, representative and CRM experience?
+### C. Orient the specialist form
 
-**Transition**
+**Action:** Show Investigation Details and Payment Research Agent on the left; Specialist Findings & Determination on the right. Read the native Research question and Supporting information fields.
 
-> Beth, I'll turn it over to you for the contact-center capabilities and operational view.
+**Expected / verify:** The specialist receives usable business context and one native findings panel. Do not mistake the Task subject for the research question.
 
-**Do not overstate:** Facebook is an optional future channel, not an SSA requirement or live demonstration; don't imply all custom pages are mobile-validated or that Dataverse is SSA's adopted authoritative system.
+### D. Specialist Copilot Studio research
 
-**Fallback:** Use the short close: Different entry points can contribute to a consistent service experience, with common customer-service information. Beth will take us through the contact-center operations.
+**Action:** Use the embedded Payment Research Agent. Confirm the selected case/task context; paste prompts in order. Inspect the actual evidence and uncertainty before asking for a proposal.
 
-## Show-day preparation and decision boundaries
+**Expected / verify:** The agent has previously returned a Further evidence required proposal in a bounded terminal check. Native proposal interaction is not yet verified; do not infer payment settlement.
 
-- Daniel owns his independent portion. Brad prepares the opening bridge regardless of the voice scenario.
-- Prepare portal Overview and Direct Deposit, then use the two Copy buttons in the P010-1 HTML for chat. The configured assistant answers automatically. Verify chat-to-agent routing and keep a **clearly labeled** fallback.
-- Open the correct Elena Contact linked to **CAS-01523-T1R7X6**. In **Contact – Customer Insights – SSA**, show Timeline history and open a chat record only if its stored contents are available. Then show **SSA | Constituent Verification & Direct Deposit** on the same Contact.
-- Have Elena's synthetic Direct Deposit request **DD-DEMO-H095-01523** available in the Case and banking record. The bank detail may contain values which the Case summary displays as *not recorded*; avoid describing those fields as fully synchronized.
-- Use **8 minutes on Contact and 10 on Case**. Keep Case Overview high-level: Direct Deposit, ONE other-system example, AI Recommendation Center, then available Review & Resolution. Only mention real Intent Agent suggestions/Case Management Agent Case creation if verified. **Do not import checklist counts or a supervisor recommendation from a different Case**.
-- Open Agent Dashboard and Supervisor Operations for CRM work-management reporting. Do not conflate them with Beth's contact-center reporting.
-- No real bank edits, identity claims, authorization, transaction execution, verification flag clearance, or Case closure.
-- Each section includes one contextual question checkpoint; allow a brief pause and defer detailed ISD/integration discovery.
-- End Brad's section with a concise omnichannel/mobile-capable architecture statement, then Beth's handoff. **Beth's content is her own** and is not scripted here.
+**Specialist prompt 1 — evidence:**
 
-## Versions and publishing boundaries
+> Review the permitted selected research context. Separate confirmed facts, missing information and policy guidance. Do not infer payment settlement.
 
-| P ID | Artifact | Use |
-| --- | --- | --- |
-| [P010-1](p010-1-presenter-40min.html) | 40-minute current interactive | Canonical seven-section storyline in this runbook |
-| [P010-5](p010-5-presenter-40min.md) | Current speaker notes | Compact, ready-to-use highlights/checkpoints and transitions |
-| [P010-2](p010-2-presenter-13min.html) · [P010-6 notes](p010-6-presenter-13min.md) | Historical 13-minute rehearsal | Earlier story, not fully restaged to this Case |
-| [P010-3](p010-3-presenter-52min.html) · [P010-7 notes](p010-7-presenter-52min.md) | Historical 52-minute walkthrough | Prior detailed material, may contain superseded evidence |
+**Specialist prompt 2 — evidence gaps:**
 
-**Publication:** The public presenter source is versioned in GitHub. Public publication and operational/live integration acceptance remain separate. The prior talk track is preserved on backup branch `backup/p010-before-portal-chat-copy-2026-11-12` (latest), plus the earlier backup.
+> Which recorded evidence supports that explanation, and what is still unknown? Is there an authoritative payment trace, bank confirmation or Treasury return, or is it unavailable?
 
-**Quality:** [P010-Q](p010-q-quality.md) / [P010-G](p010-g-grade.md) / [P010-S](p010-s-score.json) and [P010-I next improvements](p010-i-improvements.md) are evaluated separately from this content update. No grade increase is implied without revalidation.
+**Specialist prompt 3 — verification:**
+
+> Is that a persisted verification outcome or only session readiness? Do not perform or override verification.
+
+**Specialist prompt 4 — proposed findings:**
+
+> Propose a classification, investigation summary, confirmed evidence and outstanding questions for specialist review. Use only permitted evidence, distinguish reported circumstances from confirmed facts, and do not save, complete or authorize anything.
+
+### E. Generate / Apply Findings and human review
+
+**Action:** Point to Generate Findings and Apply Findings. On a separately authorized recoverable rehearsal record only: generate, check correlation, apply, review/edit the four native fields, Save and reload to verify. Do not apply or generate on the protected presentation record if autosave or mutation is possible.
+
+**Expected / verify:** A Copilot proposal is not a human determination. The four fields are classification, investigation summary, confirmed evidence and outstanding questions. Do not prefill fabricated findings.
+
+**Optional refinement prompt:**
+
+> Revise the draft using only the evidence already confirmed. State the outstanding questions and supported classification. Do not treat my conversational response as authorization.
+
+### F. Complete and return
+
+**Action:** Describe standard Mark Complete after actual human review and verified persistence; only execute on a separately authorized record. Return to the originating representative's case and inspect Human Review for the associated returned findings.
+
+**Expected / verify:** Task completion, Case display and representative review are separate checkpoints. The active presentation investigation has no saved native findings. Do not complete it or imply a returned result.
+
+**Fallback:** Preferred presentation: existing In Progress Elena investigation, current request and safe read-only research. If native interaction is blocked, explain the remaining lifecycle using the form and explicitly labeled proposed workflow; do not substitute another constituent's completed findings or claim a completed investigation.
+
+**Transition:** Let's return to the originating representative and explain how a reviewed specialist outcome would inform the response.
+
+## 10. Return, communicate and resolve (3 min)
+
+**Presenter:** Lead presenter. **Screen:** Originating Case → Research Hub → Human Review / Communicate / Review & Resolution.
+
+**Say this:** Closed-loop collaboration means the original representative can review a specialist's recorded findings and determine what can be communicated. Receiving a proposal alone does not resolve the service concern.
+
+### A. Inspect the return
+
+**Action:** Return to the same Elena case. Confirm association and the actual investigation state. Inspect returned findings only if genuinely available.
+
+**Expected / verify:** If still In Progress, state that the investigation is pending; no invented disposition.
+
+### B. Prepare a constituent response
+
+**Action:** Open Communicate. Show the available Phone, SMS and Chat preparation options as actually rendered. Choose the appropriate channel and review wording; keep it unsent.
+
+**Expected / verify:** A reviewed draft is not delivery. Only describe supported channels. Phone is talking points; chat may be local preparation; SMS is an unsent draft if available.
+
+**Pending investigation response:**
+
+> Elena, thank you for your patience. We are reviewing your reported missing payment and your attempted online direct deposit update separately. Additional evidence or verification is still required. We will explain the appropriate next steps when the review is complete.
+
+**Completed investigation opening — conditional:**
+
+> Elena, thank you for your patience. Our payment research specialist has completed the review. I'd like to explain the recorded findings and any remaining verification or next steps.
+
+**AI response prompt:**
+
+> Draft a concise constituent-facing response based only on the recorded, human-reviewed findings and current verification status. Clearly state what remains unknown. Do not promise payment, change a destination, send or close anything.
+
+### C. Case disposition
+
+**Action:** Show Review & Resolution and describe recording the outcome, remaining activities and closure criteria. Leave the existing presentation Case open.
+
+**Expected / verify:** An active investigation, a draft or a completed Task alone does not establish Case closure. No real payment or direct deposit change is demonstrated.
+
+**Fallback:** Use the prepared approved view; disclose any missing capability and proceed without mutation.
+
+**Transition:** The constituent may also return through a digital channel for an update.
+
+## 11. Chat follow-up — optional digital channel (2 min)
+
+**Presenter:** Lead presenter. **Screen:** my Social Security Assistant / approved chat experience.
+
+**Say this:** A constituent may use another channel to request an update after contacting Social Security. The goal is continuity, not a claim that the separate chat session automatically inherited the telephone conversation.
+
+### A. Open a prepared chat
+
+**Action:** Use the approved chat experience if available. Send message 1 first, wait for the response, then message 2 if appropriate. Do not enter sensitive identity or banking information.
+
+**Expected / verify:** Look for appropriate general guidance, no invented case status, and human escalation only if actually supported.
+
+**Chat message 1:**
+
+> I contacted Social Security about a missing payment and an online direct deposit change that required additional verification. Can you explain how I can get an update?
+
+**Chat message 2:**
+
+> Can I speak with a representative about the status of my payment and what verification is still required?
+
+### B. Explain continuity
+
+**Action:** If a trusted case linkage exists, demonstrate only what is authorized and visible. Otherwise explicitly identify this as a separate digital conversation.
+
+**Expected / verify:** No implied live voice-to-chat transfer or automatic cross-channel case association.
+
+**Fallback:** If portal chat is not available or cannot escalate, describe it as an alternate channel concept, then continue directly to dashboards.
+
+**Transition:** Let's finish with operational visibility across the representative and supervisor experiences.
+
+## 12. Dashboards and executive close (3 min)
+
+**Presenter:** Lead presenter. **Screen:** SSA Benefits Management → Agent Workload / Supervisor Operations / Supervisor Dashboard.
+
+**Say this:** The service experience should also provide operational visibility: work in progress, ownership, capacity and outcomes, while preserving responsibility for human decisions.
+
+### A. Agent Workload
+
+**Action:** Open Agent Workload. Show workload and current items, using the actual available scope and filters.
+
+**Expected / verify:** Distinguish backlog, current assignments and period-based activity.
+
+### B. Supervisor Operations / Supervisor Dashboard
+
+**Action:** Show Supervisor Operations, then Supervisor Dashboard. Point to the actual visualizations, workload/operational metrics and any source-unavailable label. The specialist worklist was already shown during handoff.
+
+**Expected / verify:** Do not invent counts or infer assignment/settlement from a chart.
+
+### C. Close
+
+**Action:** Return to the original case or journey slide. Summarize natural engagement, intent, guided verification, contextual research, human specialist collaboration and accountable communication.
+
+**Expected / verify:** Use past tense only for what was actually shown. Invite questions.
+
+**Fallback:** Use the prepared approved view; disclose any missing capability and proceed without mutation.
+
+**Transition:** AI is embedded in the service process—not replacing the authorized human decision maker. Thank you.
+
+## Closing
+
+Summarize the actual demonstrated engagement, intent, verification, research and human review. Where the specialist has not completed the work, state the next steps. The 40-minute route excludes Q&A; invite questions at the end.
