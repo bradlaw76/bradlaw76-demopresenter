@@ -58,19 +58,45 @@
 
 **Presenter:** Lead presenter. **Screen:** Telephone or rehearsed voice preview.
 
-**Say this:** Elena has two questions. Listen for how Sam handles both in one conversation. We’ll end the call here and use a separate chat to show the handoff.
+**Say this:** Before Elena asks about her account, listen for how Sam handles a general question. I’ll jump in with a follow-up and ask Sam to explain the answer in simpler terms.
 
-### A. Describe both concerns
+### A. 04:00–04:45 · Holiday question
 
-**Action:** Call the rehearsed demonstration number. Let Sam finish the greeting, then speak as Elena.
+**Action:** Call the rehearsed number and let Sam finish the greeting. Ask a general question before mentioning Elena’s account.
+
+> With the holidays coming up, what happens if my Social Security payment is scheduled for a federal holiday?
+
+**Expected / verify:** Listen for the business day before the scheduled date. If Sam asks for personal information, skip the warm-up. Reference: [SSA FAQ KA-02531](https://www.ssa.gov/faqs/en/questions/KA-02531.html).
+
+### B. 04:45–05:05 · Interrupt once
+
+**Action:** After Sam starts explaining, speak over the next phrase. If Sam has already finished, ask this as a follow-up.
+
+> Sorry, Sam, does that apply to weekends too?
+
+**Expected / verify:** Listen for Sam to yield and apply the same rule to Saturday and Sunday. Only describe an interruption if Sam actually stopped.
+
+### C. 05:05–05:30 · Ask for simpler wording
+
+**Action:** Let Sam finish this answer. Ask for a clearer explanation without restating the question.
+
+> Could you say that a little more slowly, in simpler words?
+
+**Expected / verify:** Listen for a shorter explanation in plain language. A change in speaking speed is optional. By 05:30, move to Elena’s two concerns.
+
+**Optional Spanish · Only after a successful rehearsal and if time permits before 05:30. Ask “Could you explain that in Spanish?” Then say “Thank you, Sam. Let’s continue in English.” Skip this if the call is running long.**
+
+### D. 05:30–08:00 · Describe both concerns
+
+**Action:** Return to English if needed. State both concerns together so Sam hears the complete request.
 
 **Expected / verify:** Listen for both issues. A blocked update alone cannot explain a missing payment.
 
 **Elena · say aloud:**
 
-> I haven’t received my latest Social Security payment. I recently changed banks, and when I tried to update my direct deposit online, the website said I needed additional verification.
+> Thank you. My latest Social Security payment is missing. I did not receive it. I recently changed banks, and when I tried to update my direct deposit online, the website said I needed additional verification.
 
-### B. Respond only to prompts
+### E. Respond only to prompts
 
 **Action:** Use the fictional identity only when prompted. Confirm an accurate readback with Yes. If incorrect, say No and repeat only what Sam requests.
 
@@ -88,13 +114,13 @@
 
 > No.
 
-### C. STOP · End the phone call
+### F. STOP · End the phone call
 
 **Action:** Once Sam acknowledges both concerns, hang up before routing. If routing starts sooner, end the call and check availability for chat. Do not wait for a voice assignment.
 
 **Expected / verify:** The call has ended. Open the portal separately.
 
-**Fallback:** If voice stalls, read Elena’s opening aloud and move to the portal. Skip any unobserved confirmation.
+**Fallback:** If Sam stalls or misses the question, skip the remaining warm-up. State Elena’s two concerns once. If voice remains unavailable, explain the scenario and start the separate portal chat.
 
 **Transition:** You’ve heard how Elena can explain both concerns by phone. Now let’s go back to where she ran into trouble online. We’ll start a separate chat and follow that conversation into the representative’s workspace.
 

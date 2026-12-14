@@ -12,11 +12,11 @@ Current source narrative, fictional business scenario, ordered screens, lead pre
 |---|---:|---|
 | Source fidelity and evidence | 23/25 | Current source reflects voice draft and specialist request; native acceptance remains open. |
 | Storyline, goals and exact transitions | 19/20 | Twelve ordered phases, explicit transitions and six specialist substeps; timed dress rehearsal pending. |
-| Runbook completeness and presenter usefulness | 14/15 | Matching notes and runbook, 21 copy controls and fallbacks; historical editions differ. |
+| Runbook completeness and presenter usefulness | 14/15 | Matching notes and runbook, 24 copy controls and fallbacks; historical editions differ. |
 | Visual design, responsiveness and accessibility | 11/15 | Responsive styling and keyboard controls exist; mobile, keyboard and contrast not browser-verified. |
 | Technical integrity, links and timebox variants | 9/10 | Static timing, anchor targets, IDs and JS syntax pass; browser runtime unverified. |
 | Public privacy and truthful capability claims | 9/10 | Targeted public identifier scan passes; fictional script and conditional claims are explicit. |
 | Maintainability, manifest/registry and standards | 5/5 | New unique child IDs, coordinated manifests, notes and catalog. |
 | **Total** | **90/100** | A− |
 
-Static checks: 12 phases / 40 minutes; 21 copy controls; unique IDs; valid fragment targets; JS syntax PASS; targeted sensitive identifier scan PASS. Live integration PARTIAL / NOT GRADED. New Pages deployment requires HTTP readback.
+Static checks: 12 phases / 40 minutes; 24 copy controls; unique IDs; valid fragment targets; JS syntax PASS; targeted sensitive identifier scan PASS. Live integration PARTIAL / NOT GRADED. New Pages deployment requires HTTP readback.
