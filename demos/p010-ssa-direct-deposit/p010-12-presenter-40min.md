@@ -1,6 +1,6 @@
 # P010-12 · December 17 presenter notes
 
-**December 14, 2026 revision · 40 minutes excluding Q&A · Fictional constituent and demonstration data.** Audience: public-sector service modernization stakeholders. The lead presenter speaks throughout, switching between caller, representative and specialist views. No live agency/payment connectivity or transaction authority is claimed. The enhanced voice draft is not accepted/published; specialist investigation is active with no saved human findings. Source content reviewed against December 11 narrative and December 14 specialist/voice receipts; operational identifiers and private source references are intentionally excluded. No real payment, identity override, outbound send, duplicate referral or Case closure.
+**December 14, 2026 revision · 40 minutes excluding Q&A · Fictional constituent and demonstration data.** Audience: public-sector service modernization stakeholders. The lead presenter speaks throughout, switching between caller, chat participant, representative and specialist views. No live agency/payment connectivity or transaction authority is claimed. The enhanced voice draft is not accepted/published; specialist investigation is active with no saved human findings. Source content reviewed against December 11 narrative and December 14 specialist/voice receipts; operational identifiers and private source references are intentionally excluded. No real payment, identity override, outbound send, duplicate referral or Case closure.
 
 [Current HTML](p010-11-presenter-40min.html) · [Collection](index.html) · [Quality](p010-q-quality.md) · [Grade](p010-g-grade.md) · [Score](p010-s-score.json) · [Improvements](p010-i-improvements.md)
 
@@ -10,15 +10,15 @@
 |---|---|---|---:|
 | 1. Opening and scope | Lead presenter | Opening slide | 2 |
 | 2. Elena's online experience | Lead presenter | Scenario slide / my Social Security demonstration portal | 2 |
-| 3. Voice — my SSA | Lead presenter | Copilot Studio voice / Contact Center | 4 |
-| 4. Representative handoff | Lead presenter | Dynamics 365 Contact Center | 3 |
-| 5. Customer Intent Agent | Lead presenter | Intent Agent / representative workspace | 3 |
-| 6. Super Six — guided verification | Lead presenter | Contact / SSA Agent Support → Super Six | 3 |
-| 7. Case workspace and service classification | Lead presenter | Enhanced Case → Case Overview / Benefits & Payments / AI Recommendations | 3 |
-| 8. Research Hub — resolve and investigate | Lead presenter | SSA Agent Support → SSA Research Hub → Knowledge Center | 6 |
-| 9. Payment specialist handoff — A through F | Lead presenter | Research Hub → Human Review → Payment Research Operations | 6 |
-| 10. Return, communicate and resolve | Lead presenter | Originating Case → Research Hub → Human Review / Communicate / Review & Resolution | 3 |
-| 11. Chat follow-up — optional digital channel | Lead presenter | my Social Security Assistant / approved chat experience | 2 |
+| 3. Stage 1A · Voice with Sam | Lead presenter | Telephone or rehearsed voice preview | 4 |
+| 4. Stage 1B · Portal chat | Lead presenter | my Social Security → Overview → chat | 2 |
+| 5. Stage 2 · Chat handoff | Lead presenter | Portal → Contact Center → Inbox → Open work items | 3 |
+| 6. Stage 3 · Customer Intent Agent | Lead presenter | Contact Center → Copilot → Intent-based suggestions | 3 |
+| 7. Super Six — guided verification | Lead presenter | Contact / SSA Agent Support → Super Six | 3 |
+| 8. Case workspace and service classification | Lead presenter | Enhanced Case → Case Overview / Benefits & Payments / AI Recommendations | 3 |
+| 9. Research Hub — resolve and investigate | Lead presenter | SSA Agent Support → SSA Research Hub → Knowledge Center | 6 |
+| 10. Payment specialist handoff — A through F | Lead presenter | Research Hub → Human Review → Payment Research Operations | 6 |
+| 11. Return, communicate and resolve | Lead presenter | Originating Case → Research Hub → Human Review / Communicate / Review & Resolution | 3 |
 | 12. Dashboards and executive close | Lead presenter | SSA Benefits Management → Agent Workload / Supervisor Operations / Supervisor Dashboard | 3 |
 | **Total** | | | **40** |
 
@@ -52,31 +52,31 @@
 
 **Fallback:** Use the prepared approved view; disclose any missing capability and proceed without mutation.
 
-**Transition:** Unable to complete the request online, Elena decides to call.
+**Transition:** First, let’s hear how Elena describes the problem by phone. Then we’ll show how she can get help through chat.
 
-## 3. Voice — my SSA (4 min)
+## 3. Stage 1A · Voice with Sam (4 min)
 
-**Presenter:** Lead presenter. **Screen:** Copilot Studio voice / Contact Center.
+**Presenter:** Lead presenter. **Screen:** Telephone or rehearsed voice preview.
 
-**Say this:** Rather than navigate a series of menus, Elena explains what she needs in her own words. The assistant captures preliminary information and carries the concerns to a representative. This is not formal identity verification.
+**Say this:** Elena has two questions. Listen for how Sam handles both in one conversation. We’ll end the call here and use a separate chat to show the handoff.
 
-### A. Caller states both concerns
+### A. Describe both concerns
 
-**Action:** Dial only the preflight-confirmed demonstration endpoint, or use the approved native speech test if presenting the draft. Let the greeting finish; speak the caller line below.
+**Action:** Call the rehearsed demonstration number. Let Sam finish the greeting, then speak as Elena.
 
-**Expected / verify:** The assistant acknowledges both concerns; do not assume identical wording.
+**Expected / verify:** Listen for both issues. A blocked update alone cannot explain a missing payment.
 
-**Caller opening:**
+**Elena · say aloud:**
 
-> My latest Social Security payment is missing. I did not receive it. I recently changed banks, and when I tried to update my direct deposit information online, the website told me additional verification was required.
+> I haven’t received my latest Social Security payment. I recently changed banks, and when I tried to update my direct deposit online, the website said I needed additional verification.
 
-### B. Name and date of birth — enhanced draft
+### B. Respond only to prompts
 
-**Action:** When asked, supply the approved fictional name and date together. Listen for the actual captured text; the expected enhanced script does not request ZIP, SSN or a code.
+**Action:** Use the fictional identity only when prompted. Confirm an accurate readback with Yes. If incorrect, say No and repeat only what Sam requests.
 
-**Expected / verify:** One concise readback and confirmation; no identity match. This enhanced candidate is saved but not yet native-accepted or published.
+**Expected / verify:** Prompts can differ by version. Preliminary information does not verify identity.
 
-**Caller identity (fictional):**
+**Fictional caller · if asked:**
 
 > My name is Elena Martinez, and my date of birth is May 14, 1958.
 
@@ -88,73 +88,115 @@
 
 > No.
 
-### C. Transfer
+### C. STOP · End the phone call
 
-**Action:** After an incorrect readback, wait for one concise recapture; repeat the name/date only if asked. Allow one transfer. Confirm the representative actually receives it.
+**Action:** Once Sam acknowledges both concerns, hang up before routing. If routing starts sooner, end the call and check availability for chat. Do not wait for a voice assignment.
 
-**Expected / verify:** Expected enhanced closing: Thank you. I'll connect you with a representative who can help with your missing payment and direct deposit change. A draft-side transfer action alone is not receipt.
+**Expected / verify:** The call has ended. Open the portal separately.
 
-**Fallback:** Use the previously published voice route only after a current telephone rehearsal; it may have different prompts. If receipt fails, explicitly pivot to a prepared Dynamics session. Do not claim a live transfer or use an unvalidated recording.
+**Fallback:** If voice stalls, read Elena’s opening aloud and move to the portal. Skip any unobserved confirmation.
 
-**Transition:** Now let's move from Elena's experience into the representative's workspace.
+**Transition:** You’ve heard how Elena can explain both concerns by phone. Now let’s go back to where she ran into trouble online. We’ll start a separate chat and follow that conversation into the representative’s workspace.
 
-## 4. Representative handoff (3 min)
+## 4. Stage 1B · Portal chat (2 min)
 
-**Presenter:** Lead presenter. **Screen:** Dynamics 365 Contact Center.
+**Presenter:** Lead presenter. **Screen:** my Social Security → Overview → chat.
 
-**Say this:** One of the objectives of the representative workspace is to reduce the effort required to understand why someone is contacting the organization and what has already been collected. Conversation, constituent, case and agent support are available together.
+**Say this:** Elena sees a request for additional verification. She can ask for help right here while the notice is in front of her.
 
-### A. Accept the interaction
+### A. Start a fresh chat
 
-**Action:** Accept the incoming voice interaction if it actually arrives. Review the conversation and summary; look for both concerns, caller-provided identity text and its confirmation status.
+**Action:** Point to the direct deposit notice. Open the assistant and paste Elena’s message in the rehearsal chat. Wait for a response. Keep identity and banking details out of chat.
 
-**Expected / verify:** One incoming interaction; both concerns are available if the actual handoff succeeds. Formal verification remains separate.
+**Expected / verify:** The message supplies both concerns in Elena’s words. The chat has no assumed phone history.
 
-### B. Establish the correct workspace
+**Elena · paste into chat:**
 
-**Action:** Open the prepared Elena case or confirm the linked existing case. Do not create a duplicate. Show conversation pane, constituent/case workspace, and agent support.
+> I recently changed banks and tried to update my direct deposit online. The website says my direct deposit change needs additional verification. I haven’t received my latest Social Security payment. Can you help me with both?
 
-**Expected / verify:** The same constituent and originating case are visible. If context is absent, disclose the manual pivot.
+### B. Pause at the offer
 
-**Fallback:** Use the prepared approved view; disclose any missing capability and proceed without mutation.
+**Action:** If the assistant offers a representative, pause at Yes / No. Otherwise use the follow-up once.
 
-**Transition:** Before we act, we need to understand what Elena is trying to accomplish.
+**Expected / verify:** Show the offer before selecting Yes. Save the selection for Stage 2.
 
-## 5. Customer Intent Agent (3 min)
+**Elena · only if needed:**
 
-**Presenter:** Lead presenter. **Screen:** Intent Agent / representative workspace.
+> Could I speak with a representative about my missing payment and the verification message?
 
-**Say this:** We can use AI to help identify the underlying service need and associate it with relevant knowledge and business context. Elena's missing payment and unsuccessful online update are distinct from a routine change.
+**Fallback:** Show capture 1 and describe the offer. Use the sequence of approved captures if the live chat is unavailable.
 
-### A. Show the configured intent group
+**Transition:** Elena wants someone to review both concerns. Let’s see what happens when she asks for a representative.
 
-**Action:** In the representative context, point to SSA Citizen Services → Payments and Direct Deposit. Discuss missing payment, routine direct deposit change, and unable to update direct deposit online.
+## 5. Stage 2 · Chat handoff (3 min)
 
-**Expected / verify:** Highlight the detected intent(s) actually displayed, not an assumed simultaneous two-card result.
+**Presenter:** Lead presenter. **Screen:** Portal → Contact Center → Inbox → Open work items.
 
-### B. Attributes and knowledge
+**Say this:** Watch what the representative receives when Elena selects Yes. We’ll check the assignment first and then look at what the conversation tells us.
 
-**Action:** Show online change attempted, additional verification required, possible pending change and missing benefit payment where available. Point out associated knowledge and suggested response.
+### A. 2A · Request assistance
 
-**Expected / verify:** Explain the value of structured intent and guidance. Do not change the frozen configuration.
+**Action:** Select Yes once. Point to the acknowledgement that a representative has been requested.
 
-**Representative clarification:**
+**Expected / verify:** Capture 2 shows the request. Check the representative’s inbox for actual receipt.
 
-> I understand that your expected payment is missing and your online direct deposit update requires additional verification. We'll review those concerns separately.
+### B. 2B · Check assignment
 
-**Fallback:** If the actual intent panel does not surface the expected result, explain the configured intent group using approved evidence without claiming a live classification.
+**Action:** Switch to Contact Center. Open the matching chat work item in Inbox. Accept if prompted. Match the timing and conversation before proceeding.
 
-**Transition:** Now that we understand the service need, let's address identity verification.
+**Expected / verify:** Capture 3 shows assignment. Visitor 1 is a chat label, not a verified identity.
 
-## 6. Super Six — guided verification (3 min)
+### C. 2C · Review the conversation
+
+**Action:** Show the chat history, handoff note and Conversation summary. Point to the missing payment and online verification message in the summary.
+
+**Expected / verify:** Capture 4 shows both concerns. Source record not selected and an outstanding identity check are expected here. Leave the customer search untouched until identification.
+
+**Fallback:** If routing stalls, show captures 2–4 as an earlier walkthrough. Avoid duplicate requests. Never present the waiting message as assignment.
+
+**Transition:** The summary tells us what Elena said. Now let’s see which service issue the Intent Agent identifies and what guidance it offers.
+
+## 6. Stage 3 · Customer Intent Agent (3 min)
+
+**Presenter:** Lead presenter. **Screen:** Contact Center → Copilot → Intent-based suggestions.
+
+**Say this:** Elena described two concerns. The Intent Agent picked up the obstacle she encountered online and kept her missing payment visible alongside it.
+
+### A. Show the identified issue
+
+**Action:** Expand Intent-based suggestions. While it says Trying to identify intent, explain the conversation summary. Check again once.
+
+**Expected / verify:** Capture 5 shows “I cannot update my direct deposit online” as the issue. One identified intent can include several details.
+
+### B. Read the three confirmed items
+
+**Action:** Point to Confirmed items. Read the online change attempt, additional verification requirement and missing benefit payment.
+
+**Expected / verify:** These are details from the chat. A pending change, successful bank update and cause of the missing payment remain unconfirmed.
+
+### C. Review the draft
+
+**Action:** Compare the suggestion with the message composer. Explain how the representative can edit it. Leave it unsent.
+
+**Expected / verify:** The representative reviews the wording. The draft below is a rehearsal example.
+
+**Representative · review only:**
+
+> I see that your direct deposit update needs additional verification and that your payment hasn’t arrived. Let’s verify your identity first so we can review each concern separately.
+
+**Fallback:** If recognition is slow or differs, use capture 5 as an earlier example and describe only what is visible.
+
+**Transition:** We know what Elena needs help with. We still need to establish who we’re speaking with. Let’s move to Super Six before reviewing account details.
+
+## 7. Super Six — guided verification (3 min)
 
 **Presenter:** Lead presenter. **Screen:** Contact / SSA Agent Support → Super Six.
 
-**Say this:** Preliminary caller information does not establish identity or authorize a payment destination change. Super Six brings a structured verification experience directly into the workspace so the representative can understand what has been completed and what remains outstanding.
+**Say this:** A chat summary does not establish identity or authorize a payment destination change. Super Six brings a structured verification experience directly into the workspace so the representative can understand what has been completed and what remains outstanding.
 
 ### A. Open the existing verification control
 
-**Action:** Show the original Super Six from agent support in the correct constituent context. Point out the activities and completion/readiness indicators.
+**Action:** Use the approved identification process to find Elena. If switching manually to a prepared contact, say so. Show the original Super Six from agent support in the correct constituent context. Point out the activities and completion/readiness indicators.
 
 **Expected / verify:** The recorded identity status is Verification Required. This is a presentation of the existing control, not proof of a persisted verification outcome.
 
@@ -168,7 +210,7 @@
 
 **Transition:** With the service needs and verification requirements understood, let's look at the information the representative can use.
 
-## 7. Case workspace and service classification (3 min)
+## 8. Case workspace and service classification (3 min)
 
 **Presenter:** Lead presenter. **Screen:** Enhanced Case → Case Overview / Benefits & Payments / AI Recommendations.
 
@@ -196,7 +238,7 @@
 
 **Transition:** Having information is valuable. How do we help the representative determine what to do next?
 
-## 8. Research Hub — resolve and investigate (6 min)
+## 9. Research Hub — resolve and investigate (6 min)
 
 **Presenter:** Lead presenter. **Screen:** SSA Agent Support → SSA Research Hub → Knowledge Center.
 
@@ -246,7 +288,7 @@
 
 **Transition:** The representative has established the question, but some determinations require specialized human review.
 
-## 9. Payment specialist handoff — A through F (6 min)
+## 10. Payment specialist handoff — A through F (6 min)
 
 **Presenter:** Lead presenter. **Screen:** Research Hub → Human Review → Payment Research Operations.
 
@@ -320,7 +362,7 @@
 
 **Transition:** Let's return to the originating representative and explain how a reviewed specialist outcome would inform the response.
 
-## 10. Return, communicate and resolve (3 min)
+## 11. Return, communicate and resolve (3 min)
 
 **Presenter:** Lead presenter. **Screen:** Originating Case → Research Hub → Human Review / Communicate / Review & Resolution.
 
@@ -334,7 +376,7 @@
 
 ### B. Prepare a constituent response
 
-**Action:** Open Communicate. Show the available Phone, SMS and Chat preparation options as actually rendered. Choose the appropriate channel and review wording; keep it unsent.
+**Action:** Open Communicate. Show the available Phone, SMS and Chat preparation options as actually rendered. Prefer Chat if available, otherwise describe the available channel and review wording; keep it unsent.
 
 **Expected / verify:** A reviewed draft is not delivery. Only describe supported channels. Phone is talking points; chat may be local preparation; SMS is an unsent draft if available.
 
@@ -358,37 +400,7 @@
 
 **Fallback:** Use the prepared approved view; disclose any missing capability and proceed without mutation.
 
-**Transition:** The constituent may also return through a digital channel for an update.
-
-## 11. Chat follow-up — optional digital channel (2 min)
-
-**Presenter:** Lead presenter. **Screen:** my Social Security Assistant / approved chat experience.
-
-**Say this:** A constituent may use another channel to request an update after contacting Social Security. The goal is continuity, not a claim that the separate chat session automatically inherited the telephone conversation.
-
-### A. Open a prepared chat
-
-**Action:** Use the approved chat experience if available. Send message 1 first, wait for the response, then message 2 if appropriate. Do not enter sensitive identity or banking information.
-
-**Expected / verify:** Look for appropriate general guidance, no invented case status, and human escalation only if actually supported.
-
-**Chat message 1:**
-
-> I contacted Social Security about a missing payment and an online direct deposit change that required additional verification. Can you explain how I can get an update?
-
-**Chat message 2:**
-
-> Can I speak with a representative about the status of my payment and what verification is still required?
-
-### B. Explain continuity
-
-**Action:** If a trusted case linkage exists, demonstrate only what is authorized and visible. Otherwise explicitly identify this as a separate digital conversation.
-
-**Expected / verify:** No implied live voice-to-chat transfer or automatic cross-channel case association.
-
-**Fallback:** If portal chat is not available or cannot escalate, describe it as an alternate channel concept, then continue directly to dashboards.
-
-**Transition:** Let's finish with operational visibility across the representative and supervisor experiences.
+**Transition:** We’ve seen how the representative can prepare an update for Elena. How does a supervisor see what still needs attention?
 
 ## 12. Dashboards and executive close (3 min)
 
