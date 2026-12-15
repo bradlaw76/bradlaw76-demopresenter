@@ -1,507 +1,671 @@
-# P010-B · SSA Direct Deposit — Master Demo Runbook
+# P010-B · SSA Direct Deposit canonical runbook — Version 3
 
-**December 15, 2026 · Version 2 revision · 40 minutes excluding Q&A · Fictional constituent and demonstration data.** Audience: public-sector service modernization stakeholders. The lead presenter speaks throughout, switching between caller, chat participant, representative and specialist views. No live agency/payment connectivity or transaction authority is claimed. Rehearsal included Spanish and a return to English. Confirm the telephone version before presenting. The specialist investigation is active with no saved human findings. Source content reviewed against December 11 narrative and December 14 specialist/voice receipts; operational identifiers and private source references are intentionally excluded. No real payment, identity override, outbound send, duplicate referral or Case closure.
+**December 15, 2026 · Version 3 · 40 minutes excluding Q&A.** Lead presenter throughout; switch between fictional constituent, CSR and specialist. Demonstration data only; no production SSA, banking or Treasury integration is claimed. The live route uses Elena's existing Case and active Task; actual case number is available exclusively through the isolated private Git profile. Record cues identify new chat context and conditional authorized Task updates. Native Task context and Generate/Apply/Save were exercised in three controlled sessions; specialist completion, Case return and end-to-end operation remain conditional. The supplied 55-slide Day of Demo presentation was reviewed by actual slide position; 5 (optional), 6 and 7 are the planned post-intro checkpoints. Appendix references are optional fallbacks, not scheduled slides; the deck directory is not hyperlinked.
 
-[Version 2 current HTML](p010-13-presenter-40min-v2.html) · [Version 1 HTML](p010-11-presenter-40min.html) · [Collection](index.html) · [Quality](p010-q-quality.md) · [Grade](p010-g-grade.md) · [Score](p010-s-score.json) · [Improvements](p010-i-improvements.md)
+[p010-15-presenter-40min-v3.html](p010-15-presenter-40min-v3.html) · [Version 2](p010-13-presenter-40min-v2.html) · [Version 1](p010-11-presenter-40min.html) · [Collection](index.html) · [Quality](p010-q-quality.md) · [Grade](p010-g-grade.md) · [Score](p010-s-score.json) · [Improvements](p010-i-improvements.md)
 
-[P010-14 Version 2 speaker notes](p010-14-presenter-40min-v2.md) · [P010-12 Version 1 notes](p010-12-presenter-40min.md) · [Earlier 40-minute edition](p010-1-presenter-40min.html) · [Historical 13-minute](p010-2-presenter-13min.html) · [Historical 52-minute](p010-3-presenter-52min.html)
+[Version 3 speaker notes](p010-16-presenter-40min-v3.md)
 
-## Objective and preflight
-
-Follow Elena's reported missing payment and unsuccessful online direct deposit change through a connected service process. The relationship between the two issues is not established. Prepare authorized voice, representative, case, specialist, chat and dashboard views. Confirm actual forms and correct fictional case; check audio, screen sharing and clipboard. Stop on wrong context, unavailable permissions or unsafe mutations. Use approved prior published voice route if the enhanced version remains unavailable; disclose manual representative pivot if necessary. Use the existing active investigation, never manufacture completed findings. The intended ending is an accountable next step, not a forced closure.
+## Preflight
+Open the demo portal, Contact Center, existing fictional Elena Case, Payment Research Operations and supervisor dashboards; confirm that the active Task and availability of embedded agent match the rehearsed path. Load the private presenter profile. Use the existing Task rather than duplicating a referral. No production transaction, verification override, outbound message or Case closure. If a screen or agent is unavailable, use the referenced appendix slide and describe the actual/conditional boundary.
 
 | Phase | Presenter | Screen | Minutes |
 |---|---|---|---:|
 | 1. Opening and scope | Lead presenter | Opening slide | 2 |
-| 2. Elena's online experience | Lead presenter | Scenario slide / my Social Security demonstration portal | 2 |
+| 2. Elena's online experience | Lead presenter | my Social Security demonstration portal → Benefits & payments → Direct deposit | 2 |
 | 3. Stage 1A · Voice with Sam | Lead presenter | Telephone or rehearsed voice preview | 4 |
 | 4. Stage 1B · Portal chat | Lead presenter | my Social Security → Overview → chat | 2 |
 | 5. Stage 2 · Chat handoff | Lead presenter | Portal → Contact Center → Inbox → Open work items | 3 |
 | 6. Stage 3 · Customer Intent Agent | Lead presenter | Contact Center → Copilot → Intent-based suggestions | 3 |
-| 7. Super Six — guided verification | Lead presenter | Contact / SSA Agent Support → Super Six | 3 |
-| 8. Case workspace and service classification | Lead presenter | Enhanced Case → Case Overview / Benefits & Payments / AI Recommendations | 3 |
-| 9. Research Hub — resolve and investigate | Lead presenter | SSA Agent Support → SSA Research Hub → Knowledge Center | 6 |
+| 7. Super Six — guided verification | Lead presenter | Existing Elena Case → Benefits & Payments → Verification details – Super Six / SSA Agent Support | 3 |
+| 8. Case workspace and service classification | Lead presenter | Existing Elena Case → Case Overview / Benefits & Payments / AI Recommendations | 3 |
+| 9. Research Hub — resolve and investigate | Lead presenter | SSA Agent Support → SSA Research Hub → Knowledge Center / Research / Human Review | 6 |
 | 10. Payment specialist handoff — A through F | Lead presenter | Research Hub → Human Review → Payment Research Operations | 6 |
 | 11. Return, communicate and resolve | Lead presenter | Originating Case → Research Hub → Human Review / Communicate / Review & Resolution | 3 |
 | 12. Dashboards and executive close | Lead presenter | SSA Benefits Management → Agent Workload / Supervisor Operations / Supervisor Dashboard | 3 |
 | **Total** | | | **40** |
 
-## 1. Opening and scope (2 min)
+## Opening and scope — Phase 01 / 12 · 00:00–02:00 · 2 min
+**Screen:** Opening slide
+**Owner:** Lead presenter.
 
-**Presenter:** Lead presenter. **Screen:** Opening slide.
+**Say this**
+Today we will follow one constituent through three connected experiences: engagement, CSR-assisted service, and research and resolution. We are focusing on one direct deposit and missing-payment scenario, with demonstration data and a proposed connected service experience.
 
-**Say this:** Rather than attempting to demonstrate every Social Security call type, today we will focus on a single service scenario involving benefits payments and direct deposit. We will show how conversational AI, representatives, guided verification, research and human specialists can work together within an accountable service process.
+### Introduce the demonstration
+**Click / show / do**
+Present the opening and scope slides; switch to the demonstration portal.
 
-### A. Set the boundary
+**Say this**
+We are not covering every SSA call type today. We are showing how the capabilities can work together around one service concern.
 
-**Action:** Describe a proposed service experience using fictional demonstration data. Explain that this is not a production SSA or Treasury integration.
+**Rehearsal note · only if needed**
+This is a fictional future service demonstration; no production SSA, Treasury or bank integration.
 
-**Expected / verify:** The audience understands the scope: a connected service journey, not an automated payment transaction.
+**Close & Transition · say this**
+This scenario shows how a single service concern can bring AI, representatives and specialists into one coordinated experience. Let’s start with Elena and understand what brought her to Social Security.
 
-**Fallback:** Use the prepared approved view; disclose any missing capability and proceed without mutation.
+## Elena's online experience — Phase 02 / 12 · 02:00–04:00 · 2 min
+**Screen:** my Social Security demonstration portal → Benefits & payments → Direct deposit
+**Owner:** Lead presenter.
 
-**Close & Transition:** This scenario shows how a single service concern can bring AI, representatives and specialists into one coordinated experience. Let’s start with Elena and understand what brought her to Social Security.
+**Say this**
+Let's start with the online experience. This demonstration portal represents the kind of self-service information a constituent can access: their benefit summary, payment history, direct deposit information and messages. It also provides contextual assistance through chat. Elena recently changed banks, found that additional verification was required when updating her payment destination, and reports that her expected payment has not arrived. The two issues may be related, but we need to investigate before drawing that conclusion.
 
-## 2. Elena's online experience (2 min)
+### Explore the portal and the online obstacle
+**Click / show / do**
+Select Benefits & payments; show benefit summary and payment history. Select Direct deposit (or Manage direct deposit); point to the prepared additional-verification notice.
 
-**Presenter:** Lead presenter. **Screen:** Scenario slide / my Social Security demonstration portal.
+**Say this**
+This is where Elena can review information and attempt to manage her payment destination. When the online process needs additional verification, she can seek assistance without having to navigate away from the service context.
 
-**Say this:** Elena Martinez receives Social Security benefits and recently changed banks. When she attempted to update her direct deposit information online, additional verification was required. She also noticed that her expected payment had not arrived. We have two concerns, not a proven causal relationship.
+**Appendix (optional):**
+- Slide 17 — Assistance Where the Constituent Needs It: Elena can ask for help from her online account, right beside the verification notice.
 
-### A. Show the online obstacle
+**Rehearsal note · only if needed**
+Use the prepared portal notice or slide 17 if portal rendering is unavailable.
 
-**Action:** Show the prepared portal notice or scenario slide. Do not submit a real change or manufacture an error.
+**Close & Transition · say this**
+Elena’s experience highlights two distinct concerns that need to be understood before we can determine the appropriate next steps. Let’s hear how she can begin that conversation by phone.
 
-**Expected / verify:** Additional verification required; the missing payment remains a separate concern.
+## Stage 1A · Voice with Sam — Phase 03 / 12 · 04:00–08:00 · 4 min
+**Screen:** Telephone or rehearsed voice preview
+**Owner:** Lead presenter.
 
-**Fallback:** Use the prepared approved view; disclose any missing capability and proceed without mutation.
+**Say this**
+Listen for what happens when Elena interrupts, asks for simpler wording and switches languages. Can Sam keep track of the question without making her start over?
 
-**Close & Transition:** Elena’s experience highlights two distinct concerns that need to be understood before we can determine the appropriate next steps. Let’s hear how she can begin that conversation by phone.
+### 04:00–04:40 · Holiday question
+**Click / show / do**
+Call the rehearsed number; let Sam finish the greeting. Ask the holiday question.
 
-## 3. Stage 1A · Voice with Sam (4 min)
+**Say this**
+First, listen to how the assistant responds to a routine question in natural language.
 
-**Presenter:** Lead presenter. **Screen:** Telephone or rehearsed voice preview.
-
-**Say this:** Listen for what happens when Elena interrupts, asks for simpler wording and switches languages. Can Sam keep track of the question without making her start over?
-
-### A. 04:00–04:40 · Holiday question
-
-**Action:** Call the rehearsed number and let Sam finish the greeting. Ask a general question before mentioning Elena’s account.
-
+**Elena · say aloud**
 > With the holidays coming up, what happens if my Social Security payment is scheduled for a federal holiday?
 
-**Expected / verify:** Listen for the business day before the scheduled date. If Sam asks for personal information, skip the warm-up. Reference: [SSA FAQ KA-02531](https://www.ssa.gov/faqs/en/questions/KA-02531.html).
+### 04:40–05:00 · Interrupt once
+**Click / show / do**
+As Sam begins explaining, ask the weekend question. If the answer finishes first, use it as a follow-up.
 
-### B. 04:40–05:00 · Interrupt once
+**Say this**
+We can ask a follow-up the way we would in a conversation.
 
-**Action:** As Sam starts explaining, ask the weekend question in one breath. If the answer is already complete, use it as a follow-up.
-
+**Elena · say aloud**
 > Sorry, Sam, does that apply to weekends too?
 
-**Expected / verify:** Listen for Sam to yield and apply the same rule to Saturday and Sunday. Only describe an interruption if Sam actually stopped.
+### 05:00–05:20 · Ask for simpler wording
+**Click / show / do**
+Let Sam finish. Ask for a slower, simpler explanation.
 
-### C. 05:00–05:20 · Ask for simpler wording
+**Say this**
+The constituent can ask for information in a way that is easier to understand.
 
-**Action:** Let Sam finish this answer. Ask for a clearer explanation without restating the question.
-
+**Elena · say aloud**
 > Could you say that a little more slowly, in simpler words?
 
-**Expected / verify:** Listen for an everyday example, such as getting paid on Friday. Mention a change in pace only if you hear one.
+### 05:20–05:50 · Switch to Spanish
+**Click / show / do**
+Ask for Spanish. If past 05:50, skip D and E and go to F.
 
-### D. 05:20–05:50 · Switch to Spanish
+**Say this**
+I can request a different language without restating the entire question.
 
-**Action:** Ask for the same explanation without repeating the question. If you reach 05:50 before starting, skip both language cues and go to F.
-
+**Elena · say aloud**
 > Could you explain that in Spanish?
 
-**Expected / verify:** Listen for the payment rule in Spanish. If Sam only announces a language change, wait for the explanation. If it stalls, return to English.
+### 05:50–06:10 · Return to English
+**Click / show / do**
+After the Spanish answer, ask to return to English.
 
-### E. 05:50–06:10 · Return to English
+**Say this**
+Now I can return to English and continue the conversation.
 
-**Action:** Let Sam finish, then switch back. If Sam offers another example, go straight to Elena’s concerns.
-
+**Elena · say aloud**
 > Thank you, Sam. Let’s go back to English.
 
-**Expected / verify:** Listen for English. If the switch fails, use the prepared scenario and move to chat.
+### 06:10–06:45 · Describe both concerns
+**Click / show / do**
+State both concerns together.
 
-### F. 06:10–06:45 · Describe both concerns
+**Say this**
+Now let’s move from general information to Elena’s specific service needs.
 
-**Action:** Return to English if needed. State both concerns together so Sam hears the complete request.
-
-**Expected / verify:** Listen for both issues. A blocked update alone cannot explain a missing payment.
-
-**Elena · say aloud:**
-
+**Elena · say aloud**
 > Thank you. My latest Social Security payment is missing. I did not receive it. I recently changed banks, and when I tried to update my direct deposit online, the website said I needed additional verification.
 
-### G. 06:45–07:30 · Check the readback
+### 06:45–07:30 · Check the readback
+**Click / show / do**
+When asked, say the fictional name and May 14, 1958. If readback differs, say No and repeat; confirm only the matching details.Listen for MAY 14, 1958. Give the fictional name and date together when asked. If you hear March or any other mismatch, say No, wait for the prompt and repeat the correct details. Confirm only when both match.
 
-**Action:** **Listen for MAY 14, 1958.** Give the fictional name and date together when asked. If you hear March or any other mismatch, say No, wait for the prompt and repeat the correct details. Confirm only when both match.
+**Say this**
+This preliminary information helps establish context; it is not completed identity verification.
 
-**Expected / verify:** Prompts can differ by version. Preliminary information does not verify identity.
-
-**Fictional caller · if asked:**
-
+**Fictional caller · if asked**
 > My name is Elena Martinez, and my date of birth is May 14, 1958.
 
-**Accurate readback:**
-
+**Accurate readback**
 > Yes.
 
-**Incorrect readback:**
-
+**Incorrect readback**
 > No.
 
-### H. 07:30–08:00 · STOP · End the phone call
+### 07:30–08:00 · STOP · End the phone call
+**Click / show / do**
+After Sam names both concerns, end the call. If routing begins earlier, hang up. Switch to the portal.
 
-**Action:** After the readback, listen for Sam’s closing announcement naming both concerns. End the call as soon as you hear it. If routing starts earlier, hang up immediately. Check that the representative is available for chat.
+**Say this**
+We have illustrated voice intake. Next I’ll start a separate chat interaction.
 
-**Expected / verify:** The call has ended. Open the portal separately.
+**Appendix (optional):**
+- Slide 13 — From Traditional Self-Service to Conversational AI: By phone or chat, constituents should be able to say what they need.
+- Slide 14 — A More Natural Starting Point: Elena calls and speaks with Sam, the conversational voice assistant, instead of a fixed telephone menu.
+- Slide 15 — Conversational Intelligence: Specialized AI agents supporting a unified constituent experience.
+- Slide 16 — Multiple Ways to Begin the Same Service Journey: Conversational voice and digital chat are parallel ways for Elena to ask for help.
 
-**Fallback:** If Sam stalls or misses the question, skip the remaining warm-up. State Elena’s two concerns once. If voice remains unavailable, explain the scenario and start the separate portal chat.
+**Rehearsal note · only if needed**
+If voice stalls, skip optional warm-up prompts and continue with the separate chat. Readback alone does not verify identity.
 
-**Close & Transition:** The voice experience illustrates how conversational AI can respond to natural questions and changing communication needs. Let’s now end the call and see how Elena can request assistance through a separate portal chat.
+**Close & Transition · say this**
+The voice experience illustrates how conversational AI can respond to natural questions and changing communication needs. Let’s now end the call and see how Elena can request assistance through a separate portal chat.
 
-## 4. Stage 1B · Portal chat (2 min)
+## Stage 1B · Portal chat — Phase 04 / 12 · 08:00–10:00 · 2 min
+**Screen:** my Social Security → Overview → chat
+**Owner:** Lead presenter.
 
-**Presenter:** Lead presenter. **Screen:** my Social Security → Overview → chat.
+**Say this**
+Elena sees a request for additional verification. She can ask for help right here while the notice is in front of her.
 
-**Say this:** Elena sees a request for additional verification. She can ask for help right here while the notice is in front of her.
+### Start a fresh chat
+**NEW DEMO DATA · chat interaction**
+Start a new chat session for Elena. This creates conversation context, not a new Case or payment request.
 
-### A. Start a fresh chat
+**Click / show / do**
+On the portal notice, open Ask the assistant or the chat icon. Paste Elena’s message and wait for the reply.
 
-**Action:** Point to the direct deposit notice. Open the assistant and paste Elena’s message in the rehearsal chat. Wait for a response. Keep identity and banking details out of chat.
+**Say this**
+The assistant is available where the obstacle occurs. Elena can describe both concerns in her own words.
 
-**Expected / verify:** The message supplies both concerns in Elena’s words. The chat has no assumed phone history.
-
-**Elena · paste into chat:**
-
+**Elena · paste into chat**
 > I recently changed banks and tried to update my direct deposit online. The website says my direct deposit change needs additional verification. I haven’t received my latest Social Security payment. Can you help me with both?
 
-### B. Pause at the offer
+### Pause at the offer
+**Click / show / do**
+Pause at Yes / No when offered a CSR. If needed, paste the follow-up once.
 
-**Action:** If the assistant offers a representative, pause at Yes / No. Otherwise use the follow-up once.
+**Say this**
+When self-service is not sufficient, Elena can request human assistance.
 
-**Expected / verify:** Show the offer before selecting Yes. Save the selection for Stage 2.
-
-**Elena · only if needed:**
-
+**Elena · only if needed**
 > Could I speak with a representative about my missing payment and the verification message?
 
-**Fallback:** Show capture 1 and describe the offer. Use the sequence of approved captures if the live chat is unavailable.
+**Appendix (optional):**
+- Slide 17 — Assistance Where the Constituent Needs It: Elena can ask for help from her online account, right beside the verification notice.
+- Slide 18 — From Digital Self-Service to Human Assistance: Elena accepts the offer, and the assistant requests a CSR.
 
-**Close & Transition:** Portal chat gives Elena a way to explain her concerns while the verification notice is in front of her. Let’s see how that request can reach a representative.
+**Rehearsal note · only if needed**
+Use slide 17–18 as earlier examples if chat is unavailable.
 
-## 5. Stage 2 · Chat handoff (3 min)
+**Close & Transition · say this**
+Portal chat gives Elena a way to explain her concerns while the verification notice is in front of her. Let’s see how that request can reach a representative.
 
-**Presenter:** Lead presenter. **Screen:** Portal → Contact Center → Inbox → Open work items.
+## Stage 2 · Chat handoff — Phase 05 / 12 · 10:00–13:00 · 3 min
+**Screen:** Portal → Contact Center → Inbox → Open work items
+**Owner:** Lead presenter.
 
-**Say this:** Watch what the Human Agent – Customer Service Representative (CSR) receives when Elena selects Yes. We’ll check the assignment first and then look at what the conversation tells us.
+**Say this**
+Watch what the Human Agent – Customer Service Representative (CSR) receives when Elena selects Yes. We’ll check the assignment first and then look at what the conversation tells us.
 
-### A. 2A · Request assistance
+### Request a CSR
+**Click / show / do**
+Select Yes once; point to the acknowledgement.
 
-**Action:** Select Yes once. Point to the acknowledgement that a representative has been requested.
+**Say this**
+Elena can request a person directly from the conversation.
 
-**Expected / verify:** Capture 2 shows the request. Check the representative’s inbox for actual receipt.
+### Accept the chat
+**NEW DEMO DATA · conversation / assignment**
+Accept the fresh chat work item. Continue on the existing Elena demonstration Case; no new Case is planned.
 
-### B. 2B · Check assignment
+**Click / show / do**
+Switch to Contact Center → Inbox. Open the matching chat work item; Accept if prompted.
 
-**Action:** Switch to Contact Center. Open the matching chat work item in Inbox. Accept if prompted. Match the timing and conversation before proceeding.
+**Say this**
+The request reaches the CSR’s assigned workspace, rather than requiring Elena to start another channel.
 
-**Expected / verify:** Capture 3 shows assignment. Visitor 1 is a chat label, not a verified identity.
+### Review the conversation
+**Click / show / do**
+Open chat history and Conversation summary. Point to both concerns.
 
-### C. 2C · Review the conversation
+**Say this**
+The CSR can begin with the conversation and summary, then confirm any information that is still needed.
 
-**Action:** Show the chat history, handoff note and Conversation summary. Point to the missing payment and online verification message in the summary.
+**Appendix (optional):**
+- Slide 20 — One Conversation. Two Issues. One Intelligent Handoff.: Each concern is evaluated independently, then combined into one coordinated handoff.
+- Slide 21 — Intelligent Routing and Assignment: The chat reaches the CSR through the right queue.
+- Slide 22 — From Conversational AI to Human Assistance: The objective: keep context intact as Elena moves from the assistant to a CSR.
+- Slide 23 — Preserving Context Through the Handoff: The CSR sees what Elena said, the assistant's handoff and an AI summary.
 
-**Expected / verify:** Capture 4 shows both concerns. Source record not selected and an outstanding identity check are expected here. Leave the customer search untouched until identification.
+**Rehearsal note · only if needed**
+If no work item arrives, use slides 21–23 as explanatory fallback; do not present an acknowledgement as actual assignment.
 
-**Fallback:** If routing stalls, show captures 2–4 as an earlier walkthrough. Avoid duplicate requests. Never present the waiting message as assignment.
+**Close & Transition · say this**
+When routing succeeds, the chat handoff brings the conversation and its context into the CSR’s workspace. Let’s see how the Intent Agent turns that conversation into actionable service context.
 
-**Close & Transition:** When routing succeeds, the chat handoff brings the conversation and its context into the CSR’s workspace. Let’s see how the Intent Agent turns that conversation into actionable service context.
+## Stage 3 · Customer Intent Agent — Phase 06 / 12 · 13:00–16:00 · 3 min
+**Screen:** Contact Center → Copilot → Intent-based suggestions
+**Owner:** Lead presenter.
 
-## 6. Stage 3 · Customer Intent Agent (3 min)
+**Say this**
+Elena described two concerns. The Intent Agent picked up the obstacle she encountered online and kept her missing payment visible alongside it.
 
-**Presenter:** Lead presenter. **Screen:** Contact Center → Copilot → Intent-based suggestions.
+### Show the identified issue
+**Click / show / do**
+Expand Copilot → Intent-based suggestions. Point to the identified issue once displayed.
 
-**Say this:** Elena described two concerns. The Intent Agent picked up the obstacle she encountered online and kept her missing payment visible alongside it.
+**Say this**
+The Intent Agent turns the conversation into a specific service concern.
 
-### A. Show the identified issue
+### Review captured attributes
+**Click / show / do**
+Point to Confirmed items: online change attempted, additional verification required and missing benefit payment.
 
-**Action:** Expand Intent-based suggestions. While it says Trying to identify intent, explain the conversation summary. Check again once.
+**Say this**
+The attributes give the CSR more context than a generic classification, while reported details remain distinct from a verified finding.
 
-**Expected / verify:** Capture 5 shows “I cannot update my direct deposit online” as the issue. One identified intent can include several details.
+### Review the suggested response
+**Click / show / do**
+Open the suggested response and compare it with the message composer.
 
-### B. Read the three confirmed items
+**Say this**
+The CSR can use this guidance as a starting point and tailor the response before communicating.
 
-**Action:** Point to Confirmed items. Read the online change attempt, additional verification requirement and missing benefit payment.
-
-**Expected / verify:** These are details from the chat. A pending change, successful bank update and cause of the missing payment remain unconfirmed.
-
-### C. Review the draft
-
-**Action:** Compare the suggestion with the message composer. Explain how the representative can edit it. Leave it unsent.
-
-**Expected / verify:** The representative reviews the wording. The draft below is a rehearsal example.
-
-**Representative · review only:**
-
+**Representative · review only**
 > I see that your direct deposit update needs additional verification and that your payment hasn’t arrived. Let’s verify your identity first so we can review each concern separately.
 
-**Fallback:** If recognition is slow or differs, use capture 5 as an earlier example and describe only what is visible.
+**Appendix (optional):**
+- Slide 24 — Understanding Why the Constituent Is Contacting Us: The Intent Agent connects each need to relevant knowledge, attributes and recommended actions.
+- Slide 25 — Understanding the Constituent's Intent: The conversation becomes an identified issue and confirmed details.
+- Slide 26 — From Intent Recognition to Suggested Assistance: Guidance and a prepared response appear beside the conversation, for the CSR to review.
 
-**Close & Transition:** The Intent Agent helps the representative understand why Elena is contacting Social Security without having to reconstruct the conversation. Now that we understand her concerns, let’s review the guided identity verification experience.
+**Rehearsal note · only if needed**
+If the Intent Agent is slow, use slides 24–26. One confirmed intent may carry several attributes; use what is actually visible.
 
-## 7. Super Six — guided verification (3 min)
+**Close & Transition · say this**
+The Intent Agent helps the representative understand why Elena is contacting Social Security without having to reconstruct the conversation. Now that we understand her concerns, let’s review the guided identity verification experience.
 
-**Presenter:** Lead presenter. **Screen:** Contact / SSA Agent Support → Super Six.
+## Super Six — guided verification — Phase 07 / 12 · 16:00–19:00 · 3 min
+**Screen:** Existing Elena Case → Benefits & Payments → Verification details – Super Six / SSA Agent Support
+**Owner:** Lead presenter.
 
-**Say this:** A chat summary does not establish identity or authorize a payment destination change. Super Six brings a structured verification experience directly into the workspace so the representative can understand what has been completed and what remains outstanding.
+**DEMO RECORD · existing Elena Case**
+Existing Elena demonstration Case — load your private Git profile for the case number.
 
-### A. Open the existing verification control
+**The SSA Agent Support sidecar**
+The sidecar gives the CSR a dedicated space for guided work without crowding the main case form. It begins with a ten-step service guide; as I drill into a step or select a specific concern, more contextual information and research options appear. An embedded agent can assist with that work in the same pane. With appropriate tools, authorization and controls, this pattern could also support an agent executing permitted steps directly from the sidecar.
 
-**Action:** Use the approved identification process to find Elena. If switching manually to a prepared contact, say so. Show the original Super Six from agent support in the correct constituent context. Point out the activities and completion/readiness indicators.
+**Say this**
+A chat summary does not establish identity or authorize a payment destination change. Super Six brings a structured verification experience directly into the workspace so the representative can understand what has been completed and what remains outstanding.
 
-**Expected / verify:** The recorded identity status is Verification Required. This is a presentation of the existing control, not proof of a persisted verification outcome.
+### Show Super Six in Elena’s context
+**Click / show / do**
+With Elena already selected, open Benefits & Payments → Verification details – Super Six. Select Super Six in SSA Agent Support.
 
-### B. Explain control boundaries
+**Say this**
+The constituent context is already present. The CSR can work through structured verification without re-entering the same information.
 
-**Action:** Describe how a representative follows verification requirements. Do not enter real answers, reveal codes, override status or change verification state simply to demonstrate a later step.
+### Show the verification checklist
+**Click / show / do**
+Point to the checklist, completion indicators and current Verification Required status.
 
-**Expected / verify:** Identity and transaction authorization remain distinct; the presentation does not require persisted-verification acceptance.
+**Say this**
+The guide makes the required checks and remaining work visible. Identity verification and authorization to change a payment destination are separate decisions.
 
-**Fallback:** Use the prepared approved view; disclose any missing capability and proceed without mutation.
+**Appendix (optional):**
+- Slide 27 — Protecting Sensitive Constituent Information: Super Six structures verification before sensitive information is discussed or changed.
+- Slide 28 — Guided Constituent Verification: The case tracks verification readiness and outstanding checks before changes proceed.
+- Slide 29 — Super Six Verification in the Case: The identity and verification view, with verification status and checklist items in context.
 
-**Close & Transition:** Super Six brings the verification requirements into a structured experience without treating a conversation as proof of identity. Let’s now look at how the representative organizes the service concerns and available information in the Case workspace.
+**Rehearsal note · only if needed**
+Keep actual Verification Required state; no real answers, codes, overrides or completed verification claims.
 
-## 8. Case workspace and service classification (3 min)
+**Close & Transition · say this**
+Super Six brings the verification requirements into a structured experience without treating a conversation as proof of identity. Let’s now look at how the representative organizes the service concerns and available information in the Case workspace.
 
-**Presenter:** Lead presenter. **Screen:** Enhanced Case → Case Overview / Benefits & Payments / AI Recommendations.
+## Case workspace and service classification — Phase 08 / 12 · 19:00–22:00 · 3 min
+**Screen:** Existing Elena Case → Case Overview / Benefits & Payments / AI Recommendations
+**Owner:** Lead presenter.
 
-**Say this:** When a constituent contacts Social Security about a missing payment, the CSR needs to understand more than just the reason for the call. They need access to the constituent's benefit information, payment history, previous interactions and any outstanding service requests.
+**DEMO RECORD · existing Elena Case**
+Existing Elena demonstration Case — load your private Git profile for the case number.
+
+**Say this**
+When a constituent contacts Social Security about a missing payment, the CSR needs to understand more than just the reason for the call. They need access to the constituent's benefit information, payment history, previous interactions and any outstanding service requests.
 
 Rather than requiring the CSR to piece this information together across multiple applications, we're bringing the relevant information into a single workspace.
 
-### A. Case Overview
+**POWERPOINT · optional Slide 5 — From Disconnected Systems to One Connected Workspace**
+Show slide 5 if time permits. Say: “Rather than replacing the systems where information lives, a connected workspace can bring the relevant information to the CSR through authorized integrations.” Return to Case Overview.
 
-**Action:** Confirm the existing Elena case and constituent details. Point out Service Type and Call Type if the approved form shows them; explain that the selected parent filters the available child types. Do not change the presenter record for a test.
+### Case Overview and classification
+**Click / show / do**
+Select Case Overview. Scroll to constituent details and Service Type / Call Type; point to the existing values and classification hierarchy.
 
-**Expected / verify:** Use actual existing labels, icons and values. The separate classification control has partial runtime acceptance; do not promise unverified view behavior.
+**Say this**
+The case provides the constituent context and organizes the service request. Service Type narrows the applicable Call Types.
 
-### B. Benefits & Payments
+### Benefits & Payments
+**Click / show / do**
+Select Benefits & Payments. Scroll to benefit and payment history, the masked destination, request status and related history.
 
-**Action:** Show relevant payment history, direct deposit context and existing histories. Point out masked destination and applicable request status; do not expose full account details.
+**Say this**
+The CSR can review recorded payment and request information together. A recorded request is not proof of a payment outcome.
 
-**Expected / verify:** Distinguish a reported missing payment from confirmed settlement or return.
+### AI Recommendations
+**Click / show / do**
+Select AI Recommendations. Point to the displayed recommendation and its basis.
 
-### C. AI Recommendations
+**Say this**
+Guidance helps the CSR identify what to review next. This existing recommendation is rule-based; AI-assisted research is the next step.
 
-**Action:** Show available recommendations and their basis. If the available output is rule-based, describe it as such.
+**Appendix (optional):**
+- Slide 30 — The Information CSRs Need, in Context: Relevant constituent and case information, organized around Elena's situation.
+- Slide 31 — A Connected View of the Constituent and Case: Case Overview brings classification, the reported issue and related activities together.
+- Slide 32 — Bringing Benefits and Payment Information Together: Contact, benefit and payment destination information, inside Elena's case.
+- Slide 33 — Direct Deposit Case Readiness: A read-only summary of the case, its verification readiness and what remains outstanding.
 
-**Expected / verify:** Relevant information and guidance in one workspace; no claim of AI generation from a rule-based result.
+**Rehearsal note · only if needed**
+Use actual labels and values; do not mutate classification for a test or infer settlement.
 
-**Fallback:** Use the prepared approved view; disclose any missing capability and proceed without mutation.
+**Close & Transition · say this**
+The Case workspace brings relevant information and service classification together without asking the CSR to reconstruct the constituent’s story. Let’s see how the Research Hub guides the CSR toward resolution.
 
-**Close & Transition:** The Case workspace brings relevant information and service classification together without asking the CSR to reconstruct the constituent’s story. Let’s see how the Research Hub guides the CSR toward resolution.
+## Research Hub — resolve and investigate — Phase 09 / 12 · 22:00–28:00 · 6 min
+**Screen:** SSA Agent Support → SSA Research Hub → Knowledge Center / Research / Human Review
+**Owner:** Lead presenter.
 
-## 9. Research Hub — resolve and investigate (6 min)
+**DEMO RECORD · existing Elena Case**
+Existing Elena demonstration Case — load your private Git profile for the case number.
 
-**Presenter:** Lead presenter. **Screen:** SSA Agent Support → SSA Research Hub → Knowledge Center.
-
-**Say this:** The Research Hub provides a guided resolution experience that adapts to the constituent's concern and the current state of the Case. Rather than requiring the CSR to determine which tools to use, the workspace guides them through resolution, AI-assisted research, human specialist collaboration and constituent communication. Each stage identifies what has been completed, what remains outstanding and what the CSR needs to do next.
+**Say this**
+The Research Hub provides a guided resolution experience that adapts to the constituent's concern and the current state of the Case. Rather than requiring the CSR to determine which tools to use, the workspace guides them through resolution, AI-assisted research, human specialist collaboration and constituent communication. Each stage identifies what has been completed, what remains outstanding and what the CSR needs to do next.
 
 An experienced CSR may already know which systems to check, which questions to ask and when additional investigation is necessary. However, that knowledge takes time to develop.
 
 By embedding that guidance directly into the workspace, we can help representatives follow a more consistent approach to researching and resolving constituent concerns.
 
-### A. Choose the research question
+### Select the research concern
+**Click / show / do**
+In SSA Agent Support, select SSA Research Hub. Open Knowledge Center → Direct Deposit Destination-Change Request → Choose a research question. Select the website-error / additional-verification option matching Elena’s online attempt.
 
-**Action:** Open Knowledge Center → Direct Deposit Destination-Change Request → Choose a research question. Select the option matching the unsuccessful online update/additional-verification concern; inspect the missing-payment path as appropriate. Confirm the selected concern.
+**Say this**
+Instead of asking the CSR to decide which tool to open, the selected concern brings the relevant guidance into the workflow. Elena’s missing payment remains a separate research question.
 
-**Expected / verify:** An appropriate question is chosen. Selection is navigation, not a referral, verification or payment action.
+### Ask the contextual research agent
+**Click / show / do**
+In SSA Research Hub, select Research. Scroll to the embedded research agent; use the initial guidance prompt. Use the next prompts only if needed.
 
-### B. Representative Copilot Studio research
+**Say this**
+In the context of this case, the assistant can help organize the information, identify evidence gaps and suggest next steps. The CSR evaluates the response.
 
-**Action:** Open the contextual assistant in the resolution experience. Paste one prompt at a time; wait for and review each response before using the next.
-
-**Expected / verify:** The assistant should distinguish reported facts, permitted case evidence, public guidance and missing information. Do not promise retrieval unless the tool actually ran.
-
-**Agent prompt 1 — initial guidance:**
-
+**Agent prompt 1 — initial guidance**
 > What should I review for a constituent who has not received her expected Social Security payment and was unable to update her direct deposit information online because additional verification was required?
 
-**Agent prompt 2 — separate the issues:**
-
+**Agent prompt 2 — separate the issues**
 > What information should I review to determine whether the missing payment and the attempted direct deposit change are related? Separate confirmed facts from assumptions.
 
-**Agent prompt 3 — escalation decision:**
-
+**Agent prompt 3 — escalation decision**
 > What additional information or verification is required before this concern can be resolved, and when should I request assistance from a payment research specialist? Do not authorize or change anything.
 
-### C. Public policy guidance
+### Review the evidence and gaps
+**Click / show / do**
+Read the research agent response; point to the information it identifies and what remains unknown.
 
-**Action:** Open Public Policy Guidance if available. Review actual source/citation and return to the selected concern.
+**Say this**
+We now have a clearer understanding of what can be established from the available information and what still requires investigation. A policy reference is useful only when it is actually available.
 
-**Expected / verify:** Policy does not prove case facts. Do not present an unsupported reference as retrieved.
-
-**Policy-only prompt:**
-
+**Optional agent question — guidance and sources**
 > What official SSA guidance should a representative review when a direct deposit change encounters a portal problem? Identify limitations and cite the sources.
 
-### D. Decision to request human research
+### Decision to request human research
+**EXISTING DATA · research request**
+The active specialist request is already linked to Elena’s original Case. Show the saved request instead of creating a duplicate.
 
-**Action:** Explain first-contact resolution where possible; when the evidence is insufficient, the Research action prepares the question and supporting information. Elena already has an active investigation; do not submit another.
+**Click / show / do**
+Select the Research action if the current concern offers it. Open Human Review → Specialist Research Request; show the existing research question and supporting information.
 
-**Expected / verify:** The saved existing request is the bridge to human review. Show its current state rather than manufacture a fresh handoff.
+**Say this**
+The CSR has attempted resolution with the information and guidance available. In this case the cause of the missing payment remains unresolved, so the next step is to bring in specialized expertise. A structured research request carries the question and context forward; the CSR retains ownership and can follow the investigation without making Elena repeat her story.
 
-**Fallback:** Use the prepared approved view; disclose any missing capability and proceed without mutation.
+**Appendix (optional):**
+- Slide 34 — Beyond Information Access: Guided Resolution: “The Research Hub provides a guided resolution experience that adapts to the constituent's concern and the current state of the Case.”
+- Slide 35 — Guided Resolution Through the Research Hub: The Research Hub guides each stage of resolution, right beside Elena's case.
+- Slide 36 — Start with the Concern, Not the Tool: The CSR selects the specific concern, and the guidance becomes more relevant.
+- Slide 37 — Understanding the Constituent's Specific Concern: The first step confirms which concern Elena reported before research begins.
+- Slide 38 — A Structured Path from Concern to Resolution: The same four stages organize the Research Hub. Human Review is used only when it is needed.
+- Slide 39 — Empowering CSRs with Contextual AI: A Copilot Studio research assistant supports the research. People make the sensitive decisions.
+- Slide 40 — AI-Assisted Payment Research: Copilot Studio agents open inside the case, so research stays in the workspace.
 
-**Close & Transition:** The Research Hub combines guided processes and AI-assisted research to support consistent resolution and identify when specialist review is needed. Let’s follow the research request into the payment specialist’s workspace.
+**Rehearsal note · only if needed**
+Public policy is not a separate live navigation stop. When the agent or request action is unavailable, use slides 34–41; current Human Review agent availability is being checked separately.
 
-## 10. Payment specialist handoff — A through F (6 min)
+**Close & Transition · say this**
+The Research Hub combines guided processes and AI-assisted research to support consistent resolution and identify when specialist review is needed. Let’s follow the research request into the payment specialist’s workspace.
 
-**Presenter:** Lead presenter. **Screen:** Research Hub → Human Review → Payment Research Operations.
+## Payment specialist handoff — A through F — Phase 10 / 12 · 28:00–34:00 · 6 min
+**Screen:** Research Hub → Human Review → Payment Research Operations
+**Owner:** Lead presenter.
 
-**Say this:** Not every constituent concern can be resolved during the initial interaction. In some circumstances, additional research or specialized expertise is required.
+**DEMO RECORD · existing Elena Case**
+Existing Elena demonstration Case — load your private Git profile for the case number.
+
+**Say this**
+Not every constituent concern can be resolved during the initial interaction. In some circumstances, additional research or specialized expertise is required.
 
 Rather than requiring the CSR to reconstruct the situation for another employee, the research request carries forward the relevant Case context, the question that needs to be answered and the information already collected.
 
 The specialist can focus on investigating the issue while the originating CSR retains responsibility for the constituent's Case. The assigned Task is intended to load the investigation context automatically; the specialist remains responsible for the determination.
 
-### A. Representative prepares the referral
+**POWERPOINT · Slide 6 — When Additional Expertise Is Required**
+Show slide 6. Say: “We are escalating the investigation, not the constituent relationship. The CSR prepares a structured request; the specialist investigates and returns findings to the same Case.” Return to Human Review.
 
-**Action:** In Research / Human Review, locate the existing request, read the question and supporting information, and inspect its status. Explain how a new request would be saved/submitted under the applicable controls, but do not duplicate Elena's active Task.
+### Show the existing research request
+**EXISTING DATA · linked research Task**
+Use the existing active Task; no new referral or assignment is planned. The copyable question and supporting information below describe the existing request.
 
-**Expected / verify:** The corrected existing request matches the two reported concerns. An active Task is already in progress; no new referral is necessary.
+**Click / show / do**
+In Human Review, open Specialist Research Request; point to Research question, Supporting information and the saved status.
 
-**Research question:**
+**Say this**
+The specialist receives a scoped question and the information already collected. The request provides a clear investigation objective without transferring the Case.
 
+**Research question**
 > Investigate the reported missing Social Security payment and determine whether the attempted direct deposit change requires further specialist review.
 
-**Supporting information:**
-
+**Supporting information**
 > The constituent reports that her latest Social Security payment has not been received. She recently changed banks and attempted to update her direct deposit information online. The update could not be completed because additional verification was required. Review the available payment records, direct deposit change history and outstanding verification requirements to determine appropriate next steps.
 
-### B. Switch to the specialist
+### Open Payment Research Operations
+**DEMO RECORD · specialist Task**
+Payment Research – existing Elena Case; open In Progress, not the completed historical investigation.
 
-**Action:** Open the separate Payment Research Operations application. Point to workload metrics, filters and the In Progress worklist. Open the prepared active Elena investigation; match the originating case and request before proceeding.
+**Click / show / do**
+Switch to Payment Research Operations. Show the workload metrics and In Progress worklist; open Elena’s active investigation.
 
-**Expected / verify:** The actual active worklist and existing investigation establish continuity. Do not imply a newly assigned or accepted item if it was already in progress.
+**Say this**
+The specialist works from a dedicated operational workspace. Because the investigation is linked to a Case, the work can be tracked separately from the constituent conversation.
 
-### C. Orient the specialist form
+### Orient the specialist form
+**Click / show / do**
+Point to Investigation Details and Payment Research Agent on the left, then Specialist Findings & Determination on the right. Read Research question and Supporting information.
 
-**Action:** Show Investigation Details and Payment Research Agent on the left; Specialist Findings & Determination on the right. Read the native Research question and Supporting information fields.
+**Say this**
+The specialist receives the investigation context as native record information. The form puts the question, research assistance and findings together.
 
-**Expected / verify:** Opening the assigned Task is the intended trigger for automatic context loading and initial investigation. Confirm the matching Task, Case, constituent, research question and supporting information in the agent before proceeding. Do not mistake the Task subject for the research question or claim automatic loading if it fails.
+### Task-driven research
+**Click / show / do**
+Allow the Payment Research Agent to initialize with the Task context. Point to the loaded question and initial research; use a follow-up only if needed.
 
-### D. Automatic Task-driven research
+**Say this**
+The embedded assistant can consume the assigned investigation context without the specialist having to retype identifiers. It helps organize evidence; the specialist remains accountable for the determination.
 
-**Action:** Allow the embedded Payment Research Agent to load the selected Task context and initiate research. No opening prompt is required in the intended flow. Review the actual evidence and uncertainty. Use the following copyable questions only if clarification is needed; skip them in the normal path.
-
-**Expected / verify:** The updated agent source is reconciled but republication and native automatic investigation are not confirmed. A prior bounded terminal check returned Further evidence required. If context is missing or mismatched, stop and use the read-only fallback; do not infer payment settlement.
-
-**Optional follow-up 1 — evidence:**
-
+**Optional follow-up 1 — evidence**
 > Review the permitted selected research context. Separate confirmed facts, missing information and policy guidance. Do not infer payment settlement.
 
-**Optional follow-up 2 — evidence gaps:**
-
+**Optional follow-up 2 — evidence gaps**
 > Which recorded evidence supports that explanation, and what is still unknown? Is there an authoritative payment trace, bank confirmation or Treasury return, or is it unavailable?
 
-**Optional follow-up 3 — verification:**
-
+**Optional follow-up 3 — verification**
 > Is that a persisted verification outcome or only session readiness? Do not perform or override verification.
 
-**Optional follow-up 4 — proposed findings:**
-
+**Optional follow-up 4 — proposed findings**
 > Propose a classification, investigation summary, confirmed evidence and outstanding questions for specialist review. Use only permitted evidence, distinguish reported circumstances from confirmed facts, and do not save, complete or authorize anything.
 
-### E. Generate / Apply Findings and human review
+### Generate and review findings
+**DATA UPDATE · reviewed native Task findings (conditional)**
+Generate produces a proposal; Apply fills the four Task fields. Native Save persists them only after actual human review on an authorized rehearsal record. Otherwise show the controls and existing saved values.
 
-**Action:** On a separately authorized recoverable rehearsal record only: select Generate Findings to produce the structured proposal from the loaded Task context. Check correlation and evidence, select Apply Findings, review/edit the four native fields, Save and reload to verify. Manual chat prompts are optional, not prerequisites. On the protected presentation record, point to the controls without generating or applying if mutation is possible.
+**Click / show / do**
+Select Generate Findings when the agent is ready. Show the proposal; where authorized, select Apply Findings, review/edit the four native fields, then Save.
 
-**Expected / verify:** A Copilot proposal is not a human determination. The four fields are classification, investigation summary, confirmed evidence and outstanding questions. Do not prefill fabricated findings.
+**Say this**
+AI can prepare a structured proposal. The specialist reviews the classification, investigation summary, confirmed evidence and outstanding questions before applying or saving them. That is human-reviewed documentation, not an autonomous payment decision.
 
-**Optional refinement prompt:**
-
+**Optional refinement prompt**
 > Revise the draft using only the evidence already confirmed. State the outstanding questions and supported classification. Do not treat my conversational response as authorization.
 
-### F. Complete and return
+### Complete and return findings
+**DATA UPDATE · Task completion (conditional)**
+Mark Complete changes the Task status. Use only after actual specialist review, saved findings and owner authorization; otherwise describe it and return to the existing Case.
 
-**Action:** Describe standard Mark Complete after actual human review and verified persistence; only execute on a separately authorized record. Return to the originating representative's case and inspect Human Review for the associated returned findings.
+**Click / show / do**
+Show Mark Complete. If the reviewed Task has been saved and completion is authorized, select Mark Complete; otherwise leave it In Progress. Switch back to the originating Case.
 
-**Expected / verify:** Task completion, Case display and representative review are separate checkpoints. The active presentation investigation has no saved native findings. Do not complete it or imply a returned result.
+**Say this**
+Once the specialist has reviewed and recorded the determination, the intended closed-loop step is to return those findings to the CSR. Completing the investigation is not closing Elena’s Case.
 
-**Fallback:** Preferred presentation: existing In Progress Elena investigation, current request and safe read-only research. If automatic context is unavailable, explain the intended Task-driven flow and use optional questions only when context is confirmed. If native interaction is blocked, explain the remaining lifecycle using the form and explicitly labeled proposed workflow; do not substitute another constituent's completed findings or claim a completed investigation.
+**Appendix (optional):**
+- Slide 41 — When Additional Expertise Is Required: The CSR attempts resolution first and requests specialist research only when it is needed.
+- Slide 42 — Six Specialist Handoff Activities: The CSR keeps Elena's case; the specialist investigates and returns findings.
+- Slide 43 — Requesting Payment Specialist Assistance: For deeper expertise, the CSR prepares a structured request.
+- Slide 44 — A Dedicated Workspace for Payment Research Specialists: A separate operational experience where specialists identify and accept available investigations.
+- Slide 45 — Visibility into the Specialist Investigation: A specialist investigates; Elena's case stays with her CSR.
+- Slide 46 — Bringing the Right Information to the Specialist: AI helps review information and guidance; the specialist owns the determination.
+- Slide 47 — Returning Findings to the CSR: The specialist's findings return to Elena's case for the originating CSR.
 
-**Close & Transition:** Case-based specialist collaboration is designed to preserve investigation context, continuity and human accountability. Let’s return to the originating CSR to see how a reviewed outcome would inform the response to Elena.
+**Rehearsal note · only if needed**
+Native automatic context and Generate/Apply/Save were observed in three controlled sessions. Startup may take about a minute. Human Task completion and originating Case return remain conditional. Do not create a duplicate referral, substitute another constituent or invent a finding.
 
-## 11. Return, communicate and resolve (3 min)
+**Close & Transition · say this**
+Case-based specialist collaboration is designed to preserve investigation context, continuity and human accountability. Let’s return to the originating CSR to see how a reviewed outcome would inform the response to Elena.
 
-**Presenter:** Lead presenter. **Screen:** Originating Case → Research Hub → Human Review / Communicate / Review & Resolution.
+## Return, communicate and resolve — Phase 11 / 12 · 34:00–37:00 · 3 min
+**Screen:** Originating Case → Research Hub → Human Review / Communicate / Review & Resolution
+**Owner:** Lead presenter.
 
-**Say this:** From the constituent's perspective, it shouldn't matter how many people or departments were involved in investigating their concern.
+**DEMO RECORD · existing Elena Case**
+Existing Elena demonstration Case — load your private Git profile for the case number.
+
+**Say this**
+From the constituent's perspective, it shouldn't matter how many people or departments were involved in investigating their concern.
 
 What matters is that someone understands their situation, can explain the outcome and can outline what happens next.
 
 By bringing the specialist's recorded findings back into the originating Case, the CSR can review the outcome, prepare an appropriate response and document the interaction. This is the intended closed-loop experience; receiving a proposal alone does not resolve the concern.
 
-### A. Inspect the return
+### Review the investigation outcome
+**Click / show / do**
+Return to the original Elena Case → SSA Agent Support → SSA Research Hub → Human Review. Open the associated findings and current Task status.
 
-**Action:** Return to the same Elena case. Confirm association and the actual investigation state. Inspect returned findings only if genuinely available.
+**Say this**
+This is where the CSR regains the investigation context. If the investigation is pending, the CSR can explain what remains outstanding; if a reviewed finding is available, it informs the next steps.
 
-**Expected / verify:** If still In Progress, state that the investigation is pending; no invented disposition.
+### Prepare constituent communication
+**DEMO DATA · response preparation**
+Prepare draft text only; no message is sent or call placed.
 
-### B. Prepare a constituent response
+**Click / show / do**
+Select Communicate. Open the channel actually available (Phone or Chat; SMS only if present). Review the draft wording.
 
-**Action:** Open Communicate. Show the available Phone, SMS and Chat preparation options as actually rendered. Prefer Chat if available, otherwise describe the available channel and review wording; keep it unsent.
+**Say this**
+The CSR can prepare a response based on the recorded findings, not an unsupported assumption. The message can explain the outcome or what additional information is needed.
 
-**Expected / verify:** A reviewed draft is not delivery. Only describe supported channels. Phone is talking points; chat may be local preparation; SMS is an unsent draft if available.
-
-**Pending investigation response:**
-
+**Pending investigation response**
 > Elena, thank you for your patience. We are reviewing your reported missing payment and your attempted online direct deposit update separately. Additional evidence or verification is still required. We will explain the appropriate next steps when the review is complete.
 
-**Completed investigation opening — conditional:**
-
+**Completed investigation opening — conditional**
 > Elena, thank you for your patience. Our payment research specialist has completed the review. I'd like to explain the recorded findings and any remaining verification or next steps.
 
-**AI response prompt:**
-
+**AI response prompt**
 > Draft a concise constituent-facing response based only on the recorded, human-reviewed findings and current verification status. Clearly state what remains unknown. Do not promise payment, change a destination, send or close anything.
 
-### C. Case disposition
+### Review case disposition
+**EXISTING DATA · Case stays open**
+Show the resolution fields; no new Case, payment change or closure is planned.
 
-**Action:** Show Review & Resolution and describe recording the outcome, remaining activities and closure criteria. Leave the existing presentation Case open.
+**Click / show / do**
+Open Review & Resolution. Point to the case brief, remaining checklist and resolution fields.
 
-**Expected / verify:** An active investigation, a draft or a completed Task alone does not establish Case closure. No real payment or direct deposit change is demonstrated.
+**Say this**
+The investigation, follow-up and Case disposition are different milestones. The CSR determines when the matter is ready for appropriate resolution.
 
-**Fallback:** Use the prepared approved view; disclose any missing capability and proceed without mutation.
+**Appendix (optional):**
+- Slide 48 — Returning the Outcome to the Constituent: AI helps prepare the message from the returned findings; the CSR reviews it before it is shared.
+- Slide 49 — Preparing a Constituent Communication: Returned findings become a reviewed response to Elena.
+- Slide 50 — Completing the Service Process: Three distinct operational milestones lead to an appropriate case resolution.
+- Slide 51 — Review and Resolution: The case brief, checklist review and resolution fields the CSR completes.
 
-**Close & Transition:** The CSR remains responsible for communicating supported findings, documenting the interaction and determining readiness for resolution. Let’s now look at how supervisors gain visibility across these service activities.
+**Rehearsal note · only if needed**
+No outbound communication or Case closure; if findings have not returned, give the pending-investigation response.
 
-## 12. Dashboards and executive close (3 min)
+**Close & Transition · say this**
+The CSR remains responsible for communicating supported findings, documenting the interaction and determining readiness for resolution. Let’s now look at how supervisors gain visibility across these service activities.
 
-**Presenter:** Lead presenter. **Screen:** SSA Benefits Management → Agent Workload / Supervisor Operations / Supervisor Dashboard.
+## Dashboards and executive close — Phase 12 / 12 · 37:00–40:00 · 3 min
+**Screen:** SSA Benefits Management → Agent Workload / Supervisor Operations / Supervisor Dashboard
+**Owner:** Lead presenter.
 
-**Say this:** We've been looking at this experience from the perspective of an individual constituent and CSR. But what happens when an organization is managing thousands of these interactions?
+**Say this**
+We've been looking at this experience from the perspective of an individual constituent and CSR. But what happens when an organization is managing thousands of these interactions?
 
 Supervisors need visibility into workloads, outstanding investigations, employee capacity and where additional attention may be required.
 
 The same connected service experience can provide the foundation for that operational visibility.
 
-### A. Agent Workload
+### CSR workload
+**Click / show / do**
+Open Agent Workload. Point to assigned cases, tasks and current filters.
 
-**Action:** Open Agent Workload. Show workload and current items, using the actual available scope and filters.
+**Say this**
+CSRs can see what needs their attention and prioritize service work.
 
-**Expected / verify:** Distinguish backlog, current assignments and period-based activity.
+### Supervisor operations
+**Click / show / do**
+Open Supervisor Operations, then Supervisor Dashboard. Point to workload, investigation status and available trend visualizations.
 
-### B. Supervisor Operations / Supervisor Dashboard
+**Say this**
+Supervisors gain visibility into the work across the team, not just an isolated interaction.
 
-**Action:** Show Supervisor Operations, then Supervisor Dashboard. Point to the actual visualizations, workload/operational metrics and any source-unavailable label. The specialist worklist was already shown during handoff.
+### Executive recap
+**POWERPOINT · Slide 7 — One Constituent. One Connected Service Journey.**
+Show slide 7 after supervisor dashboards. Recap the six outcomes as intended capabilities and what was actually demonstrated; then invite questions.
 
-**Expected / verify:** Do not invent counts or infer assignment/settlement from a chart.
+**Click / show / do**
+Switch to PowerPoint slide 7. Point to the six outcomes.
 
-### C. Close
+**Say this**
+One constituent, one connected service journey: natural engagement, a unified CSR experience, AI-assisted work, specialist collaboration, accountable resolution and operational visibility. This pattern could be adapted to additional service processes.
 
-**Action:** Return to the original case or journey slide. Summarize natural engagement, intent, guided verification, contextual research, human specialist collaboration and accountable communication.
+**Appendix (optional):**
+- Slide 52 — Completing the Service Interaction: Supervisors see case status, task completion and resolution trends across the team.
+- Slide 53 — CSR and Supervisor Insights: Different perspectives on the same service operation.
+- Slide 54 — CSR Workload Dashboard: Each CSR sees their workload, task progress and verification readiness.
+- Slide 55 — Direct Deposit Requests Across the Team: Direct deposit requests with status, priority, owner and timing in one shared view.
 
-**Expected / verify:** Use past tense only for what was actually shown. Invite questions.
+**Rehearsal note · only if needed**
+Use only actual dashboard values; close with observed results and clearly conditional planned capabilities.
 
-**Fallback:** Use the prepared approved view; disclose any missing capability and proceed without mutation.
+**Close & Transition · say this**
+Operational dashboards connect individual service interactions with broader workload, ownership and accountability. Together, these capabilities illustrate a proposed connected constituent service experience, and I welcome your questions.
 
-**Close & Transition:** Operational dashboards connect individual service interactions with broader workload, ownership and accountability. Together, these capabilities illustrate a proposed connected constituent service experience, and I welcome your questions.
-
-## Closing
-
-Summarize the actual demonstrated engagement, intent, verification, research and human review. Where the specialist has not completed the work, state the next steps. The 40-minute route excludes Q&A; invite questions at the end.
-
-## Presenter editing and completion (P010-13)
-
-- Edit the title or narrative in a phase, subsection or preflight card using the inline **Edit** control; **Save** stores plain-text edits in this browser, and **Cancel** discards the current edit. Phase editing covers the phase's own text; edit subsection text with its own control. Timings and control labels are fixed.
-- **Done** collapses a phase or subsection and records completion locally; **Reopen** expands it and clears that completion flag. Printing includes collapsed content.
-- **Export HTML** downloads a standalone copy with saved text, not a public update. **Reset text** restores the loaded edition's original wording without resetting completion or timer. The existing Reset checkmarks and Reset timer controls remain separate. Avoid entering private data; local edits are not synchronized between browsers.
-
-## Private Git text profiles
-
-The existing P010-13 toolbar has **Git Sync**. Save/Cancel remain browser-local. To sync across machines, use a private GitHub repository with an initialized `presenter/p010-13-profile` branch and `docs/presenter/p010-13-profile.json`. The repository name is supplied at runtime, never embedded in this public artifact. Connect with a short-lived fine-grained token limited to that repository (Contents read/write); token permissions are repository-wide, so use the tokenless Download/Import profile workflow with GitHub Desktop or VS Code if preferred. Direct sync verifies private visibility, uses only the isolated branch and file, checks blob SHA conflicts, and confirms writes with readback. **Load from Git** applies the current text locally; **Version history** and **Restore locally** recover an earlier profile without rewriting history. **Save to Git** creates a new commit after confirmation. Tokens remain in memory until disconnect/reload; no token is serialized. Completion and timer remain local. The public presenter and its original wording are unchanged.

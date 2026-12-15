@@ -7,7 +7,7 @@
   "description": "Twelve-phase voice-first December 17 constituent journey with research and specialist handoff.",
   "visibility": "public-presentation-only",
   "source_readiness": "READY",
-  "default_variant": "P010-13",
+  "default_variant": "P010-15",
   "index": "index.html",
   "runbook": {
     "id": "P010-B",
@@ -18,19 +18,30 @@
     "source": "p010-q-quality.md",
     "percentage": 90,
     "letter": "A-",
-    "reviewed_on": "2026-12-14"
+    "reviewed_on": "2026-12-15"
   },
   "versions": [
     {
+      "id": "P010-15",
+      "label": "Version 3 — Day of Demo presenter",
+      "duration_minutes": 40,
+      "html": "p010-15-presenter-40min-v3.html",
+      "notes_id": "P010-16",
+      "notes": "p010-16-presenter-40min-v3.md",
+      "version": 3,
+      "current": true,
+      "status": "current"
+    },
+    {
       "id": "P010-13",
-      "label": "Version 2 — December 17 40-minute presenter",
+      "label": "Version 2 — preserved operational talk track",
       "duration_minutes": 40,
       "html": "p010-13-presenter-40min-v2.html",
       "notes_id": "P010-14",
       "notes": "p010-14-presenter-40min-v2.md",
       "version": 2,
-      "current": true,
-      "status": "current"
+      "current": false,
+      "status": "historical"
     },
     {
       "id": "P010-11",
@@ -164,6 +175,16 @@
       "id": "P010-14",
       "type": "speaker-notes",
       "path": "p010-14-presenter-40min-v2.md"
+    },
+    {
+      "id": "P010-15",
+      "type": "html-presenter",
+      "path": "p010-15-presenter-40min-v3.html"
+    },
+    {
+      "id": "P010-16",
+      "type": "speaker-notes",
+      "path": "p010-16-presenter-40min-v3.md"
     }
   ],
   "owner_approval_required_for_public_updates": true,
@@ -171,8 +192,8 @@
   "checks": {
     "inline_javascript": "passed",
     "link_targets": "source_verified",
-    "browser_visual": "version_2_not_verified",
-    "pages_live": "pending_version_2_deployment"
+    "browser_visual": "version_3_not_verified",
+    "pages_live": "pending_version_3_deployment"
   },
   "redirects_required": false,
   "grade": {
@@ -215,7 +236,7 @@
     "copy_button_count": 26,
     "phase_count": 12,
     "voice": "rehearsed holiday, interruption, simpler wording, optional Spanish and readback; end call before separate portal chat",
-    "specialist": "Task-driven automatic context and initial investigation intended; optional follow-ups; Generate/Apply and human review; republication and native lifecycle not confirmed",
+    "specialist": "Native automatic context, Generate/Apply and Save observed in controlled sessions; full completion/return conditional",
     "close_transition": {
       "count": 12,
       "format": "Two spoken sentences per phase: capability summary and next-phase bridge; final phase bridges to Q&A"
@@ -253,6 +274,34 @@
       "local_storage": "separate from P010-11",
       "git_profile": "version-specific isolated profile; no automatic migration",
       "validation": "static validation passed: 12 phases/40 minutes, 26 unchanged prompts, 12 transitions, unchanged actions, valid anchors and matching notes/runbook; timed dress rehearsal and live browser not yet verified"
+    },
+    "version_3": {
+      "date": "2026-12-15",
+      "artifacts": [
+        "P010-15",
+        "P010-16",
+        "P010-B"
+      ],
+      "baseline": "P010-13",
+      "phase_count": 12,
+      "total_minutes": 40,
+      "copy_button_count": 26,
+      "close_transition_count": 12,
+      "deck_slide_count": 55,
+      "planned_live_slide_cues": [
+        5,
+        6,
+        7
+      ],
+      "optional_slide_cues": [
+        5
+      ],
+      "scope": "All 39 live actions now have speakable narration; verification/test language moved to closed rehearsal notes; portal and ten-step sidecar explanation; existing case and conditional new-data cues; appendix slide references by phase; independent profile",
+      "source_review": "Owner-supplied Day of Demo deck; current specialist source review and three controlled Generate/Apply/Save sessions. Existing case number stored only in private profile, not public content.",
+      "static_validation": "PASS",
+      "browser_validation": "NOT_VERIFIED at commit; local Chromium executable unavailable",
+      "live_authenticated_sync": "OWNER_TOKEN_REQUIRED",
+      "timed_rehearsal": "NOT_VERIFIED"
     }
   }
 }

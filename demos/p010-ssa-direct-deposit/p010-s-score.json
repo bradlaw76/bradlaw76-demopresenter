@@ -3,7 +3,7 @@
   "collection_id": "P010",
   "artifact_id": "P010-S",
   "title": "SSA Direct Deposit — Numeric Presenter Quality Score",
-  "assessment_date": "2026-12-14",
+  "assessment_date": "2026-12-15",
   "source_readiness": "READY",
   "scope": "presentation-artifact-quality-only",
   "category_scores": [
@@ -114,9 +114,9 @@
   "verification": {
     "source": "READY",
     "html_js_static": "PASS",
-    "browser_visual": "DESKTOP_RUNTIME_PARTIAL_VERIFIED",
+    "browser_visual": "VERSION_3_NOT_VERIFIED",
     "keyboard_accessibility": "NOT_VERIFIED",
-    "pages_live": "VERIFIED_2026_12_15",
+    "pages_live": "PENDING_VERSION_3_DEPLOYMENT",
     "live_integration": "PARTIAL_NOT_GRADED"
   },
   "scoring_note": "This score measures source-grounded public presenter quality, not live operational, financial, identity or agency integration acceptance.",
@@ -187,5 +187,33 @@
     "static_validation": "PASS",
     "browser_validation": "NOT_VERIFIED",
     "live_authenticated_sync": "OWNER_TOKEN_REQUIRED"
+  },
+  "version_3": {
+    "date": "2026-12-15",
+    "artifacts": [
+      "P010-15",
+      "P010-16",
+      "P010-B"
+    ],
+    "baseline": "P010-13",
+    "phase_count": 12,
+    "total_minutes": 40,
+    "copy_button_count": 26,
+    "close_transition_count": 12,
+    "deck_slide_count": 55,
+    "planned_live_slide_cues": [
+      5,
+      6,
+      7
+    ],
+    "optional_slide_cues": [
+      5
+    ],
+    "scope": "All 39 live actions now have speakable narration; verification/test language moved to closed rehearsal notes; portal and ten-step sidecar explanation; existing case and conditional new-data cues; appendix slide references by phase; independent profile",
+    "source_review": "Owner-supplied Day of Demo deck; current specialist source review and three controlled Generate/Apply/Save sessions. Existing case number stored only in private profile, not public content.",
+    "static_validation": "PASS",
+    "browser_validation": "NOT_VERIFIED at commit; local Chromium executable unavailable",
+    "live_authenticated_sync": "OWNER_TOKEN_REQUIRED",
+    "timed_rehearsal": "NOT_VERIFIED"
   }
 }
