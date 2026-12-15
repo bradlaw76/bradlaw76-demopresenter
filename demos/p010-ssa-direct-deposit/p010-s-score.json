@@ -171,5 +171,21 @@
     "mocked_git_api": "PASS",
     "live_authenticated_sync": "OWNER_TOKEN_REQUIRED",
     "score_unchanged": true
+  },
+  "version_2": {
+    "date": "2026-12-15",
+    "artifacts": [
+      "P010-13",
+      "P010-14",
+      "P010-B"
+    ],
+    "score_unchanged": true,
+    "phase_count": 12,
+    "total_minutes": 40,
+    "copy_button_count": 26,
+    "close_transition_count": 12,
+    "static_validation": "PASS",
+    "browser_validation": "NOT_VERIFIED",
+    "live_authenticated_sync": "OWNER_TOKEN_REQUIRED"
   }
 }

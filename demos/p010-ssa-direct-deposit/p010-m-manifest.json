@@ -7,7 +7,7 @@
   "description": "Twelve-phase voice-first December 17 constituent journey with research and specialist handoff.",
   "visibility": "public-presentation-only",
   "source_readiness": "READY",
-  "default_variant": "P010-11",
+  "default_variant": "P010-13",
   "index": "index.html",
   "runbook": {
     "id": "P010-B",
@@ -22,14 +22,26 @@
   },
   "versions": [
     {
+      "id": "P010-13",
+      "label": "Version 2 — December 17 40-minute presenter",
+      "duration_minutes": 40,
+      "html": "p010-13-presenter-40min-v2.html",
+      "notes_id": "P010-14",
+      "notes": "p010-14-presenter-40min-v2.md",
+      "version": 2,
+      "current": true,
+      "status": "current"
+    },
+    {
       "id": "P010-11",
-      "label": "December 17 40-minute presenter",
+      "label": "Version 1 — preserved December 17 40-minute presenter",
       "duration_minutes": 40,
       "html": "p010-11-presenter-40min.html",
       "notes_id": "P010-12",
       "notes": "p010-12-presenter-40min.md",
-      "current": true,
-      "status": "current"
+      "current": false,
+      "status": "historical",
+      "version": 1
     },
     {
       "id": "P010-1",
@@ -142,6 +154,16 @@
       "id": "P010-12",
       "type": "speaker-notes",
       "path": "p010-12-presenter-40min.md"
+    },
+    {
+      "id": "P010-13",
+      "type": "html-presenter",
+      "path": "p010-13-presenter-40min-v2.html"
+    },
+    {
+      "id": "P010-14",
+      "type": "speaker-notes",
+      "path": "p010-14-presenter-40min-v2.md"
     }
   ],
   "owner_approval_required_for_public_updates": true,
@@ -149,8 +171,8 @@
   "checks": {
     "inline_javascript": "passed",
     "link_targets": "source_verified",
-    "browser_visual": "desktop_runtime_partial_verified",
-    "pages_live": "verified_on_2026-12-15"
+    "browser_visual": "version_2_not_verified",
+    "pages_live": "pending_version_2_deployment"
   },
   "redirects_required": false,
   "grade": {
@@ -213,6 +235,24 @@
       "sync": "explicit Git save/load, history/restore, tokenless JSON import/export",
       "security": "private target required; ephemeral fine-grained token; isolated branch and file; no repository name or credential embedded",
       "verification": "static and mocked API tests passed; real authenticated browser sync requires owner token"
+    },
+    "version_2": {
+      "date": "2026-12-15",
+      "baseline": "P010-11",
+      "artifact": "P010-13",
+      "notes": "P010-14",
+      "phase_narrative_updates": [
+        5,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "scope": "Owner-supplied operational narration, CSR terminology and matching closing transitions. Existing sequence, prompts and 40-minute budget preserved; no private working-session references or native application claims.",
+      "local_storage": "separate from P010-11",
+      "git_profile": "version-specific isolated profile; no automatic migration",
+      "validation": "static validation passed: 12 phases/40 minutes, 26 unchanged prompts, 12 transitions, unchanged actions, valid anchors and matching notes/runbook; timed dress rehearsal and live browser not yet verified"
     }
   }
 }
