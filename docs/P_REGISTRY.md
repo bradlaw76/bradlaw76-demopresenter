@@ -13,8 +13,10 @@
 | P010-5 | notes historical 40min | `demos/p010-ssa-direct-deposit/p010-5-presenter-40min.md` |
 | P010-6 | notes historical 13min | `demos/p010-ssa-direct-deposit/p010-6-presenter-13min.md` |
 | P010-7 | notes historical 52min | `demos/p010-ssa-direct-deposit/p010-7-presenter-52min.md` |
-| P010-11 | presenter current 40min | `demos/p010-ssa-direct-deposit/p010-11-presenter-40min.html` |
-| P010-12 | notes current 40min | `demos/p010-ssa-direct-deposit/p010-12-presenter-40min.md` |
+| P010-11 | presenter Version 1 preserved 40min | `demos/p010-ssa-direct-deposit/p010-11-presenter-40min.html` |
+| P010-12 | notes Version 1 preserved 40min | `demos/p010-ssa-direct-deposit/p010-12-presenter-40min.md` |
+| P010-13 | presenter current Version 2 40min | `demos/p010-ssa-direct-deposit/p010-13-presenter-40min-v2.html` |
+| P010-14 | notes current Version 2 40min | `demos/p010-ssa-direct-deposit/p010-14-presenter-40min-v2.md` |
 | P010-B | runbook | `demos/p010-ssa-direct-deposit/p010-b-runbook.md` |
 | P010-Q | quality | `demos/p010-ssa-direct-deposit/p010-q-quality.md` |
 | P010-G | grade | `demos/p010-ssa-direct-deposit/p010-g-grade.md` |
@@ -23,7 +25,7 @@
 | P010-R | readme | `demos/p010-ssa-direct-deposit/p010-r-readme.md` |
 | P010-M | manifest | `demos/p010-ssa-direct-deposit/p010-m-manifest.json` |
 
-**Next distinct collection:** P011 (subject to owner assignment and a fresh registry check). **Next numerical child for P010:** P010-13 (older numeric child IDs P010-4 and P010-8 through P010-10 were superseded and remain retired, not reusable).
+**Next distinct collection:** P011 (subject to owner assignment and a fresh registry check). **Next numerical child for P010:** P010-15 (older numeric child IDs P010-4 and P010-8 through P010-10 were superseded and remain retired, not reusable).
 
 Do **not** publish redirects or duplicate old unnumbered copies. The collection `index.html` belongs to the parent **P010**, while its presenters and notes are P010-N and its mandatory documents are P010-letter.
 

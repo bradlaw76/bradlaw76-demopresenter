@@ -2,7 +2,7 @@
 
 **December 14, 2026 · Source content READY · 90% / A−** (presentation quality only).
 
-[Current December 17 presenter](p010-11-presenter-40min.html) · [Notes](p010-12-presenter-40min.md) · [Collection home](index.html)
+[Current Version 2 presenter](p010-13-presenter-40min-v2.html) · [Version 2 notes](p010-14-presenter-40min-v2.md) · [Version 1 preserved](p010-11-presenter-40min.html) · [Collection home](index.html)
 
 | Phase | Presenter | Screen | Minutes |
 |---|---|---|---:|
@@ -22,7 +22,8 @@
 
 ## Versions
 
-- P010-11 / P010-12: current voice-first 40-minute route.
+- P010-13 / P010-14: Version 2 current voice-first 40-minute route, with refined operational narration and CSR terminology.
+- P010-11 / P010-12: Version 1 preserved verbatim; separate URL and saved profile.
 - [P010-1](p010-1-presenter-40min.html) / [P010-5](p010-5-presenter-40min.md): historical 40-minute edition; unchanged.
 - [P010-2](p010-2-presenter-13min.html) / [P010-6](p010-6-presenter-13min.md): historical 13-minute edition.
 - [P010-3](p010-3-presenter-52min.html) / [P010-7](p010-7-presenter-52min.md): historical 52-minute edition.

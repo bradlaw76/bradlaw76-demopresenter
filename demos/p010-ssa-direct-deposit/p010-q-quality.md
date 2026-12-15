@@ -2,7 +2,7 @@
 
 **December 14, 2026 · 90% / A− · Source content READY.** This is a static content assessment, not live integration acceptance.
 
-[Current presenter](p010-11-presenter-40min.html) · [Runbook](p010-b-runbook.md) · [Notes](p010-12-presenter-40min.md) · [Grade](p010-g-grade.md) · [Score](p010-s-score.json) · [Improvements](p010-i-improvements.md)
+[Current Version 2 presenter](p010-13-presenter-40min-v2.html) · [Version 1](p010-11-presenter-40min.html) · [Runbook](p010-b-runbook.md) · [Version 2 notes](p010-14-presenter-40min-v2.md) · [Grade](p010-g-grade.md) · [Score](p010-s-score.json) · [Improvements](p010-i-improvements.md)
 
 ## Source readiness
 
@@ -26,3 +26,6 @@ December 15 refinement: all 12 phases now have matching two-sentence Close & Tra
 December 15 interaction refinement: inline text editing with local persistence, phase/subsection Done and Reopen, standalone HTML export and separate text reset. Static comparison confirms unchanged narrative markup, 12 phases / 40 minutes, 26 copy controls, 12 transitions, unique IDs, valid fragment links and JavaScript syntax. Score remains 90/A−. Live Pages delivery confirmed for the interaction revision. Live Chrome: inline title, narrative, transition and multiline prompt Save; Cancel; refresh persistence; phase/subsection Done, refresh and Reopen; progress; text reset; copy; navigation, focus, timer; one-row toolbar; export download event. Exported file reopening, mobile/125% visual parity, comprehensive accessibility and print are not independently verified. Browser multiline edit added a trailing newline to the test prompt; reset restored exact original. No runtime errors observed.
 
 December 15 Git profile enhancement: existing narrative, phase count, timing and copy controls preserved. Static and mocked Git API checks passed for private-only target, UTF-8 save/readback, load, conflict rejection and input validation. Real authenticated browser sync requires an owner-supplied restricted token; no credential is published. Score unchanged.
+
+
+December 15 Version 2 narrative refinement: P010-13/P010-14 preserve Version 1 and all 12 phases, 26 copy-ready prompts, 12 transitions and 40 minutes. Owner-supplied operational wording replaces selected opening scripts; live integration claims remain conditional; separate profile identity prevents Version 1 edits from being overwritten. Existing 90/A− score retained without inflation; the Version 2 timing rehearsal and authenticated sync are not verified.
