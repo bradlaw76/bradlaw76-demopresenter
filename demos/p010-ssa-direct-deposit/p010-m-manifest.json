@@ -219,14 +219,14 @@
   "presentation_revision": {
     "date": "2026-12-14",
     "timing_minutes": [
-      2,
+      2.5,
       2,
       4,
       2,
       3,
       3,
       3,
-      3,
+      2.5,
       6,
       6,
       3,
@@ -344,6 +344,20 @@
         "static_validation": "PASS: 12 phases, 40 minutes, 39 spoken steps, 26 prompts, 2 post-intro slide cues, same Case, surviving edit IDs stable, anchors and JS parse.",
         "browser_validation": "NOT_VERIFIED for this revision"
       }
-    }
+    },
+    "baseline_timing_minutes": [
+      2,
+      2,
+      4,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6,
+      3,
+      3
+    ]
   }
 }
