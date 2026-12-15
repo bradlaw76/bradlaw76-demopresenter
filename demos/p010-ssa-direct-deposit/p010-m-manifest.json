@@ -149,8 +149,8 @@
   "checks": {
     "inline_javascript": "passed",
     "link_targets": "source_verified",
-    "browser_visual": "not_verified",
-    "pages_live": "pending_new_deployment"
+    "browser_visual": "desktop_runtime_partial_verified",
+    "pages_live": "verified_on_2026-12-15"
   },
   "redirects_required": false,
   "grade": {
@@ -205,7 +205,7 @@
       "completion": "persistent Done/Reopen for phases and subsections",
       "export": "standalone HTML, saved text embedded, no remote writes",
       "reset": "local text only; timer and completion reset remain separate",
-      "validation": "static checks passed; browser validation pending"
+      "validation": "Live Chrome: inline title, narrative, transition and multiline prompt Save; Cancel; refresh persistence; phase/subsection Done, refresh and Reopen; progress; text reset; copy; navigation, focus, timer; one-row toolbar; export download event. Exported file reopening, mobile/125% visual parity, comprehensive accessibility and print are not independently verified. Browser multiline edit added a trailing newline to the test prompt; reset restored exact original. No runtime errors observed."
     }
   }
 }
