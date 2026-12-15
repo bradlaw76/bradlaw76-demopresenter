@@ -40,7 +40,7 @@ Follow Elena's reported missing payment and unsuccessful online direct deposit c
 
 **Fallback:** Use the prepared approved view; disclose any missing capability and proceed without mutation.
 
-**Transition:** Let's introduce the constituent and the two issues that bring her to Social Security.
+**Close & Transition:** This scenario shows how a single service concern can bring AI, representatives and specialists into one coordinated experience. Let’s start with Elena and understand what brought her to Social Security.
 
 ## 2. Elena's online experience (2 min)
 
@@ -56,7 +56,7 @@ Follow Elena's reported missing payment and unsuccessful online direct deposit c
 
 **Fallback:** Use the prepared approved view; disclose any missing capability and proceed without mutation.
 
-**Transition:** First, let’s hear how Elena describes the problem by phone. Then we’ll show how she can get help through chat.
+**Close & Transition:** Elena’s experience highlights two distinct concerns that need to be understood before we can determine the appropriate next steps. Let’s hear how she can begin that conversation by phone.
 
 ## 3. Stage 1A · Voice with Sam (4 min)
 
@@ -140,7 +140,7 @@ Follow Elena's reported missing payment and unsuccessful online direct deposit c
 
 **Fallback:** If Sam stalls or misses the question, skip the remaining warm-up. State Elena’s two concerns once. If voice remains unavailable, explain the scenario and start the separate portal chat.
 
-**Transition:** Elena started with a general question about payment dates. Her own missing payment and the verification notice need a closer look. Let’s go back to the website, start a separate chat and follow that conversation into the representative’s workspace.
+**Close & Transition:** The voice experience illustrates how conversational AI can respond to natural questions and changing communication needs. Let’s now end the call and see how Elena can request assistance through a separate portal chat.
 
 ## 4. Stage 1B · Portal chat (2 min)
 
@@ -170,7 +170,7 @@ Follow Elena's reported missing payment and unsuccessful online direct deposit c
 
 **Fallback:** Show capture 1 and describe the offer. Use the sequence of approved captures if the live chat is unavailable.
 
-**Transition:** Elena wants someone to review both concerns. Let’s see what happens when she asks for a representative.
+**Close & Transition:** Portal chat gives Elena a way to explain her concerns while the verification notice is in front of her. Let’s see how that request can reach a representative.
 
 ## 5. Stage 2 · Chat handoff (3 min)
 
@@ -198,7 +198,7 @@ Follow Elena's reported missing payment and unsuccessful online direct deposit c
 
 **Fallback:** If routing stalls, show captures 2–4 as an earlier walkthrough. Avoid duplicate requests. Never present the waiting message as assignment.
 
-**Transition:** The summary tells us what Elena said. Now let’s see which service issue the Intent Agent identifies and what guidance it offers.
+**Close & Transition:** The chat handoff brings the conversation and its context into the representative’s workspace when routing succeeds. Let’s see how the Intent Agent can turn that conversation into actionable service context.
 
 ## 6. Stage 3 · Customer Intent Agent (3 min)
 
@@ -230,7 +230,7 @@ Follow Elena's reported missing payment and unsuccessful online direct deposit c
 
 **Fallback:** If recognition is slow or differs, use capture 5 as an earlier example and describe only what is visible.
 
-**Transition:** We know what Elena needs help with. We still need to establish who we’re speaking with. Let’s move to Super Six before reviewing account details.
+**Close & Transition:** The Intent Agent helps the representative understand why Elena is contacting Social Security without having to reconstruct the conversation. Now that we understand her concerns, let’s review the guided identity verification experience.
 
 ## 7. Super Six — guided verification (3 min)
 
@@ -252,7 +252,7 @@ Follow Elena's reported missing payment and unsuccessful online direct deposit c
 
 **Fallback:** Use the prepared approved view; disclose any missing capability and proceed without mutation.
 
-**Transition:** With the service needs and verification requirements understood, let's look at the information the representative can use.
+**Close & Transition:** Super Six brings the verification requirements into a structured experience without treating a conversation as proof of identity. Let’s now look at how the representative organizes the service concerns and available information in the Case workspace.
 
 ## 8. Case workspace and service classification (3 min)
 
@@ -280,7 +280,7 @@ Follow Elena's reported missing payment and unsuccessful online direct deposit c
 
 **Fallback:** Use the prepared approved view; disclose any missing capability and proceed without mutation.
 
-**Transition:** Having information is valuable. How do we help the representative determine what to do next?
+**Close & Transition:** The Case workspace brings relevant information and service classification together around the constituent’s needs. Let’s see how the Research Hub helps the representative decide what to do with that information.
 
 ## 9. Research Hub — resolve and investigate (6 min)
 
@@ -330,7 +330,7 @@ Follow Elena's reported missing payment and unsuccessful online direct deposit c
 
 **Fallback:** Use the prepared approved view; disclose any missing capability and proceed without mutation.
 
-**Transition:** The representative has established the question, but some determinations require specialized human review.
+**Close & Transition:** The Research Hub guides the representative through AI-assisted research and helps identify when specialist review is needed. Let’s follow the research request into the payment specialist’s workspace.
 
 ## 10. Payment specialist handoff — A through F (6 min)
 
@@ -404,7 +404,7 @@ Follow Elena's reported missing payment and unsuccessful online direct deposit c
 
 **Fallback:** Preferred presentation: existing In Progress Elena investigation, current request and safe read-only research. If automatic context is unavailable, explain the intended Task-driven flow and use optional questions only when context is confirmed. If native interaction is blocked, explain the remaining lifecycle using the form and explicitly labeled proposed workflow; do not substitute another constituent's completed findings or claim a completed investigation.
 
-**Transition:** Let's return to the originating representative and explain how a reviewed specialist outcome would inform the response.
+**Close & Transition:** The specialist workflow is designed to carry the research context forward and keep the human specialist accountable for the findings. Let’s return to the originating representative to see how a reviewed outcome would inform the response to Elena.
 
 ## 11. Return, communicate and resolve (3 min)
 
@@ -444,7 +444,7 @@ Follow Elena's reported missing payment and unsuccessful online direct deposit c
 
 **Fallback:** Use the prepared approved view; disclose any missing capability and proceed without mutation.
 
-**Transition:** We’ve seen how the representative can prepare an update for Elena. How does a supervisor see what still needs attention?
+**Close & Transition:** The representative remains responsible for communicating supported findings and determining whether the Case is ready for resolution. Let’s now look at how supervisors gain visibility into this work across the service operation.
 
 ## 12. Dashboards and executive close (3 min)
 
@@ -472,7 +472,7 @@ Follow Elena's reported missing payment and unsuccessful online direct deposit c
 
 **Fallback:** Use the prepared approved view; disclose any missing capability and proceed without mutation.
 
-**Transition:** AI is embedded in the service process—not replacing the authorized human decision maker. Thank you.
+**Close & Transition:** Operational dashboards bring visibility to workload, ownership and outstanding service needs while keeping decisions with authorized people. That brings us back to our objective of a connected, accountable constituent service experience, and opens the discussion for your questions.
 
 ## Closing
 

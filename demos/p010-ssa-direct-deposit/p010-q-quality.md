@@ -20,3 +20,5 @@ Current source narrative, fictional business scenario, ordered screens, lead pre
 | **Total** | **90/100** | A− |
 
 Static checks: 12 phases / 40 minutes; 26 copy controls; unique IDs; valid fragment targets; JS syntax PASS; targeted sensitive identifier scan PASS. Live integration PARTIAL / NOT GRADED. New Pages deployment requires HTTP readback.
+
+December 15 refinement: all 12 phases now have matching two-sentence Close & Transition cues in HTML, speaker notes and runbook. The final phase transitions to Q&A. Existing timing, copy controls and quality score are unchanged; browser delivery remains unverified.

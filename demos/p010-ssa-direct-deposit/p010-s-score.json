@@ -153,6 +153,8 @@
     ],
     "copy_button_count": 26,
     "browser_validation": "NOT_VERIFIED",
-    "specialist": "automatic Task context intended; optional follow-ups; native acceptance pending"
+    "specialist": "automatic Task context intended; optional follow-ups; native acceptance pending",
+    "close_transition_count": 12,
+    "close_transition_format": "two sentences per phase; final bridge to Q&A"
   }
 }
