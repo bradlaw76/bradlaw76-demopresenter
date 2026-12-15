@@ -70,6 +70,8 @@ Every timed presenter (e.g. `p010-1-presenter-40min.html`) must:
 
 **Tests:** parse HTML/inline JavaScript; check unique element IDs, local links, section IDs/order, time totals, notes/runbook links, manifest/registry consistency and public privacy; test navigation and mobile/keyboard/contrast in a real browser when available. Mark browser and accessibility **NOT VERIFIED** if not executed.
 
+**Optional private text profiles:** An owner-approved interactive editor may provide local Save/Cancel, persistent Done/Reopen, standalone HTML export, text-only profile import/export and explicit Git save/load/history. The baseline must remain self-contained without Git credentials and the public artifact must not contain private repository references, private edits or secrets. Follow the [profile workflow](ADD_A_DEMO.md#4a-optional-version-controlled-presenter-text-profiles). Keep profile authentication and end-to-end synchronization validation separate from artifact quality and native application acceptance. This is an optional presentation-only capability, not authorization for source mirroring or automatic publication.
+
 ## 5. The per-demo score, grade and improvements
 
 Grade the **collection's presenter/runbook artifact set** out of **100**, not its live application or each individual file by assumption:
