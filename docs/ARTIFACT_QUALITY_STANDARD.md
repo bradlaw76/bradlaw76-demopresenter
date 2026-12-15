@@ -47,7 +47,7 @@ Every `pNNN-b-runbook.md` must have:
 2. Source evidence and status, without exposing private repository URLs or deployment secrets.
 3. Business problem, persona, objective, desired or intentionally unresolved outcome.
 4. Timed agenda table: section, presenter, goal, screen, duration, **exact sum** equal to primary presenter.
-5. **For each section**: owner, duration, **goal**, audience-visible highlight, start/end screen, concrete clicks, copy-ready spoken words, **exact transition**, honest status and fallback.
+5. **For each section**: owner, duration, **goal**, audience-visible highlight, start/end screen, concrete clicks, copy-ready spoken words, **exact transition**, honest status and fallback. Include the matching two-sentence Close & Transition block specified in §4 at the end of every major phase.
 6. Preflight and contingency instructions, authorized data/roles, and a safe stopping condition.
 7. Links to current and timeboxed HTML presenters and their numbered notes, with historical variants labeled.
 8. Links to **-Q quality, -G grade, -S numeric score and -I improvements**.
@@ -63,12 +63,15 @@ Every timed presenter (e.g. `p010-1-presenter-40min.html`) must:
 - Display its **P ID, title, declared duration, current/historical status and safe-demo disclaimer**.
 - Display a **visible link** to the canonical `pNNN-b-runbook.md` plus its own numeric-child speaker notes. Show the parent collection and other available timeboxes.
 - Preserve source-backed section count/order and a duration sum equal to the manifest's version. Each section needs a goal, presenter, visual highlight, clickable actions, speakable narration, next transition, and fallback/claim boundary.
+- **Mandatory phase closing:** Every major phase in every future demo talk track and timeboxed variant must end with a visible **Close & Transition · say this** block containing exactly two speakable sentences: (1) summarize the demonstrated capability and its business value, with truthful evidence boundaries; (2) connect it naturally to the next phase. The final phase bridges into Q&A or executive discussion. Mirror the wording in the runbook and numbered notes, include it within existing phase time, and make it editable, saved, exported and synchronized wherever those capabilities are enabled. No silent retrofit of historical editions.
 - Offer previous/next section navigation and current-section indication, speaker notes that can be copied or printed, and timer or exact time budget.
 - Provide readable contrast and focus, keyboard navigation, mobile-friendly layout, and meaningful visual alternatives when applicable.
 - Make no protected API writes, banking operations, identity checks, privileged Dataverse calls, or unapproved external requests.
 - Label unverified chatbot transfer, Contact matching, Case creation, human approval, payment change, or report data as conditional/simulated; never fabricate a completed result.
 
-**Tests:** parse HTML/inline JavaScript; check unique element IDs, local links, section IDs/order, time totals, notes/runbook links, manifest/registry consistency and public privacy; test navigation and mobile/keyboard/contrast in a real browser when available. Mark browser and accessibility **NOT VERIFIED** if not executed.
+**Tests:** parse HTML/inline JavaScript; check unique element IDs, local links, section IDs/order, time totals, notes/runbook links, manifest/registry consistency and public privacy; verify each major phase has exactly one visibly labeled Close & Transition block with exactly two sentences, textual parity with the notes/runbook, truthful capability summary, correct next-phase bridge and final Q&A/executive bridge; verify edit/save/export and Git profile inclusion where enabled; test navigation and mobile/keyboard/contrast in a real browser when available. Mark browser and accessibility **NOT VERIFIED** if not executed.
+
+**Optional private text profiles:** An owner-approved interactive editor may provide local Save/Cancel, persistent Done/Reopen, standalone HTML export, text-only profile import/export and explicit Git save/load/history. The baseline must remain self-contained without Git credentials and the public artifact must not contain private repository references, private edits or secrets. Follow the [profile workflow](ADD_A_DEMO.md#4a-optional-version-controlled-presenter-text-profiles). Keep profile authentication and end-to-end synchronization validation separate from artifact quality and native application acceptance. This is an optional presentation-only capability, not authorization for source mirroring or automatic publication.
 
 ## 5. The per-demo score, grade and improvements
 

@@ -24,6 +24,8 @@ Maintain a reusable GitHub Pages catalog of **presentation-only**, static, self-
 - `docs/P_REGISTRY.md` and `artifact-registry.json` must agree with the per-demo manifest.
 - **Every HTML** visibly links to that demo's **B runbook**, its own notes, and the Q/G/S/I quality, grade, score and improvement references. Do not keep redirects, legacy aliases or duplicate unnumbered artifacts in this new library.
 
+- **Mandatory phase closing:** Every major phase in every future demo talk track and timeboxed variant must end with a visible **Close & Transition · say this** block containing exactly two speakable sentences: (1) summarize the demonstrated capability and its business value, with truthful evidence boundaries; (2) connect it naturally to the next phase. The final phase bridges into Q&A or executive discussion. Mirror the wording in the runbook and numbered notes, include it within existing phase time, and make it editable, saved, exported and synchronized wherever those capabilities are enabled. No silent retrofit of historical editions.
+
 See [the authoritative standard](docs/ARTIFACT_QUALITY_STANDARD.md) for exact section, HTML, scoring, source-readiness and publication requirements.
 
 ## Public-data gate — mandatory
@@ -43,7 +45,7 @@ This is a **public repository**. Treat all source project material as private un
 
 Preserve existing slides/HTML behavior, speaker transitions, visual structure and source citations where public-safe. Update only the requested demo folder and catalog metadata. Do not overwrite unrelated presenters.
 
-When source resides in another repository, use read-only access to gather current source; do not merge the source repo or edit its live environment. If linking back to a private project, link **from** the private README to the public page; the public page should not expose the private URL.
+When source resides in another repository, use read-only access to gather current source; do not merge the source repo or edit its live environment. An explicitly authorized private presenter text-profile branch is a separate presentation-only storage operation, not source application editing or live access. If linking back to a private project, link **from** the private README to the public page; the public page should not expose the private URL.
 
 Use existing Git branches and pull-request review practices unless explicitly authorized otherwise. Report the exact commit, public URLs, files changed, static validation results and whether GitHub Pages is actually enabled/live. Never assert deployment solely from a Git commit.
 
@@ -57,7 +59,7 @@ This repository's content can be published through the GitHub connector. GitHub 
 
 ## Mandatory source review, grading and publication workflow
 
-1. Review the originating repo **read-only** using the connected GitHub account or authorized local source reviewer ([source review guide](docs/SOURCE_REVIEW.md)). The public Pages site itself cannot read private repos; never store source credentials or documents here.
+1. Review the originating repo **read-only** using the connected GitHub account or authorized local source reviewer ([source review guide](docs/SOURCE_REVIEW.md)). The public Pages site has no ambient private-repository access and must not be used to review private source. Never store source credentials or documents here. An explicitly owner-approved, interactive text-profile feature may access only a designated profile file in a separate branch of the existing originating private repository; follow the [optional presenter profile guidance](docs/ADD_A_DEMO.md#4a-optional-version-controlled-presenter-text-profiles). No background synchronization, source mirroring, or public publication of personalized edits.
 2. Confirm **all eight source-readiness inputs**: authoritative revision, business scenario, ordered walkthrough, owner/timeboxes, speaker words and transitions, actual/conditional status, privacy safeguards and owner permission for this specific public release. Stop with `SOURCE_NOT_VERIFIED` / `SOURCE_NOT_READY` rather than inventing missing content.
 3. Build a public-safe, self-contained HTML presenter for each requested timebox. Use real stage goals, visible highlights, exact clicks, speaker scripts, next-speaker transitions, safe fallbacks, true live/preview status and accurate durations. Link to **PNNN-B** and own numbered notes.
 4. Build the complete **PNNN-B** runbook: agenda sum, objectives, personas, sections and owners, on-screen steps, talk tracks, exact transitions, permissions, fallback, source-readiness status and quality links.

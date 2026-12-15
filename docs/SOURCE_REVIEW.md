@@ -29,7 +29,7 @@ If any gate fails, return `SOURCE_NOT_READY` or `SOURCE_NOT_VERIFIED`, identify 
 
 Provide a private owner-facing summary that includes:
 - Demo objective, source revision and documents reviewed
-- Intended audience, owner, duration/variants and each stage's goal/transition
+- Intended audience, owner, duration/variants and each stage's goal/transition; one two-sentence Close & Transition cue per major phase (capability/value summary, bridge to next phase; final bridge to Q&A or executive discussion)
 - Existing/blocked integrations, safe fallback and actual acceptance evidence
 - Public-redaction checklist and publication-ready artifact mapping
 - Approval status for the **exact public change**
