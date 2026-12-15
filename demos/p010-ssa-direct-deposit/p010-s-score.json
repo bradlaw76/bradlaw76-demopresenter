@@ -156,5 +156,13 @@
     "specialist": "automatic Task context intended; optional follow-ups; native acceptance pending",
     "close_transition_count": 12,
     "close_transition_format": "two sentences per phase; final bridge to Q&A"
+  },
+  "interaction_revision": {
+    "date": "2026-12-15",
+    "artifact": "P010-11",
+    "narrative_and_timing_unchanged": true,
+    "static_validation": "PASS",
+    "browser_validation": "PENDING",
+    "score_unchanged": true
   }
 }
