@@ -1,6 +1,6 @@
 # P010-B · SSA Direct Deposit canonical runbook — Version 3
 
-**December 15, 2026 · Version 3 · 40 minutes excluding Q&A.** Lead presenter throughout; switch between fictional constituent, CSR and specialist. Demonstration data only; no production SSA, banking or Treasury integration is claimed. The live route uses Elena's existing Case and active Task; the approved fictional demonstration Case number is displayed once beneath the HTML presenter route. Record cues identify new chat context and conditional authorized Task updates. Native Task context and Generate/Apply/Save were exercised in three controlled sessions; specialist completion, Case return and end-to-end operation remain conditional. The supplied 55-slide Day of Demo presentation was reviewed by actual slide position; 5 (optional), 6 and 7 are the planned post-intro checkpoints. Appendix references are optional fallbacks, not scheduled slides; the deck directory is not hyperlinked.
+**December 15, 2026 · Version 3 · 40 minutes excluding Q&A.** Lead presenter throughout; switch between fictional constituent, CSR and specialist. Demonstration data only; no production SSA, banking or Treasury integration is claimed. The live route uses Elena's existing Case and active Task; the approved fictional demonstration Case number is displayed once beneath the HTML presenter route. Click / show / do includes concise actions for chat context and conditional authorized Task updates. Native Task context and Generate/Apply/Save were exercised in three controlled sessions; specialist completion, Case return and end-to-end operation remain conditional. The supplied 55-slide Day of Demo presentation was reviewed by actual slide position; 5 (optional), 6 and 7 are the planned post-intro checkpoints. Appendix references are optional fallbacks, not scheduled slides; the deck directory is not hyperlinked.
 
 [p010-15-presenter-40min-v3.html](p010-15-presenter-40min-v3.html) · [Version 2](p010-13-presenter-40min-v2.html) · [Version 1](p010-11-presenter-40min.html) · [Collection](index.html) · [Quality](p010-q-quality.md) · [Grade](p010-g-grade.md) · [Score](p010-s-score.json) · [Improvements](p010-i-improvements.md)
 
@@ -178,11 +178,8 @@ The voice experience illustrates how conversational AI can respond to natural qu
 Elena sees a request for additional verification. She can ask for help right here while the notice is in front of her.
 
 ### Start a fresh chat
-**NEW DEMO DATA · chat interaction**
-Start a new chat session for Elena. This creates conversation context, not a new Case or payment request.
-
 **Click / show / do**
-On the portal notice, open Ask the assistant or the chat icon. Paste Elena’s message and wait for the reply.
+On the portal notice, open Ask the assistant or the chat icon. Start a fresh chat, paste Elena’s message and wait for the reply.
 
 **Say this**
 The assistant is available where the obstacle occurs. Elena can describe both concerns in her own words.
@@ -225,11 +222,8 @@ Select Yes once; point to the acknowledgement.
 Elena can request a person directly from the conversation.
 
 ### Accept the chat
-**NEW DEMO DATA · conversation / assignment**
-Accept the fresh chat work item. Continue on the existing Elena demonstration Case; no new Case is planned.
-
 **Click / show / do**
-Switch to Contact Center → Inbox. Open the matching chat work item; Accept if prompted.
+Switch to Contact Center → Inbox. Open the matching chat work item; Accept if prompted. Continue on Elena’s existing Case.
 
 **Say this**
 The request reaches the CSR’s assigned workspace, rather than requiring Elena to start another channel.
@@ -420,9 +414,6 @@ We now have a clearer understanding of what can be established from the availabl
 > What official SSA guidance should a representative review when a direct deposit change encounters a portal problem? Identify limitations and cite the sources.
 
 ### Decision to request human research
-**EXISTING DATA · research request**
-The active specialist request is already linked to Elena’s original Case. Show the saved request instead of creating a duplicate.
-
 **Click / show / do**
 Select the Research action if the current concern offers it. Open Human Review → Specialist Research Request; show the existing research question and supporting information.
 
@@ -459,9 +450,6 @@ The specialist can focus on investigating the issue while the originating CSR re
 Show slide 6. Say: “We are escalating the investigation, not the constituent relationship. The CSR prepares a structured request; the specialist investigates and returns findings to the same Case.” Return to Human Review.
 
 ### Show the existing research request
-**EXISTING DATA · linked research Task**
-Use the existing active Task; no new referral or assignment is planned. The copyable question and supporting information below describe the existing request.
-
 **Click / show / do**
 In Human Review, open Specialist Research Request; point to Research question, Supporting information and the saved status.
 
@@ -475,9 +463,6 @@ The specialist receives a scoped question and the information already collected.
 > The constituent reports that her latest Social Security payment has not been received. She recently changed banks and attempted to update her direct deposit information online. The update could not be completed because additional verification was required. Review the available payment records, direct deposit change history and outstanding verification requirements to determine appropriate next steps.
 
 ### Open Payment Research Operations
-**DEMO RECORD · specialist Task**
-Payment Research – existing Elena Case; open In Progress, not the completed historical investigation.
-
 **Click / show / do**
 Switch to Payment Research Operations. Show the workload metrics and In Progress worklist; open Elena’s active investigation.
 
@@ -511,11 +496,8 @@ The embedded assistant can consume the assigned investigation context without th
 > Propose a classification, investigation summary, confirmed evidence and outstanding questions for specialist review. Use only permitted evidence, distinguish reported circumstances from confirmed facts, and do not save, complete or authorize anything.
 
 ### Generate and review findings
-**DATA UPDATE · reviewed native Task findings (conditional)**
-Generate produces a proposal; Apply fills the four Task fields. Native Save persists them only after actual human review on an authorized rehearsal record. Otherwise show the controls and existing saved values.
-
 **Click / show / do**
-Select Generate Findings when the agent is ready. Show the proposal; where authorized, select Apply Findings, review/edit the four native fields, then Save.
+Select Generate Findings when the agent is ready. Show the proposal. Where authorized, select Apply Findings, review/edit the four native fields, then Save; otherwise show the existing saved values.
 
 **Say this**
 AI can prepare a structured proposal. The specialist reviews the classification, investigation summary, confirmed evidence and outstanding questions before applying or saving them. That is human-reviewed documentation, not an autonomous payment decision.
@@ -524,9 +506,6 @@ AI can prepare a structured proposal. The specialist reviews the classification,
 > Revise the draft using only the evidence already confirmed. State the outstanding questions and supported classification. Do not treat my conversational response as authorization.
 
 ### Complete and return findings
-**DATA UPDATE · Task completion (conditional)**
-Mark Complete changes the Task status. Use only after actual specialist review, saved findings and owner authorization; otherwise describe it and return to the existing Case.
-
 **Click / show / do**
 Show Mark Complete. If the reviewed Task has been saved and completion is authorized, select Mark Complete; otherwise leave it In Progress. Switch back to the originating Case.
 
@@ -567,11 +546,8 @@ Return to the original Elena Case → SSA Agent Support → SSA Research Hub →
 This is where the CSR regains the investigation context. If the investigation is pending, the CSR can explain what remains outstanding; if a reviewed finding is available, it informs the next steps.
 
 ### Prepare constituent communication
-**DEMO DATA · response preparation**
-Prepare draft text only; no message is sent or call placed.
-
 **Click / show / do**
-Select Communicate. Open the channel actually available (Phone or Chat; SMS only if present). Review the draft wording.
+Select Communicate. Open the channel actually available (Phone or Chat; SMS only if present). Review the draft wording without sending.
 
 **Say this**
 The CSR can prepare a response based on the recorded findings, not an unsupported assumption. The message can explain the outcome or what additional information is needed.
@@ -586,11 +562,8 @@ The CSR can prepare a response based on the recorded findings, not an unsupporte
 > Draft a concise constituent-facing response based only on the recorded, human-reviewed findings and current verification status. Clearly state what remains unknown. Do not promise payment, change a destination, send or close anything.
 
 ### Review case disposition
-**EXISTING DATA · Case stays open**
-Show the resolution fields; no new Case, payment change or closure is planned.
-
 **Click / show / do**
-Open Review & Resolution. Point to the case brief, remaining checklist and resolution fields.
+Open Review & Resolution. Point to the case brief, remaining checklist and resolution fields. Leave the Case open.
 
 **Say this**
 The investigation, follow-up and Case disposition are different milestones. The CSR determines when the matter is ready for appropriate resolution.
