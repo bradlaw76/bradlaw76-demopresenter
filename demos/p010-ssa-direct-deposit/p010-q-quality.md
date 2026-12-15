@@ -1,8 +1,8 @@
 # P010-Q · Artifact quality scorecard
 
-**December 14, 2026 · 90% / A− · Source content READY.** This is a static content assessment, not live integration acceptance.
+**December 15, 2026 · 90% / A− · Source content READY.** This is a static content assessment, not live integration acceptance.
 
-[Current Version 2 presenter](p010-13-presenter-40min-v2.html) · [Version 1](p010-11-presenter-40min.html) · [Runbook](p010-b-runbook.md) · [Version 2 notes](p010-14-presenter-40min-v2.md) · [Grade](p010-g-grade.md) · [Score](p010-s-score.json) · [Improvements](p010-i-improvements.md)
+[Current Version 3 presenter](p010-15-presenter-40min-v3.html) · [Version 3 notes](p010-16-presenter-40min-v3.md) · [Version 2 presenter](p010-13-presenter-40min-v2.html) · [Version 1](p010-11-presenter-40min.html) · [Runbook](p010-b-runbook.md) · [Version 2 notes](p010-14-presenter-40min-v2.md) · [Grade](p010-g-grade.md) · [Score](p010-s-score.json) · [Improvements](p010-i-improvements.md)
 
 ## Source readiness
 
@@ -29,3 +29,8 @@ December 15 Git profile enhancement: existing narrative, phase count, timing and
 
 
 December 15 Version 2 narrative refinement: P010-13/P010-14 preserve Version 1 and all 12 phases, 26 copy-ready prompts, 12 transitions and 40 minutes. Owner-supplied operational wording replaces selected opening scripts; live integration claims remain conditional; separate profile identity prevents Version 1 edits from being overwritten. Existing 90/A− score retained without inflation; the Version 2 timing rehearsal and authenticated sync are not verified.
+
+
+## Version 3 — Day of Demo refinement
+
+Source content READY; owner authorized this public-safe release. The actual 55-slide deck was reviewed; references to slides 5, 6 and 7 are planned after the opening, and all appendix references are optional. Slide 8 is not internally hyperlinked. All 39 substeps now have short live action and speakable narration. The public copy excludes the actual case number, which the owner can load through a separate private profile. The source review confirms three controlled native Task context / Generate / Apply / Save sessions; completion, return and full live path remain conditional. Static timing, prompts, unique IDs, anchors, JavaScript parse and privacy scan passed. Local browser executable unavailable; actual mobile, keyboard, export re-open and authenticated profile sync remain unverified for Version 3 at commit. Timed rehearsal pending. Keep 90/A−: no score inflation without measured rehearsal/runtime acceptance. Deployment requires readback.
