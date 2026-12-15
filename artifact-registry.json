@@ -10,7 +10,7 @@
       "slug": "ssa-direct-deposit",
       "folder": "p010-ssa-direct-deposit",
       "url_path": "demos/p010-ssa-direct-deposit/",
-      "default_presenter": "P010-13",
+      "default_presenter": "P010-15",
       "runbook": "P010-B",
       "quality": "P010-Q",
       "grade": "P010-G",
@@ -21,11 +21,11 @@
       "assessment": {
         "percentage": 90,
         "letter": "A-",
-        "reviewed_on": "2026-12-14",
+        "reviewed_on": "2026-12-15",
         "scope": "presentation/source artifact quality; not live integrations"
       },
       "source_readiness": "READY",
-      "publication": "Version 2 source revision; new Pages deployment requires verification",
+      "publication": "Version 3 source revision; new Pages deployment requires verification",
       "artifacts": [
         {
           "id": "P010",
@@ -109,13 +109,23 @@
         },
         {
           "id": "P010-13",
-          "type": "presenter-current-version-2-40min",
+          "type": "presenter-historical-version-2-40min",
           "path": "demos/p010-ssa-direct-deposit/p010-13-presenter-40min-v2.html"
         },
         {
           "id": "P010-14",
-          "type": "notes-current-version-2-40min",
+          "type": "notes-historical-version-2-40min",
           "path": "demos/p010-ssa-direct-deposit/p010-14-presenter-40min-v2.md"
+        },
+        {
+          "id": "P010-15",
+          "type": "presenter-current-version-3-40min",
+          "path": "demos/p010-ssa-direct-deposit/p010-15-presenter-40min-v3.html"
+        },
+        {
+          "id": "P010-16",
+          "type": "notes-current-version-3-40min",
+          "path": "demos/p010-ssa-direct-deposit/p010-16-presenter-40min-v3.md"
         }
       ],
       "aliases": []
