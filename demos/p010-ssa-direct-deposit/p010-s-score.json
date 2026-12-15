@@ -114,9 +114,9 @@
   "verification": {
     "source": "READY",
     "html_js_static": "PASS",
-    "browser_visual": "NOT_VERIFIED",
+    "browser_visual": "DESKTOP_RUNTIME_PARTIAL_VERIFIED",
     "keyboard_accessibility": "NOT_VERIFIED",
-    "pages_live": "PENDING_NEW_DEPLOYMENT",
+    "pages_live": "VERIFIED_2026_12_15",
     "live_integration": "PARTIAL_NOT_GRADED"
   },
   "scoring_note": "This score measures source-grounded public presenter quality, not live operational, financial, identity or agency integration acceptance.",
@@ -162,7 +162,7 @@
     "artifact": "P010-11",
     "narrative_and_timing_unchanged": true,
     "static_validation": "PASS",
-    "browser_validation": "PENDING",
+    "browser_validation": "Live Chrome: inline title, narrative, transition and multiline prompt Save; Cancel; refresh persistence; phase/subsection Done, refresh and Reopen; progress; text reset; copy; navigation, focus, timer; one-row toolbar; export download event. Exported file reopening, mobile/125% visual parity, comprehensive accessibility and print are not independently verified. Browser multiline edit added a trailing newline to the test prompt; reset restored exact original. No runtime errors observed.",
     "score_unchanged": true
   }
 }
