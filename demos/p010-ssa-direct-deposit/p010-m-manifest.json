@@ -296,7 +296,7 @@
       "optional_slide_cues": [
         5
       ],
-      "scope": "All 39 live actions now have speakable narration; verification/test language moved to closed rehearsal notes; portal and ten-step sidecar explanation; existing case and conditional new-data cues; appendix slide references by phase; independent profile",
+      "scope": "All 39 live actions now have speakable narration; verification/test language moved to closed rehearsal notes; portal and ten-step sidecar explanation; single Case sidebar and conditional update instructions within Click / show / do; appendix slide references by phase; independent profile",
       "source_review": "Owner-supplied Day of Demo deck; current specialist source review and three controlled Generate/Apply/Save sessions. Owner approved display of the fictional demonstration Case number once in the HTML route sidebar.",
       "static_validation": "PASS",
       "browser_validation": "NOT_VERIFIED at commit; local Chromium executable unavailable",
@@ -305,6 +305,11 @@
       "case_reference_revision": {
         "scope": "One green Case number beneath presenter route; remove five repeated cue blocks; preserve legacy profile field IDs and timing.",
         "static_validation": "PASS: JavaScript parse, 12 phases, 40 minutes, 39 spoken steps, 26 prompts, unchanged surviving field IDs",
+        "browser_validation": "NOT_VERIFIED for this revision"
+      },
+      "step_cue_cleanup": {
+        "scope": "Remove nine step-level data callouts; concise Click / show / do retains important actions and rehearsal safeguards. Case sidebar and three slide cues preserved.",
+        "static_validation": "PASS: 12 phases, 40 minutes, 39 spoken steps, 26 prompts, three slide cues, one Case sidebar, unique IDs and JS parse; surviving edit IDs stable.",
         "browser_validation": "NOT_VERIFIED for this revision"
       }
     }
