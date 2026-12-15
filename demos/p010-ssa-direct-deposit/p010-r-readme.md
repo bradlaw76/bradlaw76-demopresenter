@@ -27,6 +27,10 @@
 - [P010-2](p010-2-presenter-13min.html) / [P010-6](p010-6-presenter-13min.md): historical 13-minute edition.
 - [P010-3](p010-3-presenter-52min.html) / [P010-7](p010-7-presenter-52min.md): historical 52-minute edition.
 
+## Mandatory phase closing reference
+
+P010-11 is the reference for the required **Close & Transition · say this** pattern: all 12 major phases contain two speaker sentences, the first summarizing the demonstrated capability and value and the second bridging to the next phase (the last bridges to Q&A). The cues are included in the existing 40-minute schedule, editable text and matching runbook/notes. See [the talk-track standard](../../docs/ARTIFACT_QUALITY_STANDARD.md#4-exact-standalone-html-presenter-requirements--1--2-etc).
+
 ## Personal rehearsal text and Git history
 
 The [current P010-11 presenter](p010-11-presenter-40min.html) includes inline Edit/Save/Cancel, local completion and reopening, standalone HTML export, and **Git Sync**. The published wording and timer remain separate from personal profiles. Use the [reusable profile workflow](../../docs/ADD_A_DEMO.md#4a-optional-version-controlled-presenter-text-profiles) and the [current speaker notes](p010-12-presenter-40min.md#private-git-text-profiles) for setup, private storage, recovery and cross-device transfer. Authenticated Git synchronization is not yet end-to-end verified; the tokenless JSON workflow remains available.

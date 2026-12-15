@@ -24,6 +24,8 @@ Maintain a reusable GitHub Pages catalog of **presentation-only**, static, self-
 - `docs/P_REGISTRY.md` and `artifact-registry.json` must agree with the per-demo manifest.
 - **Every HTML** visibly links to that demo's **B runbook**, its own notes, and the Q/G/S/I quality, grade, score and improvement references. Do not keep redirects, legacy aliases or duplicate unnumbered artifacts in this new library.
 
+- **Mandatory phase closing:** Every major phase in every future demo talk track and timeboxed variant must end with a visible **Close & Transition · say this** block containing exactly two speakable sentences: (1) summarize the demonstrated capability and its business value, with truthful evidence boundaries; (2) connect it naturally to the next phase. The final phase bridges into Q&A or executive discussion. Mirror the wording in the runbook and numbered notes, include it within existing phase time, and make it editable, saved, exported and synchronized wherever those capabilities are enabled. No silent retrofit of historical editions.
+
 See [the authoritative standard](docs/ARTIFACT_QUALITY_STANDARD.md) for exact section, HTML, scoring, source-readiness and publication requirements.
 
 ## Public-data gate — mandatory
