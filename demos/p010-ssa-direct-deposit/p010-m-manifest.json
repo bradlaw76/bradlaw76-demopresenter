@@ -219,14 +219,14 @@
   "presentation_revision": {
     "date": "2026-12-14",
     "timing_minutes": [
-      2,
+      2.5,
       2,
       4,
       2,
       3,
       3,
       3,
-      3,
+      2.5,
       6,
       6,
       3,
@@ -289,13 +289,10 @@
       "close_transition_count": 12,
       "deck_slide_count": 55,
       "planned_live_slide_cues": [
-        5,
         6,
         7
       ],
-      "optional_slide_cues": [
-        5
-      ],
+      "optional_slide_cues": [],
       "scope": "All 39 live actions now have speakable narration; verification/test language moved to closed rehearsal notes; portal and ten-step sidecar explanation; single Case sidebar and conditional update instructions within Click / show / do; appendix slide references by phase; independent profile",
       "source_review": "Owner-supplied Day of Demo deck; current specialist source review and three controlled Generate/Apply/Save sessions. Owner approved display of the fictional demonstration Case number once in the HTML route sidebar.",
       "static_validation": "PASS",
@@ -311,7 +308,56 @@
         "scope": "Remove nine step-level data callouts; concise Click / show / do retains important actions and rehearsal safeguards. Case sidebar and three slide cues preserved.",
         "static_validation": "PASS: 12 phases, 40 minutes, 39 spoken steps, 26 prompts, three slide cues, one Case sidebar, unique IDs and JS parse; surviving edit IDs stable.",
         "browser_validation": "NOT_VERIFIED for this revision"
+      },
+      "opening_slide_order": {
+        "original_positions": [
+          1,
+          3,
+          2,
+          5,
+          4
+        ],
+        "new_positions": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "deck_reorder": "Owner-approved planned PowerPoint reorder; final deck readback pending",
+        "phase_minutes": [
+          2.5,
+          2,
+          4,
+          2,
+          3,
+          3,
+          3,
+          2.5,
+          6,
+          6,
+          3,
+          3
+        ]
+      },
+      "opening_revision": {
+        "static_validation": "PASS: 12 phases, 40 minutes, 39 spoken steps, 26 prompts, 2 post-intro slide cues, same Case, surviving edit IDs stable, anchors and JS parse.",
+        "browser_validation": "NOT_VERIFIED for this revision"
       }
-    }
+    },
+    "baseline_timing_minutes": [
+      2,
+      2,
+      4,
+      2,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6,
+      3,
+      3
+    ]
   }
 }
