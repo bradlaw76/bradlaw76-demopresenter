@@ -3,16 +3,16 @@
 [90% / A−](p010-g-grade.md) · [Quality](p010-q-quality.md) · [Score](p010-s-score.json)
 
 ### 1. Source fidelity and evidence — 23/25
-- **Why:** Current source reflects voice draft and specialist request; native acceptance remains open.
-- **Improve:** Verify Task-driven automatic context, Generate/Apply, human save and return on an authorized recoverable record after agent republication.
+- **Why:** Controlled Task context/Generate/Apply/Save evidence is current; completion and return remain open.
+- **Improve:** Rehearse authorized specialist completion and originating Case return; verify Human Review agent availability.
 
 ### 2. Storyline, goals and exact transitions — 19/20
 - **Why:** Twelve ordered phases, explicit transitions and six specialist substeps; timed dress rehearsal pending.
 - **Improve:** Rehearse the 40-minute sequence and adjust pace if needed.
 
 ### 3. Runbook completeness and presenter usefulness — 14/15
-- **Why:** Matching notes and runbook, 21 copy controls and fallbacks; historical editions differ.
-- **Improve:** Rehearse using the new notes and record timing corrections.
+- **Why:** Matching notes and runbook, 26 copy controls and fallbacks; historical editions differ.
+- **Improve:** Rehearse Version 3 with the numbered PowerPoint cues; record time corrections.
 
 ### 4. Visual design, responsiveness and accessibility — 11/15
 - **Why:** Responsive styling and keyboard controls exist; mobile, keyboard and contrast not browser-verified.
@@ -36,4 +36,4 @@
 
 ## HTML presenter / runbook improvements
 
-- Verify clipboard, timer, checkmarks, focus, keyboard, printing and mobile in a real browser.
+- Verify Version 3 profile import, edit/export, navigation, keyboard, printing and mobile; add appendix hyperlinks to the deck without shifting slide numbers.
