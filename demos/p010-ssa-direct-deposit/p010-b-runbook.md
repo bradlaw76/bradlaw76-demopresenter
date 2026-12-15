@@ -477,3 +477,9 @@ Follow Elena's reported missing payment and unsuccessful online direct deposit c
 ## Closing
 
 Summarize the actual demonstrated engagement, intent, verification, research and human review. Where the specialist has not completed the work, state the next steps. The 40-minute route excludes Q&A; invite questions at the end.
+
+## Presenter editing and completion (P010-11)
+
+- Edit the title or narrative in a phase, subsection or preflight card using the inline **Edit** control; **Save** stores plain-text edits in this browser, and **Cancel** discards the current edit. Phase editing covers the phase's own text; edit subsection text with its own control. Timings and control labels are fixed.
+- **Done** collapses a phase or subsection and records completion locally; **Reopen** expands it and clears that completion flag. Printing includes collapsed content.
+- **Export HTML** downloads a standalone copy with saved text, not a public update. **Reset text** restores the loaded edition's original wording without resetting completion or timer. The existing Reset checkmarks and Reset timer controls remain separate. Avoid entering private data; local edits are not synchronized between browsers.

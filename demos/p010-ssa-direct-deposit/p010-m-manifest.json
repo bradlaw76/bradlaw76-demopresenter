@@ -197,6 +197,15 @@
     "close_transition": {
       "count": 12,
       "format": "Two spoken sentences per phase: capability summary and next-phase bridge; final phase bridges to Q&A"
+    },
+    "interaction_revision": {
+      "date": "2026-12-15",
+      "scope": "P010-11 only; no narrative or timing changes",
+      "inline_edit": "local plain text, Save/Cancel, phase and subsection scope",
+      "completion": "persistent Done/Reopen for phases and subsections",
+      "export": "standalone HTML, saved text embedded, no remote writes",
+      "reset": "local text only; timer and completion reset remain separate",
+      "validation": "static checks passed; browser validation pending"
     }
   }
 }
