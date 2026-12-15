@@ -1,6 +1,6 @@
 # P010-B · SSA Direct Deposit canonical runbook — Version 3
 
-**December 15, 2026 · Version 3 · 40 minutes excluding Q&A.** Lead presenter throughout; switch between fictional constituent, CSR and specialist. Demonstration data only; no production SSA, banking or Treasury integration is claimed. The live route uses Elena's existing Case and active Task; the approved fictional demonstration Case number is displayed once beneath the HTML presenter route. Click / show / do includes concise actions for chat context and conditional authorized Task updates. Native Task context and Generate/Apply/Save were exercised in three controlled sessions; specialist completion, Case return and end-to-end operation remain conditional. The supplied 55-slide Day of Demo presentation was reviewed by actual slide position; 5 (optional), 6 and 7 are the planned post-intro checkpoints. Appendix references are optional fallbacks, not scheduled slides; the deck directory is not hyperlinked.
+**December 15, 2026 · Version 3 · 40 minutes excluding Q&A.** Lead presenter throughout; switch between fictional constituent, CSR and specialist. Demonstration data only; no production SSA, banking or Treasury integration is claimed. The live route uses Elena's existing Case and active Task; the approved fictional demonstration Case number is displayed once beneath the HTML presenter route. Click / show / do includes concise actions for chat context and conditional authorized Task updates. Native Task context and Generate/Apply/Save were exercised in three controlled sessions; specialist completion, Case return and end-to-end operation remain conditional. The supplied 55-slide Day of Demo presentation was reviewed by actual slide position; the owner-approved opening order is original slides 1, 3, 2, 5, 4, renumbered 1–5. Slides 6 and 7 remain the post-intro checkpoints; verify the final reordered deck before rehearsal. Appendix references are optional fallbacks, not scheduled slides; the deck directory is not hyperlinked.
 
 [p010-15-presenter-40min-v3.html](p010-15-presenter-40min-v3.html) · [Version 2](p010-13-presenter-40min-v2.html) · [Version 1](p010-11-presenter-40min.html) · [Collection](index.html) · [Quality](p010-q-quality.md) · [Grade](p010-g-grade.md) · [Score](p010-s-score.json) · [Improvements](p010-i-improvements.md)
 
@@ -11,22 +11,22 @@ Open the demo portal, Contact Center, existing fictional Elena Case, Payment Res
 
 | Phase | Presenter | Screen | Minutes |
 |---|---|---|---:|
-| 1. Opening and scope | Lead presenter | Opening slide | 2 |
-| 2. Elena's online experience | Lead presenter | my Social Security demonstration portal → Benefits & payments → Direct deposit | 2 |
+| 1. Opening and scope | Lead presenter | Slides 1–4 — vision, journey, scope and connected workspace | 2.5 |
+| 2. Elena's online experience | Lead presenter | Slide 5 — Meet Elena Martinez → my Social Security demonstration portal → Benefits & payments → Direct deposit | 2 |
 | 3. Stage 1A · Voice with Sam | Lead presenter | Telephone or rehearsed voice preview | 4 |
 | 4. Stage 1B · Portal chat | Lead presenter | my Social Security → Overview → chat | 2 |
 | 5. Stage 2 · Chat handoff | Lead presenter | Portal → Contact Center → Inbox → Open work items | 3 |
 | 6. Stage 3 · Customer Intent Agent | Lead presenter | Contact Center → Copilot → Intent-based suggestions | 3 |
 | 7. Super Six — guided verification | Lead presenter | Existing Elena Case → Benefits & Payments → Verification details – Super Six / SSA Agent Support | 3 |
-| 8. Case workspace and service classification | Lead presenter | Existing Elena Case → Case Overview / Benefits & Payments / AI Recommendations | 3 |
+| 8. Case workspace and service classification | Lead presenter | Existing Elena Case → Case Overview / Benefits & Payments / AI Recommendations | 2.5 |
 | 9. Research Hub — resolve and investigate | Lead presenter | SSA Agent Support → SSA Research Hub → Knowledge Center / Research / Human Review | 6 |
 | 10. Payment specialist handoff — A through F | Lead presenter | Research Hub → Human Review → Payment Research Operations | 6 |
 | 11. Return, communicate and resolve | Lead presenter | Originating Case → Research Hub → Human Review / Communicate / Review & Resolution | 3 |
 | 12. Dashboards and executive close | Lead presenter | SSA Benefits Management → Agent Workload / Supervisor Operations / Supervisor Dashboard | 3 |
 | **Total** | | | **40** |
 
-## Opening and scope — Phase 01 / 12 · 00:00–02:00 · 2 min
-**Screen:** Opening slide
+## Opening and scope — Phase 01 / 12 · 00:00–02:30 · 2.5 min
+**Screen:** Slides 1–4 — vision, journey, scope and connected workspace
 **Owner:** Lead presenter.
 
 **Say this**
@@ -34,27 +34,27 @@ Today we will follow one constituent through three connected experiences: engage
 
 ### Introduce the demonstration
 **Click / show / do**
-Present the opening and scope slides; switch to the demonstration portal.
+Slides 1–4 in order: 1 — Connected Constituent Service Experience (0:30); 2 — End-to-End Constituent Journey (0:45); 3 — One Service Scenario (0:45); 4 — From Multiple Systems to One Connected Workspace (0:30).
 
 **Say this**
-We are not covering every SSA call type today. We are showing how the capabilities can work together around one service concern.
+The journey has three connected experiences: constituent engagement, CSR-assisted service, and research and resolution. Of the 38 identified call types, we'll focus on one scenario; the capabilities may extend to other service processes. A CSR may need information from many systems to understand one concern. Rather than replacing those systems, the goal is to bring relevant information into one Dynamics 365 workspace through authorized integrations.
 
 **Rehearsal note · only if needed**
 This is a fictional future service demonstration; no production SSA, Treasury or bank integration.
 
 **Close & Transition · say this**
-This scenario shows how a single service concern can bring AI, representatives and specialists into one coordinated experience. Let’s start with Elena and understand what brought her to Social Security.
+That is the vision: a connected experience across channels, people and systems. Let’s meet Elena and see why that matters to her.
 
-## Elena's online experience — Phase 02 / 12 · 02:00–04:00 · 2 min
-**Screen:** my Social Security demonstration portal → Benefits & payments → Direct deposit
+## Elena's online experience — Phase 02 / 12 · 02:30–04:30 · 2 min
+**Screen:** Slide 5 — Meet Elena Martinez → my Social Security demonstration portal → Benefits & payments → Direct deposit
 **Owner:** Lead presenter.
 
 **Say this**
-Let's start with the online experience. This demonstration portal represents the kind of self-service information a constituent can access: their benefit summary, payment history, direct deposit information and messages. It also provides contextual assistance through chat. Elena recently changed banks, found that additional verification was required when updating her payment destination, and reports that her expected payment has not arrived. The two issues may be related, but we need to investigate before drawing that conclusion.
+Meet Elena Martinez. She recently changed banks, could not complete her online direct deposit update because additional verification was required, and reports that her expected payment has not arrived. We do not yet know whether the two concerns are related. Her online account provides access to benefits, payment history, direct deposit information, messages and contextual assistance through chat.
 
 ### Explore the portal and the online obstacle
 **Click / show / do**
-Select Benefits & payments; show benefit summary and payment history. Select Direct deposit (or Manage direct deposit); point to the prepared additional-verification notice.
+Show slide 5 — Meet Elena Martinez (approximately 45 seconds). Switch to the portal. Select Benefits & payments; show benefit summary and payment history. Select Direct deposit (or Manage direct deposit); point to the prepared additional-verification notice.
 
 **Say this**
 This is where Elena can review information and attempt to manage her payment destination. When the online process needs additional verification, she can seek assistance without having to navigate away from the service context.
@@ -68,14 +68,14 @@ Use the prepared portal notice or slide 17 if portal rendering is unavailable.
 **Close & Transition · say this**
 Elena’s experience highlights two distinct concerns that need to be understood before we can determine the appropriate next steps. Let’s hear how she can begin that conversation by phone.
 
-## Stage 1A · Voice with Sam — Phase 03 / 12 · 04:00–08:00 · 4 min
+## Stage 1A · Voice with Sam — Phase 03 / 12 · 04:30–08:30 · 4 min
 **Screen:** Telephone or rehearsed voice preview
 **Owner:** Lead presenter.
 
 **Say this**
 Listen for what happens when Elena interrupts, asks for simpler wording and switches languages. Can Sam keep track of the question without making her start over?
 
-### 04:00–04:40 · Holiday question
+### 04:30–05:10 · Holiday question
 **Click / show / do**
 Call the rehearsed number; let Sam finish the greeting. Ask the holiday question.
 
@@ -85,7 +85,7 @@ First, listen to how the assistant responds to a routine question in natural lan
 **Elena · say aloud**
 > With the holidays coming up, what happens if my Social Security payment is scheduled for a federal holiday?
 
-### 04:40–05:00 · Interrupt once
+### 05:10–05:30 · Interrupt once
 **Click / show / do**
 As Sam begins explaining, ask the weekend question. If the answer finishes first, use it as a follow-up.
 
@@ -95,7 +95,7 @@ We can ask a follow-up the way we would in a conversation.
 **Elena · say aloud**
 > Sorry, Sam, does that apply to weekends too?
 
-### 05:00–05:20 · Ask for simpler wording
+### 05:30–05:50 · Ask for simpler wording
 **Click / show / do**
 Let Sam finish. Ask for a slower, simpler explanation.
 
@@ -105,9 +105,9 @@ The constituent can ask for information in a way that is easier to understand.
 **Elena · say aloud**
 > Could you say that a little more slowly, in simpler words?
 
-### 05:20–05:50 · Switch to Spanish
+### 05:50–06:20 · Switch to Spanish
 **Click / show / do**
-Ask for Spanish. If past 05:50, skip D and E and go to F.
+Ask for Spanish. If past 06:20, skip D and E and go to F.
 
 **Say this**
 I can request a different language without restating the entire question.
@@ -115,7 +115,7 @@ I can request a different language without restating the entire question.
 **Elena · say aloud**
 > Could you explain that in Spanish?
 
-### 05:50–06:10 · Return to English
+### 06:20–06:40 · Return to English
 **Click / show / do**
 After the Spanish answer, ask to return to English.
 
@@ -125,7 +125,7 @@ Now I can return to English and continue the conversation.
 **Elena · say aloud**
 > Thank you, Sam. Let’s go back to English.
 
-### 06:10–06:45 · Describe both concerns
+### 06:40–07:15 · Describe both concerns
 **Click / show / do**
 State both concerns together.
 
@@ -135,7 +135,7 @@ Now let’s move from general information to Elena’s specific service needs.
 **Elena · say aloud**
 > Thank you. My latest Social Security payment is missing. I did not receive it. I recently changed banks, and when I tried to update my direct deposit online, the website said I needed additional verification.
 
-### 06:45–07:30 · Check the readback
+### 07:15–08:00 · Check the readback
 **Click / show / do**
 When asked, say the fictional name and May 14, 1958. If readback differs, say No and repeat; confirm only the matching details.Listen for MAY 14, 1958. Give the fictional name and date together when asked. If you hear March or any other mismatch, say No, wait for the prompt and repeat the correct details. Confirm only when both match.
 
@@ -151,7 +151,7 @@ This preliminary information helps establish context; it is not completed identi
 **Incorrect readback**
 > No.
 
-### 07:30–08:00 · STOP · End the phone call
+### 08:00–08:30 · STOP · End the phone call
 **Click / show / do**
 After Sam names both concerns, end the call. If routing begins earlier, hang up. Switch to the portal.
 
@@ -170,7 +170,7 @@ If voice stalls, skip optional warm-up prompts and continue with the separate ch
 **Close & Transition · say this**
 The voice experience illustrates how conversational AI can respond to natural questions and changing communication needs. Let’s now end the call and see how Elena can request assistance through a separate portal chat.
 
-## Stage 1B · Portal chat — Phase 04 / 12 · 08:00–10:00 · 2 min
+## Stage 1B · Portal chat — Phase 04 / 12 · 08:30–10:30 · 2 min
 **Screen:** my Social Security → Overview → chat
 **Owner:** Lead presenter.
 
@@ -207,7 +207,7 @@ Use slide 17–18 as earlier examples if chat is unavailable.
 **Close & Transition · say this**
 Portal chat gives Elena a way to explain her concerns while the verification notice is in front of her. Let’s see how that request can reach a representative.
 
-## Stage 2 · Chat handoff — Phase 05 / 12 · 10:00–13:00 · 3 min
+## Stage 2 · Chat handoff — Phase 05 / 12 · 10:30–13:30 · 3 min
 **Screen:** Portal → Contact Center → Inbox → Open work items
 **Owner:** Lead presenter.
 
@@ -247,7 +247,7 @@ If no work item arrives, use slides 21–23 as explanatory fallback; do not pres
 **Close & Transition · say this**
 When routing succeeds, the chat handoff brings the conversation and its context into the CSR’s workspace. Let’s see how the Intent Agent turns that conversation into actionable service context.
 
-## Stage 3 · Customer Intent Agent — Phase 06 / 12 · 13:00–16:00 · 3 min
+## Stage 3 · Customer Intent Agent — Phase 06 / 12 · 13:30–16:30 · 3 min
 **Screen:** Contact Center → Copilot → Intent-based suggestions
 **Owner:** Lead presenter.
 
@@ -289,7 +289,7 @@ If the Intent Agent is slow, use slides 24–26. One confirmed intent may carry 
 **Close & Transition · say this**
 The Intent Agent helps the representative understand why Elena is contacting Social Security without having to reconstruct the conversation. Now that we understand her concerns, let’s review the guided identity verification experience.
 
-## Super Six — guided verification — Phase 07 / 12 · 16:00–19:00 · 3 min
+## Super Six — guided verification — Phase 07 / 12 · 16:30–19:30 · 3 min
 **Screen:** Existing Elena Case → Benefits & Payments → Verification details – Super Six / SSA Agent Support
 **Owner:** Lead presenter.
 
@@ -324,7 +324,7 @@ Keep actual Verification Required state; no real answers, codes, overrides or co
 **Close & Transition · say this**
 Super Six brings the verification requirements into a structured experience without treating a conversation as proof of identity. Let’s now look at how the representative organizes the service concerns and available information in the Case workspace.
 
-## Case workspace and service classification — Phase 08 / 12 · 19:00–22:00 · 3 min
+## Case workspace and service classification — Phase 08 / 12 · 19:30–22:00 · 2.5 min
 **Screen:** Existing Elena Case → Case Overview / Benefits & Payments / AI Recommendations
 **Owner:** Lead presenter.
 
@@ -332,9 +332,6 @@ Super Six brings the verification requirements into a structured experience with
 When a constituent contacts Social Security about a missing payment, the CSR needs to understand more than just the reason for the call. They need access to the constituent's benefit information, payment history, previous interactions and any outstanding service requests.
 
 Rather than requiring the CSR to piece this information together across multiple applications, we're bringing the relevant information into a single workspace.
-
-**POWERPOINT · optional Slide 5 — From Disconnected Systems to One Connected Workspace**
-Show slide 5 if time permits. Say: “Rather than replacing the systems where information lives, a connected workspace can bring the relevant information to the CSR through authorized integrations.” Return to Case Overview.
 
 ### Case Overview and classification
 **Click / show / do**
