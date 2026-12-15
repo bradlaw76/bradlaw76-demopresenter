@@ -1,13 +1,13 @@
 # P010-16 · 40-minute presenter notes — Version 3
 
-**December 15, 2026 · Version 3 · 40 minutes excluding Q&A.** Lead presenter throughout; switch between fictional constituent, CSR and specialist. Demonstration data only; no production SSA, banking or Treasury integration is claimed. The live route uses Elena's existing Case and active Task; actual case number is available exclusively through the isolated private Git profile. Record cues identify new chat context and conditional authorized Task updates. Native Task context and Generate/Apply/Save were exercised in three controlled sessions; specialist completion, Case return and end-to-end operation remain conditional. The supplied 55-slide Day of Demo presentation was reviewed by actual slide position; 5 (optional), 6 and 7 are the planned post-intro checkpoints. Appendix references are optional fallbacks, not scheduled slides; the deck directory is not hyperlinked.
+**December 15, 2026 · Version 3 · 40 minutes excluding Q&A.** Lead presenter throughout; switch between fictional constituent, CSR and specialist. Demonstration data only; no production SSA, banking or Treasury integration is claimed. The live route uses Elena's existing Case and active Task; the approved fictional demonstration Case number is displayed once beneath the HTML presenter route. Record cues identify new chat context and conditional authorized Task updates. Native Task context and Generate/Apply/Save were exercised in three controlled sessions; specialist completion, Case return and end-to-end operation remain conditional. The supplied 55-slide Day of Demo presentation was reviewed by actual slide position; 5 (optional), 6 and 7 are the planned post-intro checkpoints. Appendix references are optional fallbacks, not scheduled slides; the deck directory is not hyperlinked.
 
 [p010-15-presenter-40min-v3.html](p010-15-presenter-40min-v3.html) · [Version 2](p010-13-presenter-40min-v2.html) · [Version 1](p010-11-presenter-40min.html) · [Collection](index.html) · [Quality](p010-q-quality.md) · [Grade](p010-g-grade.md) · [Score](p010-s-score.json) · [Improvements](p010-i-improvements.md)
 
 [Canonical runbook](p010-b-runbook.md)
 
 ## Preflight
-Open the demo portal, Contact Center, existing fictional Elena Case, Payment Research Operations and supervisor dashboards; confirm that the active Task and availability of embedded agent match the rehearsed path. Load the private presenter profile. Use the existing Task rather than duplicating a referral. No production transaction, verification override, outbound message or Case closure. If a screen or agent is unavailable, use the referenced appendix slide and describe the actual/conditional boundary.
+Open the demo portal, Contact Center, existing fictional Elena Case, Payment Research Operations and supervisor dashboards; confirm that the active Task and availability of embedded agent match the rehearsed path. Use the existing Task rather than duplicating a referral. No production transaction, verification override, outbound message or Case closure. If a screen or agent is unavailable, use the referenced appendix slide and describe the actual/conditional boundary.
 
 | Phase | Presenter | Screen | Minutes |
 |---|---|---|---:|
@@ -299,9 +299,6 @@ The Intent Agent helps the representative understand why Elena is contacting Soc
 **Screen:** Existing Elena Case → Benefits & Payments → Verification details – Super Six / SSA Agent Support
 **Owner:** Lead presenter.
 
-**DEMO RECORD · existing Elena Case**
-Existing Elena demonstration Case — load your private Git profile for the case number.
-
 **The SSA Agent Support sidecar**
 The sidecar gives the CSR a dedicated space for guided work without crowding the main case form. It begins with a ten-step service guide; as I drill into a step or select a specific concern, more contextual information and research options appear. An embedded agent can assist with that work in the same pane. With appropriate tools, authorization and controls, this pattern could also support an agent executing permitted steps directly from the sidecar.
 
@@ -336,9 +333,6 @@ Super Six brings the verification requirements into a structured experience with
 ## Case workspace and service classification — Phase 08 / 12 · 19:00–22:00 · 3 min
 **Screen:** Existing Elena Case → Case Overview / Benefits & Payments / AI Recommendations
 **Owner:** Lead presenter.
-
-**DEMO RECORD · existing Elena Case**
-Existing Elena demonstration Case — load your private Git profile for the case number.
 
 **Say this**
 When a constituent contacts Social Security about a missing payment, the CSR needs to understand more than just the reason for the call. They need access to the constituent's benefit information, payment history, previous interactions and any outstanding service requests.
@@ -384,9 +378,6 @@ The Case workspace brings relevant information and service classification togeth
 ## Research Hub — resolve and investigate — Phase 09 / 12 · 22:00–28:00 · 6 min
 **Screen:** SSA Agent Support → SSA Research Hub → Knowledge Center / Research / Human Review
 **Owner:** Lead presenter.
-
-**DEMO RECORD · existing Elena Case**
-Existing Elena demonstration Case — load your private Git profile for the case number.
 
 **Say this**
 The Research Hub provides a guided resolution experience that adapts to the constituent's concern and the current state of the Case. Rather than requiring the CSR to determine which tools to use, the workspace guides them through resolution, AI-assisted research, human specialist collaboration and constituent communication. Each stage identifies what has been completed, what remains outstanding and what the CSR needs to do next.
@@ -456,9 +447,6 @@ The Research Hub combines guided processes and AI-assisted research to support c
 ## Payment specialist handoff — A through F — Phase 10 / 12 · 28:00–34:00 · 6 min
 **Screen:** Research Hub → Human Review → Payment Research Operations
 **Owner:** Lead presenter.
-
-**DEMO RECORD · existing Elena Case**
-Existing Elena demonstration Case — load your private Git profile for the case number.
 
 **Say this**
 Not every constituent concern can be resolved during the initial interaction. In some circumstances, additional research or specialized expertise is required.
@@ -563,9 +551,6 @@ Case-based specialist collaboration is designed to preserve investigation contex
 ## Return, communicate and resolve — Phase 11 / 12 · 34:00–37:00 · 3 min
 **Screen:** Originating Case → Research Hub → Human Review / Communicate / Review & Resolution
 **Owner:** Lead presenter.
-
-**DEMO RECORD · existing Elena Case**
-Existing Elena demonstration Case — load your private Git profile for the case number.
 
 **Say this**
 From the constituent's perspective, it shouldn't matter how many people or departments were involved in investigating their concern.
