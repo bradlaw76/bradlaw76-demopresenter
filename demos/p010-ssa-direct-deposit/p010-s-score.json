@@ -164,5 +164,12 @@
     "static_validation": "PASS",
     "browser_validation": "Live Chrome: inline title, narrative, transition and multiline prompt Save; Cancel; refresh persistence; phase/subsection Done, refresh and Reopen; progress; text reset; copy; navigation, focus, timer; one-row toolbar; export download event. Exported file reopening, mobile/125% visual parity, comprehensive accessibility and print are not independently verified. Browser multiline edit added a trailing newline to the test prompt; reset restored exact original. No runtime errors observed.",
     "score_unchanged": true
+  },
+  "git_profile_revision": {
+    "date": "2026-12-15",
+    "static": "PASS",
+    "mocked_git_api": "PASS",
+    "live_authenticated_sync": "OWNER_TOKEN_REQUIRED",
+    "score_unchanged": true
   }
 }
