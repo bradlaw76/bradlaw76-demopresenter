@@ -10,7 +10,7 @@ Current source narrative, fictional business scenario, ordered screens, lead pre
 
 | Criterion | Earned / max | Rationale |
 |---|---:|---|
-| Source fidelity and evidence | 23/25 | Current source reflects voice draft and specialist request; native acceptance remains open. |
+| Source fidelity and evidence | 23/25 | Current source reflects rehearsed voice, chat handoff and Task-driven specialist context; agent republication and native acceptance remain open. |
 | Storyline, goals and exact transitions | 19/20 | Twelve ordered phases, explicit transitions and six specialist substeps; timed dress rehearsal pending. |
 | Runbook completeness and presenter usefulness | 14/15 | Matching notes and runbook, 26 copy controls and fallbacks; historical editions differ. |
 | Visual design, responsiveness and accessibility | 11/15 | Responsive styling and keyboard controls exist; mobile, keyboard and contrast not browser-verified. |

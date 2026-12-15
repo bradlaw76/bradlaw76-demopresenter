@@ -336,7 +336,7 @@ Follow Elena's reported missing payment and unsuccessful online direct deposit c
 
 **Presenter:** Lead presenter. **Screen:** Research Hub → Human Review → Payment Research Operations.
 
-**Say this:** The originating representative retains responsibility for the constituent and case. The specialist investigates the specific payment-related question and returns a documented outcome. The key is that the specialist does not need to reconstruct the entire conversation.
+**Say this:** The originating representative retains responsibility for the constituent and case. The specialist investigates the specific payment-related question and returns a documented outcome. The assigned Task is intended to supply the investigation context automatically, so the specialist does not need to reconstruct the conversation or enter a series of prompts. The specialist remains responsible for the determination.
 
 ### A. Representative prepares the referral
 
@@ -362,33 +362,33 @@ Follow Elena's reported missing payment and unsuccessful online direct deposit c
 
 **Action:** Show Investigation Details and Payment Research Agent on the left; Specialist Findings & Determination on the right. Read the native Research question and Supporting information fields.
 
-**Expected / verify:** The specialist receives usable business context and one native findings panel. Do not mistake the Task subject for the research question.
+**Expected / verify:** Opening the assigned Task is the intended trigger for automatic context loading and initial investigation. Confirm the matching Task, Case, constituent, research question and supporting information in the agent before proceeding. Do not mistake the Task subject for the research question or claim automatic loading if it fails.
 
-### D. Specialist Copilot Studio research
+### D. Automatic Task-driven research
 
-**Action:** Use the embedded Payment Research Agent. Confirm the selected case/task context; paste prompts in order. Inspect the actual evidence and uncertainty before asking for a proposal.
+**Action:** Allow the embedded Payment Research Agent to load the selected Task context and initiate research. No opening prompt is required in the intended flow. Review the actual evidence and uncertainty. Use the following copyable questions only if clarification is needed; skip them in the normal path.
 
-**Expected / verify:** The agent has previously returned a Further evidence required proposal in a bounded terminal check. Native proposal interaction is not yet verified; do not infer payment settlement.
+**Expected / verify:** The updated agent source is reconciled but republication and native automatic investigation are not confirmed. A prior bounded terminal check returned Further evidence required. If context is missing or mismatched, stop and use the read-only fallback; do not infer payment settlement.
 
-**Specialist prompt 1 — evidence:**
+**Optional follow-up 1 — evidence:**
 
 > Review the permitted selected research context. Separate confirmed facts, missing information and policy guidance. Do not infer payment settlement.
 
-**Specialist prompt 2 — evidence gaps:**
+**Optional follow-up 2 — evidence gaps:**
 
 > Which recorded evidence supports that explanation, and what is still unknown? Is there an authoritative payment trace, bank confirmation or Treasury return, or is it unavailable?
 
-**Specialist prompt 3 — verification:**
+**Optional follow-up 3 — verification:**
 
 > Is that a persisted verification outcome or only session readiness? Do not perform or override verification.
 
-**Specialist prompt 4 — proposed findings:**
+**Optional follow-up 4 — proposed findings:**
 
 > Propose a classification, investigation summary, confirmed evidence and outstanding questions for specialist review. Use only permitted evidence, distinguish reported circumstances from confirmed facts, and do not save, complete or authorize anything.
 
 ### E. Generate / Apply Findings and human review
 
-**Action:** Point to Generate Findings and Apply Findings. On a separately authorized recoverable rehearsal record only: generate, check correlation, apply, review/edit the four native fields, Save and reload to verify. Do not apply or generate on the protected presentation record if autosave or mutation is possible.
+**Action:** On a separately authorized recoverable rehearsal record only: select Generate Findings to produce the structured proposal from the loaded Task context. Check correlation and evidence, select Apply Findings, review/edit the four native fields, Save and reload to verify. Manual chat prompts are optional, not prerequisites. On the protected presentation record, point to the controls without generating or applying if mutation is possible.
 
 **Expected / verify:** A Copilot proposal is not a human determination. The four fields are classification, investigation summary, confirmed evidence and outstanding questions. Do not prefill fabricated findings.
 
@@ -402,7 +402,7 @@ Follow Elena's reported missing payment and unsuccessful online direct deposit c
 
 **Expected / verify:** Task completion, Case display and representative review are separate checkpoints. The active presentation investigation has no saved native findings. Do not complete it or imply a returned result.
 
-**Fallback:** Preferred presentation: existing In Progress Elena investigation, current request and safe read-only research. If native interaction is blocked, explain the remaining lifecycle using the form and explicitly labeled proposed workflow; do not substitute another constituent's completed findings or claim a completed investigation.
+**Fallback:** Preferred presentation: existing In Progress Elena investigation, current request and safe read-only research. If automatic context is unavailable, explain the intended Task-driven flow and use optional questions only when context is confirmed. If native interaction is blocked, explain the remaining lifecycle using the form and explicitly labeled proposed workflow; do not substitute another constituent's completed findings or claim a completed investigation.
 
 **Transition:** Let's return to the originating representative and explain how a reviewed specialist outcome would inform the response.
 

@@ -179,20 +179,20 @@
       2,
       2,
       4,
-      3,
-      3,
-      3,
-      3,
-      6,
-      6,
-      3,
       2,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6,
+      3,
       3
     ],
     "total_minutes": 40,
-    "copy_button_count": 21,
+    "copy_button_count": 26,
     "phase_count": 12,
-    "voice": "enhanced draft conditional",
-    "specialist": "existing in-progress investigation; human findings and native return unverified"
+    "voice": "rehearsed holiday, interruption, simpler wording, optional Spanish and readback; end call before separate portal chat",
+    "specialist": "Task-driven automatic context and initial investigation intended; optional follow-ups; Generate/Apply and human review; republication and native lifecycle not confirmed"
   }
 }

@@ -4,7 +4,7 @@
 
 ### 1. Source fidelity and evidence — 23/25
 - **Why:** Current source reflects voice draft and specialist request; native acceptance remains open.
-- **Improve:** Reconcile actual native voice and specialist results after rehearsal.
+- **Improve:** Verify Task-driven automatic context, Generate/Apply, human save and return on an authorized recoverable record after agent republication.
 
 ### 2. Storyline, goals and exact transitions — 19/20
 - **Why:** Twelve ordered phases, explicit transitions and six specialist substeps; timed dress rehearsal pending.
