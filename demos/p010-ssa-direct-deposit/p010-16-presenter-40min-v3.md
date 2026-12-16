@@ -297,6 +297,9 @@ Up to this point, you've seen how a constituent interaction can reach a represen
 **Screen:** Existing Elena Case → Benefits & Payments → Verification details – Super Six / SSA Agent Support
 **Owner:** Lead presenter.
 
+**Click / show / do**
+Switch from the live Case to Elena’s previously populated Case using the Case number beneath Presenter route.
+
 **The SSA Agent Support sidecar**
 The sidecar gives the CSR a dedicated space for guided work without crowding the main case form. It begins with a ten-step service guide; as I drill into a step or select a specific concern, more contextual information and research options appear. An embedded agent can assist with that work in the same pane. With appropriate tools, authorization and controls, this pattern could also support an agent executing permitted steps directly from the sidecar.
 
@@ -305,7 +308,7 @@ A chat summary does not establish identity or authorize a payment destination ch
 
 ### Show Super Six in Elena’s context
 **Click / show / do**
-Switch from the live Case to Elena’s previously populated Case using the Case number beneath Presenter route. Introduce the SSA Agent Support sidecar. Open Benefits & Payments → Verification details – Super Six; select Super Six in SSA Agent Support.
+Open Benefits & Payments → Verification details – Super Six; select Super Six in SSA Agent Support.
 
 **Say this**
 The constituent context is already present. The CSR can work through structured verification without re-entering the same information.
