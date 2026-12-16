@@ -458,7 +458,11 @@ The CSR can see that a specialist has accepted the investigation and can follow 
 Select Open Investigation in 1. Research request status. In SSA Payment Research Operations, confirm Payment Research - CAS-01526-T2C5Q7 and Status Reason: In Progress. If the direct link is unavailable, switch to the specialist workspace and open that same active Task from the In Progress worklist.
 
 **Say this**
-We’re now in the specialist’s dedicated workspace, on the investigation linked to Elena’s Case. The specialist can focus on the research while the CSR remains responsible for the constituent relationship.
+Whether SSA chooses to organize payment research this way is a business decision. What I want to illustrate is the flexibility of Dynamics 365 to provide dedicated applications for different roles and specialized business functions, while operating on the same underlying platform.
+
+In this example, a payment specialist could have access to additional information, specialized research tools and capabilities that a CSR may not need or be authorized to access.
+
+This allows us to tailor the experience to each employee’s responsibilities while maintaining appropriate security, access controls and a connected Case history.
 
 ### Orient the specialist form
 **Click / show / do**
