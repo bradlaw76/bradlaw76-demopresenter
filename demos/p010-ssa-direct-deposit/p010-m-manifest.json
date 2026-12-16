@@ -324,7 +324,7 @@
           4,
           5
         ],
-        "deck_reorder": "Owner-approved planned PowerPoint reorder; final deck readback pending",
+        "deck_reorder": "Verified against final v6 deck (55 slides). Slides 1–7 in approved order.",
         "phase_minutes": [
           2.5,
           2,
@@ -343,6 +343,15 @@
       "opening_revision": {
         "static_validation": "PASS: 12 phases, 40 minutes, 39 spoken steps, 26 prompts, 2 post-intro slide cues, same Case, surviving edit IDs stable, anchors and JS parse.",
         "browser_validation": "NOT_VERIFIED for this revision"
+      },
+      "final_deck_notes": {
+        "source": "SSA Service Modernization - Day of Demo Presentation v6.pptx",
+        "total_slides": 55,
+        "primary_notes": 7,
+        "appendix_notes": 48,
+        "placement": "Slides 1–4 Phase 1; Slide 5 Phase 2; Slide 6 Phase 10; Slide 7 Phase 12; appendix slides 8–55 separate collapsed library.",
+        "timing": "Preserve the 40-minute route. Source Slide 4 note recommends 1:00 vs 0:30 allocated. Source notes included, with generic demo-data disclaimer removed from Slide 1 and caller wording adapted in Slide 14.",
+        "validation": "Static: 55 notes, closed default, 40 minutes, same case, 39 spoken steps, 26 prompts, anchors and JS syntax. Deck slide 8 has 11 section links and 47 appendix slides link back. Browser interactions not verified."
       }
     },
     "baseline_timing_minutes": [
