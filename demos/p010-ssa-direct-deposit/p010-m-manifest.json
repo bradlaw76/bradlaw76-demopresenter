@@ -293,7 +293,7 @@
         7
       ],
       "optional_slide_cues": [],
-      "scope": "All 39 live actions now have speakable narration; verification/test language moved to closed rehearsal notes; portal and ten-step sidecar explanation; single Case sidebar and conditional update instructions within Click / show / do; appendix slide references by phase; independent profile",
+      "scope": "All 40 live actions now have speakable narration; verification/test language moved to closed rehearsal notes; portal and ten-step sidecar explanation; single Case sidebar and conditional update instructions within Click / show / do; appendix slide references by phase; independent profile",
       "source_review": "Owner-supplied Day of Demo deck; current specialist source review and three controlled Generate/Apply/Save sessions. Owner approved display of the fictional demonstration Case number once in the HTML route sidebar.",
       "static_validation": "PASS",
       "browser_validation": "NOT_VERIFIED at commit; local Chromium executable unavailable",
@@ -352,6 +352,11 @@
         "placement": "Slides 1–4 Phase 1; Slide 5 Phase 2; Slide 6 Phase 10; Slide 7 Phase 12; appendix slides 8–55 separate collapsed library.",
         "timing": "Preserve the 40-minute route. Source Slide 4 note recommends 1:00 vs 0:30 allocated. Source notes included, with generic demo-data disclaimer removed from Slide 1 and caller wording adapted in Slide 14.",
         "validation": "Static: 55 notes, closed default, 40 minutes, same case, 39 spoken steps, 26 prompts, anchors and JS syntax. Deck slide 8 has 11 section links and 47 appendix slides link back. Browser interactions not verified."
+      },
+      "conversation_walkthrough": {
+        "scope": "Phase 5 C confirms both concerns; D orients top-down and left-to-right through the live Contact Center workspace. Phase 6 covers Intent Agent on live Case; Phase 6 close transitions to the previously populated Case, which is opened in Phase 7 A before Super Six. Phase timings and original Case sidebar reference unchanged.",
+        "static_validation": "PASS: 40 narrated steps, 12 phases, 40 minutes, 55 notes, unique completion keys, legacy edit IDs stable and JS syntax.",
+        "browser_validation": "NOT_VERIFIED for this revision"
       }
     },
     "baseline_timing_minutes": [

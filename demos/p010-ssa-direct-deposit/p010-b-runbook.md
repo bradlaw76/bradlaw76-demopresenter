@@ -7,7 +7,7 @@
 [Version 3 speaker notes](p010-16-presenter-40min-v3.md)
 
 ## Preflight
-Open the demo portal, Contact Center, existing fictional Elena Case, Payment Research Operations and supervisor dashboards; confirm that the active Task and availability of embedded agent match the rehearsed path. Use the existing Task rather than duplicating a referral. No production transaction, verification override, outbound message or Case closure. If a screen or agent is unavailable, use the referenced appendix slide and describe the actual/conditional boundary.
+Open the demo portal, Contact Center, previously populated Elena Case in a separate tab, Payment Research Operations and supervisor dashboards; confirm that the active Task and availability of embedded agent match the rehearsed path. Use the existing Task rather than duplicating a referral. No production transaction, verification override, outbound message or Case closure. If a screen or agent is unavailable, use the referenced appendix slide and describe the actual/conditional boundary.
 
 | Phase | Presenter | Screen | Minutes |
 |---|---|---|---:|
@@ -220,17 +220,24 @@ Elena can request a person directly from the conversation.
 
 ### Accept the chat
 **Click / show / do**
-Switch to Contact Center → Inbox. Open the matching chat work item; Accept if prompted. Continue on Elena’s existing Case.
+Switch to Contact Center → Inbox. Open the matching chat work item; Accept if prompted. Stay in the live conversation and the Case opened from this interaction.
 
 **Say this**
 The request reaches the CSR’s assigned workspace, rather than requiring Elena to start another channel.
 
-### Review the conversation
+### Confirm the handoff context
 **Click / show / do**
-Open chat history and Conversation summary. Point to both concerns.
+Locate the assistant’s handoff summary in the conversation. Point to Elena’s missing payment and the additional verification message from her online direct deposit attempt.
 
 **Say this**
-The CSR can begin with the conversation and summary, then confirm any information that is still needed.
+The representative receives both concerns with the conversation, without asking Elena to start over.
+
+### Explain the conversation window
+**Click / show / do**
+Start at the top, then work down each area from left to right: Open work items and queue assignment; conversation header, elapsed time, sentiment, chat history, handoff summary and reply composer; center workspace with the open Case, navigation tabs, classification, SLA timers and Case details; right-side Copilot assistance. Save the Intent Agent detail for Phase 6.
+
+**Say this**
+The representative can manage the interaction, review the conversation history, access the Case and leverage Copilot assistance, all within a single workspace.
 
 **Appendix (optional):**
 - Slide 20 — One Conversation. Two Issues. One Intelligent Handoff.: Each concern is evaluated independently, then combined into one coordinated handoff.
@@ -284,7 +291,7 @@ The CSR can use this guidance as a starting point and tailor the response before
 If the Intent Agent is slow, use slides 24–26. One confirmed intent may carry several attributes; use what is actually visible.
 
 **Close & Transition · say this**
-The Intent Agent helps the representative understand why Elena is contacting Social Security without having to reconstruct the conversation. Now that we understand her concerns, let’s review the guided identity verification experience.
+Up to this point, you've seen how a constituent interaction can reach a representative and how the Intent Agent helps identify the reason for the contact. For the remainder of the demonstration, I'm going to open a previously populated Case for Elena so we can explore verification, research and specialist collaboration without spending time recreating the information.
 
 ## Super Six — guided verification — Phase 07 / 12 · 16:30–19:30 · 3 min
 **Screen:** Existing Elena Case → Benefits & Payments → Verification details – Super Six / SSA Agent Support
@@ -298,7 +305,7 @@ A chat summary does not establish identity or authorize a payment destination ch
 
 ### Show Super Six in Elena’s context
 **Click / show / do**
-With Elena already selected, open Benefits & Payments → Verification details – Super Six. Select Super Six in SSA Agent Support.
+Switch from the live Case to Elena’s previously populated Case using the Case number beneath Presenter route. Introduce the SSA Agent Support sidecar. Open Benefits & Payments → Verification details – Super Six; select Super Six in SSA Agent Support.
 
 **Say this**
 The constituent context is already present. The CSR can work through structured verification without re-entering the same information.
