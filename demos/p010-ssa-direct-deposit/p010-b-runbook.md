@@ -17,7 +17,7 @@ Open the demo portal, Contact Center, previously populated Elena Case in a separ
 | 4. Stage 1B · Portal chat | Lead presenter | my Social Security → Overview → chat | 2 |
 | 5. Stage 2 · Chat handoff | Lead presenter | Portal → Contact Center → Inbox → Open work items | 3 |
 | 6. Stage 3 · Customer Intent Agent | Lead presenter | Contact Center → Copilot → Intent-based suggestions | 3 |
-| 7. Super Six — guided verification | Lead presenter | Existing Elena Case → Benefits & Payments → Verification details – Super Six / SSA Agent Support | 3 |
+| 7. Super Six — guided verification | Lead presenter | Existing Elena Case → SSA Agent Support → Super Six | 3 |
 | 8. Case workspace and service classification | Lead presenter | Existing Elena Case → Case Overview / Benefits & Payments / AI Recommendations | 2.5 |
 | 9. Research Hub — resolve and investigate | Lead presenter | SSA Agent Support → SSA Research Hub → Knowledge Center / Research / Human Review | 6 |
 | 10. Payment specialist handoff — A through F | Lead presenter | Research Hub → Human Review → Payment Research Operations | 6 |
@@ -294,11 +294,11 @@ If the Intent Agent is slow, use slides 24–26. One confirmed intent may carry 
 Up to this point, you've seen how a constituent interaction can reach a representative and how the Intent Agent helps identify the reason for the contact. For the remainder of the demonstration, I'm going to open a previously populated Case for Elena so we can explore verification, research and specialist collaboration without spending time recreating the information.
 
 ## Super Six — guided verification — Phase 07 / 12 · 16:30–19:30 · 3 min
-**Screen:** Existing Elena Case → Benefits & Payments → Verification details – Super Six / SSA Agent Support
+**Screen:** Existing Elena Case → SSA Agent Support → Super Six
 **Owner:** Lead presenter.
 
 **SWITCH TO PREVIOUSLY POPULATED CASE**
-Open Elena Martinez’s prepared Case before introducing the SSA Agent Support sidecar (the Case number is highlighted in the HTML callout).
+Open Elena Martinez’s prepared Case before introducing the SSA Agent Support sidecar (copy the Case number from the highlighted HTML callout).
 
 **The SSA Agent Support sidecar**
 The sidecar gives the CSR a dedicated space for guided work without crowding the main case form. It begins with a ten-step service guide; as I drill into a step or select a specific concern, more contextual information and research options appear. An embedded agent can assist with that work in the same pane. With appropriate tools, authorization and controls, this pattern could also support an agent executing permitted steps directly from the sidecar.
@@ -306,19 +306,12 @@ The sidecar gives the CSR a dedicated space for guided work without crowding the
 **Say this**
 A chat summary does not establish identity or authorize a payment destination change. Super Six brings a structured verification experience directly into the workspace so the representative can understand what has been completed and what remains outstanding.
 
-### Show Super Six in Elena’s context
+### Guided Super Six verification
 **Click / show / do**
-Open Benefits & Payments → Verification details – Super Six; select Super Six in SSA Agent Support.
+Open the SSA Agent Support sidecar and select Super Six. Walk through the contextual guidance displayed within the sidecar.
 
 **Say this**
-The constituent context is already present. The CSR can work through structured verification without re-entering the same information.
-
-### Show the verification checklist
-**Click / show / do**
-Point to the checklist, completion indicators and current Verification Required status.
-
-**Say this**
-The guide makes the required checks and remaining work visible. Identity verification and authorization to change a payment destination are separate decisions.
+The representative can access structured verification guidance directly alongside the constituent’s Case, without navigating away from their workspace.
 
 **Appendix (optional):**
 - Slide 27 — Protecting Sensitive Constituent Information: Super Six structures verification before sensitive information is discussed or changed.
