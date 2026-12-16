@@ -7,7 +7,7 @@
 [Version 3 speaker notes](p010-16-presenter-40min-v3.md)
 
 ## Preflight
-Open the demo portal, Contact Center, previously populated Elena Case in a separate tab, Payment Research Operations and supervisor dashboards; confirm that the active Task and availability of embedded agent match the rehearsed path. Use the existing Task rather than duplicating a referral. No production transaction, verification override, outbound message or Case closure. If a screen or agent is unavailable, use the referenced appendix slide and describe the actual/conditional boundary.
+Open the demo portal, Contact Center, previously populated Elena Case in a separate tab, Payment Research Operations and supervisor dashboards; confirm that the active Task and availability of embedded agent match the rehearsed path. Use the existing Task rather than duplicating a referral. No production transaction, verification override or real outbound message. Demonstrate conversation wrap-up and Case closure only when the selected demonstration record is eligible and authorized. If a screen or agent is unavailable, use the referenced appendix slide and describe the actual/conditional boundary.
 
 | Phase | Presenter | Screen | Minutes |
 |---|---|---|---:|
@@ -588,10 +588,26 @@ The CSR can prepare a response based on the recorded findings, not an unsupporte
 
 ### Review case disposition
 **Click / show / do**
-Open Review & Resolution. Point to the case brief, remaining checklist and resolution fields. Leave the Case open.
+Open Review & Resolution. Point to the case brief, remaining checklist and resolution fields. Confirm whether the Case is ready to resolve before returning to the conversation.
 
 **Say this**
 The investigation, follow-up and Case disposition are different milestones. The CSR determines when the matter is ready for appropriate resolution.
+
+### Complete the service interaction
+**Action (green)**
+Return to Elena’s original live chat from Phase 5. Communicate the supported outcome or remaining next steps, select End when appropriate, and briefly show the conversation wrap-up if available. Return to the previously populated Elena Case. Resolve it only if all outstanding requirements are satisfied and closure is authorized; otherwise explain closure verbally and leave the Case open.
+
+**Say this**
+The representative now has the information needed to explain the findings to Elena and communicate any remaining next steps.
+
+After completing the conversation and documenting the interaction, the representative can resolve the Case once all outstanding requirements have been satisfied.
+
+### Knowledge Management Agent
+**Action (green)**
+On the same Elena Case after resolution, open Propose new knowledge if available. Point to Generate draft, the draft editor, revision instructions and Create proposal. If the Case cannot be resolved or the feature is unavailable, explain the capability verbally; no need to switch Cases.
+
+**Say this**
+Closing the Case doesn't have to be the end of the value we derive from this interaction. The Knowledge Management Agent can help turn the work performed into reusable organizational knowledge by drafting content for human review that could help other representatives address similar concerns in the future.
 
 **Appendix (optional):**
 - Slide 48 — Returning the Outcome to the Constituent: AI helps prepare the message from the returned findings; the CSR reviews it before it is shared.
@@ -600,10 +616,10 @@ The investigation, follow-up and Case disposition are different milestones. The 
 - Slide 51 — Review and Resolution: The case brief, checklist review and resolution fields the CSR completes.
 
 **Rehearsal note · only if needed**
-No outbound communication or Case closure; if findings have not returned, give the pending-investigation response.
+If findings have not returned, use the pending-investigation response. Keep the Case open if verification or authorization remains outstanding. Explain the knowledge proposal verbally if unavailable on Elena’s Case.
 
 **Close & Transition · say this**
-The CSR remains responsible for communicating supported findings, documenting the interaction and determining readiness for resolution. Let’s now look at how supervisors gain visibility across these service activities.
+We've followed Elena’s journey from the initial interaction through AI-assisted research, specialist collaboration, constituent communication and the proposed capture of reusable knowledge. Let’s now look at how supervisors gain visibility across these service activities.
 
 ## Dashboards and executive close — Phase 12 / 12 · 37:00–40:00 · 3 min
 **Screen:** SSA Benefits Management → Agent Workload / Supervisor Operations / Supervisor Dashboard
