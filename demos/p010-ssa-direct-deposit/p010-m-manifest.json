@@ -405,6 +405,10 @@
         "scope": "Owner-approved Phase 1 AI role and Slide 2 speaker notes; Phase 10 and Slide 6 reinforce human accountability. No new feature claims, slide numbers, phase timings, navigation, application changes or private material.",
         "static_validation": "PASS: exact scoped text changes; unchanged scripts, HTML tags/attributes, IDs, phase timing, copy controls and slide note inventory; matching companion narratives. Existing grade unchanged (no functional scope change).",
         "browser_validation": "NOT_VERIFIED for this revision"
+      },
+      "question_checkpoints": {
+        "scope": "Owner-approved opening question expectation and two optional 30–60 second checkpoints after Phase 6 (16:30) and Phase 8 (22:00); preserve Phases 9–11 as one journey; no extension to 40-minute schedule.",
+        "validation": "Static: three added question cues, 12 phases, 40 minutes, 55 slide notes, unchanged script and existing navigation/check IDs. Browser not retested."
       }
     },
     "baseline_timing_minutes": [
