@@ -1,6 +1,6 @@
 # P010-B · SSA Direct Deposit canonical runbook — Version 3
 
-**December 15, 2026 · Version 3 · 40 minutes excluding Q&A.** Lead presenter throughout; switch between fictional constituent, CSR and specialist. Demonstration data only; no production SSA, banking or Treasury integration is claimed. The live route uses Elena's existing Case and active Task; the approved fictional demonstration Case number is displayed once beneath the HTML presenter route. Click / show / do includes concise actions for chat context and conditional authorized Task updates. Native Task context and Generate/Apply/Save were exercised in three controlled sessions; specialist completion, Case return and end-to-end operation remain conditional. The supplied 55-slide Day of Demo presentation was reviewed by actual slide position; the owner-approved opening order is original slides 1, 3, 2, 5, 4, renumbered 1–5. Slides 6 and 7 remain the post-intro checkpoints; verify the final reordered deck before rehearsal. Appendix references are optional fallbacks, not scheduled slides; the deck directory is not hyperlinked.
+**December 15, 2026 · Version 3 · 40 minutes excluding Q&A.** Lead presenter throughout; switch between fictional constituent, CSR and specialist. Demonstration data only; no production SSA, banking or Treasury integration is claimed. The live route uses Elena's existing Case and active Task; the approved fictional demonstration Case number is displayed once beneath the HTML presenter route. Click / show / do includes concise actions for chat context and conditional authorized Task updates. Native Task context and Generate/Apply/Save were exercised in three controlled sessions; specialist completion, Case return and end-to-end operation remain conditional. The final 55-slide v6 deck was verified in the approved order. Slides 1–7 have individual expandable speaker notes in the HTML; slides 8–55 are in the expandable appendix-notes library. Slide 8 has 11 internal category links and each appendix slide links back. The 40-minute HTML timing remains authoritative; the deck's Slide 4 note suggests a longer speaking time.
 
 [p010-15-presenter-40min-v3.html](p010-15-presenter-40min-v3.html) · [Version 2](p010-13-presenter-40min-v2.html) · [Version 1](p010-11-presenter-40min.html) · [Collection](index.html) · [Quality](p010-q-quality.md) · [Grade](p010-g-grade.md) · [Score](p010-s-score.json) · [Improvements](p010-i-improvements.md)
 
@@ -30,7 +30,7 @@ Open the demo portal, Contact Center, existing fictional Elena Case, Payment Res
 **Owner:** Lead presenter.
 
 **Say this**
-Today we will follow one constituent through three connected experiences: engagement, CSR-assisted service, and research and resolution. We are focusing on one direct deposit and missing-payment scenario, with demonstration data and a proposed connected service experience.
+Today we will follow one constituent through three connected experiences: engagement, CSR-assisted service, and research and resolution, focusing on direct deposit and a missing payment.
 
 ### Introduce the demonstration
 **Click / show / do**
@@ -38,9 +38,6 @@ Slides 1–4 in order: 1 — Connected Constituent Service Experience (0:30); 2 
 
 **Say this**
 The journey has three connected experiences: constituent engagement, CSR-assisted service, and research and resolution. Of the 38 identified call types, we'll focus on one scenario; the capabilities may extend to other service processes. A CSR may need information from many systems to understand one concern. Rather than replacing those systems, the goal is to bring relevant information into one Dynamics 365 workspace through authorized integrations.
-
-**Rehearsal note · only if needed**
-This is a fictional future service demonstration; no production SSA, Treasury or bank integration.
 
 **Close & Transition · say this**
 That is the vision: a connected experience across channels, people and systems. Let’s meet Elena and see why that matters to her.
@@ -137,12 +134,12 @@ Now let’s move from general information to Elena’s specific service needs.
 
 ### 07:15–08:00 · Check the readback
 **Click / show / do**
-When asked, say the fictional name and May 14, 1958. If readback differs, say No and repeat; confirm only the matching details.Listen for MAY 14, 1958. Give the fictional name and date together when asked. If you hear March or any other mismatch, say No, wait for the prompt and repeat the correct details. Confirm only when both match.
+When asked, say Elena’s name and May 14, 1958. If readback differs, say No and repeat; confirm only the matching details.Listen for MAY 14, 1958. Give Elena’s name and date together when asked. If you hear March or any other mismatch, say No, wait for the prompt and repeat the correct details. Confirm only when both match.
 
 **Say this**
 This preliminary information helps establish context; it is not completed identity verification.
 
-**Fictional caller · if asked**
+**Elena · if asked**
 > My name is Elena Martinez, and my date of birth is May 14, 1958.
 
 **Accurate readback**
@@ -519,7 +516,7 @@ Once the specialist has reviewed and recorded the determination, the intended cl
 - Slide 47 — Returning Findings to the CSR: The specialist's findings return to Elena's case for the originating CSR.
 
 **Rehearsal note · only if needed**
-Native automatic context and Generate/Apply/Save were observed in three controlled sessions. Startup may take about a minute. Human Task completion and originating Case return remain conditional. Do not create a duplicate referral, substitute another constituent or invent a finding.
+Allow up to a minute for the research agent to initialize. Use the existing investigation and show its actual status.
 
 **Close & Transition · say this**
 Case-based specialist collaboration is designed to preserve investigation context, continuity and human accountability. Let’s return to the originating CSR to see how a reviewed outcome would inform the response to Elena.
