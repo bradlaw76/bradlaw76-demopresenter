@@ -34,6 +34,12 @@ Today we will follow one constituent through three connected experiences: engage
 
 Throughout today's demonstration, you'll see AI working alongside SSA employees, not replacing their professional judgment. AI helps gather information, organize evidence, and recommend next steps. The authorized SSA employee remains accountable for the determination. In a production implementation, those capabilities would operate within established security, authorization, and auditing controls.
 
+**QUESTION CHECKPOINTS · opening**
+
+Say: I've built in a couple of natural checkpoints for brief questions along the way, and we'll have a dedicated discussion following the demonstration.
+
+Two brief pauses: end of Phase 6 (16:30) and Phase 8 (22:00). 30–60 seconds, time permitting. Keep the timer running; skip if behind and defer deeper questions to the dedicated discussion. Recover time from optional demonstrations, not the research-to-resolution journey.
+
 ### Introduce the demonstration
 **Click / show / do**
 Slides 1–4 in order: 1 — Connected Constituent Service Experience (0:30); 2 — End-to-End Constituent Journey (0:45); 3 — One Service Scenario (0:45); 4 — From Multiple Systems to One Connected Workspace (0:30).
@@ -292,6 +298,12 @@ The CSR can use this guidance as a starting point and tailor the response before
 **Rehearsal note · only if needed**
 If the Intent Agent is slow, use slides 24–26. One confirmed intent may carry several attributes; use what is actually visible.
 
+**QUESTION CHECKPOINT 1 · 16:30**
+
+Say: Before we move into verification and the case workspace, are there any brief questions about the constituent interaction or the representative handoff?
+
+30–60 seconds, time permitting. Keep the timer running; skip if behind and defer deeper questions to the dedicated discussion. Recover time from optional demonstrations, not the research-to-resolution journey.
+
 **Close & Transition · say this**
 Up to this point, you've seen how a constituent interaction can reach a representative and how the Intent Agent helps identify the reason for the contact. For the remainder of the demonstration, I'm going to open a previously populated Case for Elena so we can explore verification, research and specialist collaboration without spending time recreating the information.
 
@@ -364,6 +376,12 @@ Guidance helps the CSR identify what to review next. This existing recommendatio
 
 **Rehearsal note · only if needed**
 Use actual labels and values; do not mutate classification for a test or infer settlement.
+
+**QUESTION CHECKPOINT 2 · 22:00**
+
+Say: Before we move into research and specialist collaboration, are there any brief questions about verification or the connected case workspace?
+
+30–60 seconds, time permitting. Keep the timer running; skip if behind and defer deeper questions to the dedicated discussion. Recover time from optional demonstrations, not the research-to-resolution journey.
 
 **Close & Transition · say this**
 The Case workspace brings relevant information and service classification together without asking the CSR to reconstruct the constituent’s story. Let’s see how the Research Hub guides the CSR toward resolution.
