@@ -395,7 +395,11 @@
       "phase11_service_close_revision": {
         "scope": "Owner-approved Phase 11 Steps D–E: return to original chat, communicate supported outcome, wrap up, resolve the prepared Elena Case only when eligible and authorized, then explain the knowledge proposal on the same Case. No different Case required. Knowledge controls observed on a resolved Case, not verified on Elena.",
         "static_validation": "PASS: 12 phases, 40 minutes, 42 narrated steps, 25 copy prompts, 55 slide notes, distinct stable completion/profile IDs; other phases and slide cues preserved.",
-        "browser_validation": "Pending deployment readback"
+        "browser_validation": "PASS: PR #19 live readback, Phase 11 navigation, Step E scroll highlighting, 25 copy controls, 110 edit controls, no console errors."
+      },
+      "phase11_chat_response_revision": {
+        "scope": "Owner-approved Step D explicitly copies, pastes, reviews and sends the Step B response in Elena’s original demonstration chat before ending the interaction; incomplete findings use pending response; unavailable chat uses verbal fallback.",
+        "validation": "Static: 12 phases, 40 minutes, 42 steps, 25 copy buttons; step IDs, other phases and scripts unchanged. Actual chat send is a presenter action, not executed during this edit."
       }
     },
     "baseline_timing_minutes": [
