@@ -482,7 +482,7 @@ This is the structured handoff. The research question and supporting information
 In Conversation, allow the Payment Research Agent to initialize with the Task context. Show the loaded research conversation when available; use a follow-up only if needed. If it is still connecting, explain the prepopulated Task fields and continue.
 
 **Say this**
-The embedded assistant can consume the assigned investigation context without the specialist having to retype identifiers. It helps organize evidence; the specialist remains accountable for the determination.
+The embedded assistant can consume the assigned investigation context without the specialist having to retype identifiers. It helps organize evidence; the specialist remains accountable for the determination. Once the specialist has reviewed the available information, we can use AI to generate structured findings for human review.
 
 **Optional follow-up 1 — evidence**
 > Review the permitted selected research context. Separate confirmed facts, missing information and policy guidance. Do not infer payment settlement.
@@ -492,9 +492,6 @@ The embedded assistant can consume the assigned investigation context without th
 
 **Optional follow-up 3 — verification**
 > Is that a persisted verification outcome or only session readiness? Do not perform or override verification.
-
-**Optional follow-up 4 — proposed findings**
-> Propose a classification, investigation summary, confirmed evidence and outstanding questions for specialist review. Use only permitted evidence, distinguish reported circumstances from confirmed facts, and do not save, complete or authorize anything.
 
 ### Generate and review findings
 **Click / show / do**

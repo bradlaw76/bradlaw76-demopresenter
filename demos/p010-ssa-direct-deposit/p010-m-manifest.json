@@ -381,6 +381,11 @@
         "scope": "Owner-approved Phase 10 Step B narration only: illustrative role-based app flexibility and potential differentiated access subject to security controls; no SSA implementation claim.",
         "static_validation": "PASS: exact approved text, 12 phases, 40 minutes, 39 steps, 55 slide notes, 26 copy prompts; other phase content unchanged; JS parse.",
         "browser_validation": "NOT_VERIFIED for this revision"
+      },
+      "scroll_copy_revision": {
+        "scope": "Owner approved scroll-follow route highlighting and active subsection, remove redundant Phase 10 D proposed findings prompt, fix copy-handler initialization error and preserve clipboard fallback.",
+        "static_validation": "PASS: 12 phases, 40 minutes, 39 steps, 55 slide notes, 25 copy prompts, JS parse and stable remaining field IDs.",
+        "browser_validation": "Pending independent live-page interaction check"
       }
     },
     "baseline_timing_minutes": [
