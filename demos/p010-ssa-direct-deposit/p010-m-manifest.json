@@ -293,7 +293,7 @@
         7
       ],
       "optional_slide_cues": [],
-      "scope": "All 39 live actions now have speakable narration; verification/test language moved to closed rehearsal notes; portal and ten-step sidecar explanation; single Case sidebar and conditional update instructions within Click / show / do; appendix slide references by phase; independent profile",
+      "scope": "All 40 live actions now have speakable narration; verification/test language moved to closed rehearsal notes; portal and ten-step sidecar explanation; single Case sidebar and conditional update instructions within Click / show / do; appendix slide references by phase; independent profile",
       "source_review": "Owner-supplied Day of Demo deck; current specialist source review and three controlled Generate/Apply/Save sessions. Owner approved display of the fictional demonstration Case number once in the HTML route sidebar.",
       "static_validation": "PASS",
       "browser_validation": "NOT_VERIFIED at commit; local Chromium executable unavailable",
@@ -385,6 +385,11 @@
       "scroll_copy_revision": {
         "scope": "Owner approved scroll-follow route highlighting and active subsection, remove redundant Phase 10 D proposed findings prompt, fix copy-handler initialization error and preserve clipboard fallback.",
         "static_validation": "PASS: 12 phases, 40 minutes, 39 steps, 55 slide notes, 25 copy prompts, JS parse and stable remaining field IDs.",
+        "browser_validation": "PASS on previous revision: manual forward/reverse phase and subsection tracking, prompt and Case number exact paste, agenda and phase notes paste; canceled test edits. PR #17 comment records evidence."
+      },
+      "specialist_form_revision": {
+        "scope": "Owner-supplied seven-step Phase 10 layout and human review walkthrough; preserve role-based positioning, active Task, Slide 6 and appendix, all 25 prompt buttons and 40-minute route; no new app feature or button assumptions.",
+        "static_validation": "PASS: 12 phases, 40 minutes, 40 narrated steps, 55 slide notes, 25 copy prompts, unique completion keys, JS parse; existing profile IDs preserved.",
         "browser_validation": "Pending independent live-page interaction check"
       }
     },
@@ -404,3 +409,4 @@
     ]
   }
 }
+

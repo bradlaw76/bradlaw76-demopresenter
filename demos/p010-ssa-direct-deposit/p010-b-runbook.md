@@ -20,7 +20,7 @@ Open the demo portal, Contact Center, previously populated Elena Case in a separ
 | 7. Super Six — guided verification | Lead presenter | Existing Elena Case → SSA Agent Support → Super Six | 3 |
 | 8. Case workspace and service classification | Lead presenter | Existing Elena Case → Case Overview / Benefits & Payments / AI Recommendations | 2.5 |
 | 9. Research Hub — resolve and investigate | Lead presenter | SSA Agent Support → SSA Research Hub → Knowledge Center / Research / Human Review | 6 |
-| 10. Payment specialist handoff — A through F | Lead presenter | Research Hub → Human Review → Payment Research Operations | 6 |
+| 10. Payment Research Operations — A through G | Lead presenter | Research Hub → Human Review → Payment Research Operations | 6 |
 | 11. Return, communicate and resolve | Lead presenter | Originating Case → Research Hub → Human Review / Communicate / Review & Resolution | 3 |
 | 12. Dashboards and executive close | Lead presenter | SSA Benefits Management → Agent Workload / Supervisor Operations / Supervisor Dashboard | 3 |
 | **Total** | | | **40** |
@@ -432,7 +432,7 @@ If the banner says Historical findings; separate concern not researched, return 
 **Close & Transition · say this**
 We’ve addressed the online verification obstacle and separately identified the need for missing-payment research. The same Case remains with the CSR. Let’s see how the existing investigation moves into the payment specialist’s workspace.
 
-## Payment specialist handoff — A through F — Phase 10 / 12 · 28:00–34:00 · 6 min
+## Payment Research Operations — A through G — Phase 10 / 12 · 28:00–34:00 · 6 min
 **Screen:** Research Hub → Human Review → Payment Research Operations
 **Owner:** Lead presenter.
 
@@ -446,30 +446,34 @@ The specialist can focus on investigating the issue while the originating CSR re
 **POWERPOINT · Slide 6 — When Additional Expertise Is Required**
 Show slide 6. Say: “We are escalating the investigation, not the constituent relationship. The CSR prepares a structured request; the specialist investigates and returns findings to the same Case.” Return to the same missing-payment Human Review screen.
 
-### Confirm the active research investigation
-**Click / show / do**
-In SSA Research Hub, confirm the missing-payment concern and the banner Specialist investigation in progress. Select View Research Progress if needed; expand 1. Research request status. Point to active and the accepted-investigation message. Leave this section open.
+### A — Payment Research Operations Dashboard
+**Action**
+In SSA Research Hub, confirm the missing-payment concern and active accepted research request. Switch to the SSA Payment Research Operations dashboard. Show workload metrics, the In Progress worklist and specialist assignment; point to Elena’s existing Task.
 
 **Say this**
-The CSR can see that a specialist has accepted the investigation and can follow its progress. Elena’s Case remains with the originating CSR.
+The CSR can see that the investigation has been accepted and follow its progress while retaining ownership of the Case. The dedicated specialist dashboard provides a view of investigations, workloads and assignments, so work can be managed independently of the original constituent conversation.
 
-### Open Payment Research Operations
-**Click / show / do**
-Select Open Investigation in 1. Research request status. In SSA Payment Research Operations, confirm Payment Research - CAS-01526-T2C5Q7 and Status Reason: In Progress. If the direct link is unavailable, switch to the specialist workspace and open that same active Task from the In Progress worklist.
-
-**Say this**
-Whether SSA chooses to organize payment research this way is a business decision. What I want to illustrate is the flexibility of Dynamics 365 to provide dedicated applications for different roles and specialized business functions, while operating on the same underlying platform.
-
-In this example, a payment specialist could have access to additional information, specialized research tools and capabilities that a CSR may not need or be authorized to access.
-
-This allows us to tailor the experience to each employee’s responsibilities while maintaining appropriate security, access controls and a connected Case history.
-
-### Orient the specialist form
-**Click / show / do**
-On the Payment Research Task, show Investigation Details (Regarding Case, Task subject, Research question, Supporting information) at upper left; Conversation and Generate Findings below; Specialist Findings & Determination, Status Reason and Owner on the right.
+### B — Open the Specialist Investigation
+**Action**
+Open Elena Martinez’s existing Payment Research Task from the In Progress worklist (Payment Research - CAS-01526-T2C5Q7). Confirm Status Reason: In Progress. If the dashboard is unavailable, use Open Investigation from the originating Human Review research request status.
 
 **Say this**
-This is the structured handoff. The research question and supporting information arrive with the linked Case, so the specialist does not have to reconstruct the interaction. The specialist can review the evidence and record a determination in the same workspace.
+While this may not reflect the exact organizational structure or business process that SSA uses today, what I want to demonstrate is the ability of Dynamics 365 to provide purpose-built applications for different roles and responsibilities, while maintaining a connected view of the constituent and their case.
+
+Here, the payment specialist has a workspace designed specifically for investigating payment-related concerns. The specialist could have access to additional information and research tools subject to appropriate security and access controls.
+
+### C — Explain the Investigation Workspace
+**Action**
+Orient the audience to Investigation Details in the upper left, the Conversation panel on the right, and Specialist Findings & Determination below the investigation details on the left.
+
+**Say this**
+On the upper left, the specialist has the context provided by the originating representative, including the associated case, the research question and supporting information.
+
+On the right, the specialist can work directly with an AI agent to investigate the issue, explore the available evidence and ask follow-up questions.
+
+Below the investigation details is where the specialist documents their findings and ultimately records their determination.
+
+The specialist has everything they need to conduct the investigation without having to reconstruct the original conversation or start their research from scratch.
 
 **Research question**
 > Investigate the reported missing Social Security payment and determine whether the attempted direct deposit change requires further specialist review.
@@ -477,12 +481,14 @@ This is the structured handoff. The research question and supporting information
 **Supporting information**
 > The constituent reports that her latest Social Security payment has not been received. She recently changed banks and attempted to update her direct deposit information online. The update could not be completed because additional verification was required. Review the available payment records, direct deposit change history and outstanding verification requirements to determine appropriate next steps.
 
-### Task-driven research
-**Click / show / do**
-In Conversation, allow the Payment Research Agent to initialize with the Task context. Show the loaded research conversation when available; use a follow-up only if needed. If it is still connecting, explain the prepopulated Task fields and continue.
+### D — Conduct AI-Assisted Research
+**Action**
+Use the embedded Payment Research Operations Copilot in the right-hand Conversation panel. Allow it to load the existing Task context. Explore payment history, the recorded direct deposit destination, verification and supporting evidence using the existing follow-up prompts only as needed. If the agent is still connecting, explain the populated Task context and continue.
 
 **Say this**
-The embedded assistant can consume the assigned investigation context without the specialist having to retype identifiers. It helps organize evidence; the specialist remains accountable for the determination. Once the specialist has reviewed the available information, we can use AI to generate structured findings for human review.
+The specialist can interact with the AI agent conversationally, asking additional questions and exploring the evidence before reaching a determination.
+
+This gives the specialist the flexibility to investigate the specific circumstances of the case while benefiting from AI-assisted research.
 
 **Optional follow-up 1 — evidence**
 > Review the permitted selected research context. Separate confirmed facts, missing information and policy guidance. Do not infer payment settlement.
@@ -493,22 +499,43 @@ The embedded assistant can consume the assigned investigation context without th
 **Optional follow-up 3 — verification**
 > Is that a persisted verification outcome or only session readiness? Do not perform or override verification.
 
-### Generate and review findings
-**Click / show / do**
-Select Generate Findings when the agent is ready. Show the proposal. Where authorized, select Apply Findings, review/edit the four native fields, then Save; otherwise show the existing saved values.
+### E — Generate and Apply Findings
+**Action**
+Select Generate Findings in the Conversation panel when the agent is ready. Pause to review the proposed findings.
 
 **Say this**
-AI can prepare a structured proposal. The specialist reviews the classification, investigation summary, confirmed evidence and outstanding questions before applying or saving them. That is human-reviewed documentation, not an autonomous payment decision.
+Once the specialist has completed their investigation, they can ask the AI agent to consolidate the research into a proposed set of findings.
+
+Instead of manually reconstructing the investigation from the conversation, the specialist can begin with an AI-generated draft.
+
+**Action**
+Where authorized and available, select Apply Findings. Direct attention to the lower-left Specialist Findings & Determination section: Classification; Investigation summary; Confirmed evidence and policy references; Outstanding questions and recommended next steps. Otherwise show existing saved values.
+
+**Say this**
+Those findings can then be applied directly to the structured investigation record, capturing the classification, investigation summary, supporting evidence and recommended next steps.
 
 **Optional refinement prompt**
 > Revise the draft using only the evidence already confirmed. State the outstanding questions and supported classification. Do not treat my conversational response as authorization.
 
-### Complete and return findings
-**Click / show / do**
+### F — Human Review and Determination
+**Action**
+Review the populated fields in Specialist Findings & Determination. Demonstrate editing an existing finding using the available editing experience. If authorized, review the adjustment and Save; if editing or Save is unavailable, show the existing findings and explain the review.
+
+**Say this**
+This is an important distinction in how we're approaching AI within this experience.
+
+AI assists with the research, analysis and documentation. The specialist retains responsibility for reviewing the evidence, correcting or supplementing the findings and making the final determination.
+
+The specialist can make adjustments based on their professional judgment before returning the results to the originating representative.
+
+### G — Return Findings to the Representative
+**Action**
 Point to Status Reason and Mark Complete. If enabled, the reviewed Task is saved and completion is authorized, select Mark Complete; otherwise leave it In Progress. Switch back to the originating Contact Center Case.
 
 **Say this**
-Once the specialist has reviewed and recorded the determination, the intended closed-loop step is to return those findings to the CSR. Completing the investigation is not closing Elena’s Case.
+Once the specialist has completed their review, the findings become available to the originating representative within the context of the original case.
+
+The representative can continue working with the constituent with the benefit of that specialist investigation, without requiring the constituent to repeat their story. If the investigation remains in progress, explain the next step rather than presenting historical findings as the current outcome.
 
 **Appendix (optional):**
 - Slide 41 — When Additional Expertise Is Required: The CSR attempts resolution first and requests specialist research only when it is needed.
@@ -624,4 +651,5 @@ Use only actual dashboard values; close with observed results and clearly condit
 
 **Close & Transition · say this**
 Operational dashboards connect individual service interactions with broader workload, ownership and accountability. Together, these capabilities illustrate a proposed connected constituent service experience, and I welcome your questions.
+
 
