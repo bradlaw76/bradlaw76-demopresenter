@@ -354,8 +354,13 @@
         "validation": "Static: 55 notes, closed default, 40 minutes, same case, 39 spoken steps, 26 prompts, anchors and JS syntax. Deck slide 8 has 11 section links and 47 appendix slides link back. Browser interactions not verified."
       },
       "conversation_walkthrough": {
-        "scope": "Phase 5 C confirms both concerns; D orients top-down and left-to-right through the live Contact Center workspace. Phase 6 covers Intent Agent on live Case; Phase 6 close transitions to the previously populated Case, which is opened in Phase 7 A before Super Six. Phase timings and original Case sidebar reference unchanged.",
+        "scope": "Phase 5 C confirms both concerns; D orients top-down and left-to-right through the live Contact Center workspace. Phase 6 covers Intent Agent on live Case; Phase 6 close transitions to the previously populated Case, which is opened at the top of Phase 7 before the sidecar introduction and Step A (Super Six). Phase timings and original Case sidebar reference unchanged.",
         "static_validation": "PASS: 40 narrated steps, 12 phases, 40 minutes, 55 notes, unique completion keys, legacy edit IDs stable and JS syntax.",
+        "browser_validation": "NOT_VERIFIED for this revision"
+      },
+      "phase7_switch_order": {
+        "scope": "Case switch cue first, sidecar introduction second, Step A opens Super Six. No timing, other phases, or Case number changes.",
+        "static_validation": "PASS: order, other phase content, 40 spoken steps, 55 slide notes, and JS syntax.",
         "browser_validation": "NOT_VERIFIED for this revision"
       }
     },
