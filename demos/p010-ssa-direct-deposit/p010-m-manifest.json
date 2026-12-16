@@ -390,7 +390,12 @@
       "specialist_form_revision": {
         "scope": "Owner-supplied seven-step Phase 10 layout and human review walkthrough; preserve role-based positioning, active Task, Slide 6 and appendix, all 25 prompt buttons and 40-minute route; no new app feature or button assumptions.",
         "static_validation": "PASS: 12 phases, 40 minutes, 40 narrated steps, 55 slide notes, 25 copy prompts, unique completion keys, JS parse; existing profile IDs preserved.",
-        "browser_validation": "Pending independent live-page interaction check"
+        "browser_validation": "PASS: PR #18 live page, navigation, Step F scroll highlighting, all six specialist clipboard values, paste, cancel edit, no console errors."
+      },
+      "phase11_service_close_revision": {
+        "scope": "Owner-approved Phase 11 Steps D–E: return to original chat, communicate supported outcome, wrap up, resolve the prepared Elena Case only when eligible and authorized, then explain the knowledge proposal on the same Case. No different Case required. Knowledge controls observed on a resolved Case, not verified on Elena.",
+        "static_validation": "PASS: 12 phases, 40 minutes, 42 narrated steps, 25 copy prompts, 55 slide notes, distinct stable completion/profile IDs; other phases and slide cues preserved.",
+        "browser_validation": "Pending deployment readback"
       }
     },
     "baseline_timing_minutes": [
@@ -409,4 +414,3 @@
     ]
   }
 }
-
