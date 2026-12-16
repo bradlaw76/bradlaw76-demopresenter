@@ -400,6 +400,11 @@
       "phase11_chat_response_revision": {
         "scope": "Owner-approved Step D explicitly copies, pastes, reviews and sends the Step B response in Elena’s original demonstration chat before ending the interaction; incomplete findings use pending response; unavailable chat uses verbal fallback.",
         "validation": "Static: 12 phases, 40 minutes, 42 steps, 25 copy buttons; step IDs, other phases and scripts unchanged. Actual chat send is a presenter action, not executed during this edit."
+      },
+      "ai_accountability_narration": {
+        "scope": "Owner-approved Phase 1 AI role and Slide 2 speaker notes; Phase 10 and Slide 6 reinforce human accountability. No new feature claims, slide numbers, phase timings, navigation, application changes or private material.",
+        "static_validation": "PASS: exact scoped text changes; unchanged scripts, HTML tags/attributes, IDs, phase timing, copy controls and slide note inventory; matching companion narratives. Existing grade unchanged (no functional scope change).",
+        "browser_validation": "NOT_VERIFIED for this revision"
       }
     },
     "baseline_timing_minutes": [

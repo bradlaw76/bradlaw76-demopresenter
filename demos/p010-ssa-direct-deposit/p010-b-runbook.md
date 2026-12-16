@@ -32,6 +32,8 @@ Open the demo portal, Contact Center, previously populated Elena Case in a separ
 **Say this**
 Today we will follow one constituent through three connected experiences: engagement, CSR-assisted service, and research and resolution, focusing on direct deposit and a missing payment.
 
+Throughout today's demonstration, you'll see AI working alongside SSA employees, not replacing their professional judgment. AI helps gather information, organize evidence, and recommend next steps. The authorized SSA employee remains accountable for the determination. In a production implementation, those capabilities would operate within established security, authorization, and auditing controls.
+
 ### Introduce the demonstration
 **Click / show / do**
 Slides 1–4 in order: 1 — Connected Constituent Service Experience (0:30); 2 — End-to-End Constituent Journey (0:45); 3 — One Service Scenario (0:45); 4 — From Multiple Systems to One Connected Workspace (0:30).
@@ -441,7 +443,7 @@ Not every constituent concern can be resolved during the initial interaction. In
 
 Rather than requiring the CSR to reconstruct the situation for another employee, the research request carries forward the relevant Case context, the question that needs to be answered and the information already collected.
 
-The specialist can focus on investigating the issue while the originating CSR retains responsibility for the constituent's Case. The assigned Task is intended to load the investigation context automatically; the specialist remains responsible for the determination.
+The specialist can focus on investigating the issue while the originating CSR retains responsibility for the constituent's Case. The assigned Task is intended to load the investigation context automatically. AI assists with the investigation, but the authorized SSA employee remains accountable for the determination: the specialist reviews the evidence and records the human determination.
 
 **POWERPOINT · Slide 6 — When Additional Expertise Is Required**
 Show slide 6. Say: “We are escalating the investigation, not the constituent relationship. The CSR prepares a structured request; the specialist investigates and returns findings to the same Case.” Return to the same missing-payment Human Review screen.
