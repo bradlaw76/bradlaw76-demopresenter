@@ -376,6 +376,11 @@
         "scope": "Screenshot-guided Phases 9–11: topic 1 briefly, topic 2 for missing payment, active Human Review status, Slide 6, Open Investigation, specialist Task orientation, return to current findings and determination. Preserve other phases, 40 minutes, slide numbering and existing public URL.",
         "static_validation": "PASS: 12 phases, 40 minutes, 39 narrated steps, 55 slide notes, 26 copy prompts, unchanged other phases, JS parse, unique IDs, stable surviving field IDs including moved request text.",
         "browser_validation": "NOT_VERIFIED for this revision"
+      },
+      "specialist_role_narration": {
+        "scope": "Owner-approved Phase 10 Step B narration only: illustrative role-based app flexibility and potential differentiated access subject to security controls; no SSA implementation claim.",
+        "static_validation": "PASS: exact approved text, 12 phases, 40 minutes, 39 steps, 55 slide notes, 26 copy prompts; other phase content unchanged; JS parse.",
+        "browser_validation": "NOT_VERIFIED for this revision"
       }
     },
     "baseline_timing_minutes": [
