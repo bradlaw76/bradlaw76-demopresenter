@@ -371,6 +371,11 @@
         "scope": "Owner-approved Phase 7: copyable prepared Case number; Super Six only in SSA Agent Support sidecar; remove obsolete Benefits & Payments route and separate checklist step. Preserve other phases, timings, slides and surviving text-profile IDs.",
         "static_validation": "PASS: 12 phases, 40 minutes, 39 narrated steps, 55 slide notes, unique IDs, JS parse, stable surviving profile IDs.",
         "browser_validation": "NOT_VERIFIED for this revision"
+      },
+      "research_handoff_revision": {
+        "scope": "Screenshot-guided Phases 9–11: topic 1 briefly, topic 2 for missing payment, active Human Review status, Slide 6, Open Investigation, specialist Task orientation, return to current findings and determination. Preserve other phases, 40 minutes, slide numbering and existing public URL.",
+        "static_validation": "PASS: 12 phases, 40 minutes, 39 narrated steps, 55 slide notes, 26 copy prompts, unchanged other phases, JS parse, unique IDs, stable surviving field IDs including moved request text.",
+        "browser_validation": "NOT_VERIFIED for this revision"
       }
     },
     "baseline_timing_minutes": [
