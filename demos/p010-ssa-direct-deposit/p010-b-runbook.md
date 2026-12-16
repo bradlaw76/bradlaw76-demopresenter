@@ -595,10 +595,10 @@ The investigation, follow-up and Case disposition are different milestones. The 
 
 ### Complete the service interaction
 **Action (green)**
-Return to Elena’s original live chat from Phase 5. Communicate the supported outcome or remaining next steps, select End when appropriate, and briefly show the conversation wrap-up if available. Return to the previously populated Elena Case. Resolve it only if all outstanding requirements are satisfied and closure is authorized; otherwise explain closure verbally and leave the Case open.
+Copy the reviewed response prepared in Step B, including the recorded findings and any outstanding next steps. Return to Elena’s original live demonstration chat from Phase 5. Paste the response into the reply composer, review it and send it to Elena. If the investigation is incomplete, use the pending-investigation response instead. Select End, then briefly show the conversation wrap-up if available. Return to the previously populated Elena Case and resolve it only when eligible and authorized; otherwise explain closure verbally and leave it open. If the original chat is unavailable, walk through the response verbally.
 
 **Say this**
-The representative now has the information needed to explain the findings to Elena and communicate any remaining next steps.
+The representative can use the reviewed findings to prepare a clear response for Elena. AI assists with drafting, but the CSR reviews and sends the message in the original conversation so Elena understands the outcome and what happens next.
 
 After completing the conversation and documenting the interaction, the representative can resolve the Case once all outstanding requirements have been satisfied.
 
