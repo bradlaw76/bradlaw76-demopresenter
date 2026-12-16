@@ -377,19 +377,19 @@ An experienced CSR may already know which systems to check, which questions to a
 
 By embedding that guidance directly into the workspace, we can help representatives follow a more consistent approach to researching and resolving constituent concerns.
 
-### Select the research concern
+### 1 · Online direct deposit change
 **Click / show / do**
-In SSA Agent Support, select SSA Research Hub. Open Knowledge Center → Direct Deposit Destination-Change Request → Choose a research question. Select the website-error / additional-verification option matching Elena’s online attempt.
+Open SSA Agent Support → SSA Research Hub → All Topics → 1. Direct deposit destination-change request. Choose the question matching Elena’s additional-verification notice. Briefly point to the corresponding concern and required verification guidance. Return to All Topics.
 
 **Say this**
-Instead of asking the CSR to decide which tool to open, the selected concern brings the relevant guidance into the workflow. Elena’s missing payment remains a separate research question.
+Elena tried to update her bank information online, but additional verification was required. The CSR can see guidance for that specific concern. That explains why the online change could not proceed; it does not establish why her payment is missing.
 
-### Ask the contextual research agent
+### 2 · Missing payment — select and research
 **Click / show / do**
-In SSA Research Hub, select Research. Scroll to the embedded research agent; use the initial guidance prompt. Use the next prompts only if needed.
+All Topics → 2. Direct deposit & banking → Deposit not received → Missing direct deposit payment → Continue to Resolve. Briefly show 1. Resolve, then select 2. Research. Scroll to the embedded research agent if available and use the initial guidance prompt.
 
 **Say this**
-In the context of this case, the assistant can help organize the information, identify evidence gaps and suggest next steps. The CSR evaluates the response.
+Now I’m switching concerns, not Cases. The missing payment requires its own investigation. The Research Hub adapts the guidance to that concern; the contextual assistant can help identify evidence gaps and possible next steps.
 
 **Agent prompt 1 — initial guidance**
 > What should I review for a constituent who has not received her expected Social Security payment and was unable to update her direct deposit information online because additional verification was required?
@@ -402,20 +402,20 @@ In the context of this case, the assistant can help organize the information, id
 
 ### Review the evidence and gaps
 **Click / show / do**
-Read the research agent response; point to the information it identifies and what remains unknown.
+On 2. Research, review the agent’s response if available. Point to evidence already recorded and the unanswered question of whether the payment was issued, returned or received.
 
 **Say this**
-We now have a clearer understanding of what can be established from the available information and what still requires investigation. A policy reference is useful only when it is actually available.
+A failed online banking change does not establish the cause of a missing payment. The CSR needs evidence of payment issuance, destination and receipt before explaining what happened.
 
 **Optional agent question — guidance and sources**
-> What official SSA guidance should a representative review when a direct deposit change encounters a portal problem? Identify limitations and cite the sources.
+> What official SSA guidance should a representative review for a reported missing direct deposit payment? Identify limitations and cite the sources.
 
 ### Decision to request human research
 **Click / show / do**
-Select the Research action if the current concern offers it. Open Human Review → Specialist Research Request; show the existing research question and supporting information.
+With Missing direct deposit payment still selected, select 3. Human Review (or View Research Progress in the Case banner if the investigation is already active). Expand 1. Research request status. Point to the existing investigation status; pause here for Slide 6.
 
 **Say this**
-The CSR has attempted resolution with the information and guidance available. In this case the cause of the missing payment remains unresolved, so the next step is to bring in specialized expertise. A structured research request carries the question and context forward; the CSR retains ownership and can follow the investigation without making Elena repeat her story.
+The cause of the missing payment remains unresolved, so specialist expertise is needed. Instead of transferring Elena or making her call back, the CSR can pass the question and Case context to a specialist and retain ownership. Here we can follow the investigation already associated with Elena’s Case.
 
 **Appendix (optional):**
 - Slide 34 — Beyond Information Access: Guided Resolution: “The Research Hub provides a guided resolution experience that adapts to the constituent's concern and the current state of the Case.”
@@ -427,10 +427,10 @@ The CSR has attempted resolution with the information and guidance available. In
 - Slide 40 — AI-Assisted Payment Research: Copilot Studio agents open inside the case, so research stays in the workspace.
 
 **Rehearsal note · only if needed**
-Public policy is not a separate live navigation stop. When the agent or request action is unavailable, use slides 34–41; current Human Review agent availability is being checked separately.
+If the banner says Historical findings; separate concern not researched, return to All Topics and reselect topic 2 → Deposit not received → Missing direct deposit payment. If the agent is unavailable, explain the evidence gaps and continue to the active investigation; use slides 34–41 if needed.
 
 **Close & Transition · say this**
-The Research Hub combines guided processes and AI-assisted research to support consistent resolution and identify when specialist review is needed. Let’s follow the research request into the payment specialist’s workspace.
+We’ve addressed the online verification obstacle and separately identified the need for missing-payment research. The same Case remains with the CSR. Let’s see how the existing investigation moves into the payment specialist’s workspace.
 
 ## Payment specialist handoff — A through F — Phase 10 / 12 · 28:00–34:00 · 6 min
 **Screen:** Research Hub → Human Review → Payment Research Operations
@@ -444,14 +444,28 @@ Rather than requiring the CSR to reconstruct the situation for another employee,
 The specialist can focus on investigating the issue while the originating CSR retains responsibility for the constituent's Case. The assigned Task is intended to load the investigation context automatically; the specialist remains responsible for the determination.
 
 **POWERPOINT · Slide 6 — When Additional Expertise Is Required**
-Show slide 6. Say: “We are escalating the investigation, not the constituent relationship. The CSR prepares a structured request; the specialist investigates and returns findings to the same Case.” Return to Human Review.
+Show slide 6. Say: “We are escalating the investigation, not the constituent relationship. The CSR prepares a structured request; the specialist investigates and returns findings to the same Case.” Return to the same missing-payment Human Review screen.
 
-### Show the existing research request
+### Confirm the active research investigation
 **Click / show / do**
-In Human Review, open Specialist Research Request; point to Research question, Supporting information and the saved status.
+In SSA Research Hub, confirm the missing-payment concern and the banner Specialist investigation in progress. Select View Research Progress if needed; expand 1. Research request status. Point to active and the accepted-investigation message. Leave this section open.
 
 **Say this**
-The specialist receives a scoped question and the information already collected. The request provides a clear investigation objective without transferring the Case.
+The CSR can see that a specialist has accepted the investigation and can follow its progress. Elena’s Case remains with the originating CSR.
+
+### Open Payment Research Operations
+**Click / show / do**
+Select Open Investigation in 1. Research request status. In SSA Payment Research Operations, confirm Payment Research - CAS-01526-T2C5Q7 and Status Reason: In Progress. If the direct link is unavailable, switch to the specialist workspace and open that same active Task from the In Progress worklist.
+
+**Say this**
+We’re now in the specialist’s dedicated workspace, on the investigation linked to Elena’s Case. The specialist can focus on the research while the CSR remains responsible for the constituent relationship.
+
+### Orient the specialist form
+**Click / show / do**
+On the Payment Research Task, show Investigation Details (Regarding Case, Task subject, Research question, Supporting information) at upper left; Conversation and Generate Findings below; Specialist Findings & Determination, Status Reason and Owner on the right.
+
+**Say this**
+This is the structured handoff. The research question and supporting information arrive with the linked Case, so the specialist does not have to reconstruct the interaction. The specialist can review the evidence and record a determination in the same workspace.
 
 **Research question**
 > Investigate the reported missing Social Security payment and determine whether the attempted direct deposit change requires further specialist review.
@@ -459,23 +473,9 @@ The specialist receives a scoped question and the information already collected.
 **Supporting information**
 > The constituent reports that her latest Social Security payment has not been received. She recently changed banks and attempted to update her direct deposit information online. The update could not be completed because additional verification was required. Review the available payment records, direct deposit change history and outstanding verification requirements to determine appropriate next steps.
 
-### Open Payment Research Operations
-**Click / show / do**
-Switch to Payment Research Operations. Show the workload metrics and In Progress worklist; open Elena’s active investigation.
-
-**Say this**
-The specialist works from a dedicated operational workspace. Because the investigation is linked to a Case, the work can be tracked separately from the constituent conversation.
-
-### Orient the specialist form
-**Click / show / do**
-Point to Investigation Details and Payment Research Agent on the left, then Specialist Findings & Determination on the right. Read Research question and Supporting information.
-
-**Say this**
-The specialist receives the investigation context as native record information. The form puts the question, research assistance and findings together.
-
 ### Task-driven research
 **Click / show / do**
-Allow the Payment Research Agent to initialize with the Task context. Point to the loaded question and initial research; use a follow-up only if needed.
+In Conversation, allow the Payment Research Agent to initialize with the Task context. Show the loaded research conversation when available; use a follow-up only if needed. If it is still connecting, explain the prepopulated Task fields and continue.
 
 **Say this**
 The embedded assistant can consume the assigned investigation context without the specialist having to retype identifiers. It helps organize evidence; the specialist remains accountable for the determination.
@@ -504,7 +504,7 @@ AI can prepare a structured proposal. The specialist reviews the classification,
 
 ### Complete and return findings
 **Click / show / do**
-Show Mark Complete. If the reviewed Task has been saved and completion is authorized, select Mark Complete; otherwise leave it In Progress. Switch back to the originating Case.
+Point to Status Reason and Mark Complete. If enabled, the reviewed Task is saved and completion is authorized, select Mark Complete; otherwise leave it In Progress. Switch back to the originating Contact Center Case.
 
 **Say this**
 Once the specialist has reviewed and recorded the determination, the intended closed-loop step is to return those findings to the CSR. Completing the investigation is not closing Elena’s Case.
@@ -522,7 +522,7 @@ Once the specialist has reviewed and recorded the determination, the intended cl
 Allow up to a minute for the research agent to initialize. Use the existing investigation and show its actual status.
 
 **Close & Transition · say this**
-Case-based specialist collaboration is designed to preserve investigation context, continuity and human accountability. Let’s return to the originating CSR to see how a reviewed outcome would inform the response to Elena.
+The specialist can record the investigation outcome against the linked Task without taking ownership of Elena’s Case. Let’s return to the CSR and review the current findings and determination for that same missing-payment concern.
 
 ## Return, communicate and resolve — Phase 11 / 12 · 34:00–37:00 · 3 min
 **Screen:** Originating Case → Research Hub → Human Review / Communicate / Review & Resolution
@@ -537,14 +537,14 @@ By bringing the specialist's recorded findings back into the originating Case, t
 
 ### Review the investigation outcome
 **Click / show / do**
-Return to the original Elena Case → SSA Agent Support → SSA Research Hub → Human Review. Open the associated findings and current Task status.
+Return to Elena’s original Case → SSA Agent Support → SSA Research Hub → 3. Human Review. Confirm Missing direct deposit payment is still selected. Expand 2. Review findings, then 3. Review determination. Review the matching Task status and findings actually available.
 
 **Say this**
-This is where the CSR regains the investigation context. If the investigation is pending, the CSR can explain what remains outstanding; if a reviewed finding is available, it informs the next steps.
+The CSR can follow the specialist’s investigation in the originating Case. If it is still in progress, the CSR can explain what remains outstanding. If reviewed findings have returned for this concern, they inform the response; historical findings for a different concern are not the current outcome.
 
 ### Prepare constituent communication
 **Click / show / do**
-Select Communicate. Open the channel actually available (Phone or Chat; SMS only if present). Review the draft wording without sending.
+Expand 4. Continue to communication, then select 4. Communicate. Open the channel actually available (Phone or Chat; SMS only if present). Review the draft wording without sending.
 
 **Say this**
 The CSR can prepare a response based on the recorded findings, not an unsupported assumption. The message can explain the outcome or what additional information is needed.
