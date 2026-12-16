@@ -293,7 +293,7 @@
         7
       ],
       "optional_slide_cues": [],
-      "scope": "All 40 live actions now have speakable narration; verification/test language moved to closed rehearsal notes; portal and ten-step sidecar explanation; single Case sidebar and conditional update instructions within Click / show / do; appendix slide references by phase; independent profile",
+      "scope": "All 39 live actions now have speakable narration; verification/test language moved to closed rehearsal notes; portal and ten-step sidecar explanation; single Case sidebar and conditional update instructions within Click / show / do; appendix slide references by phase; independent profile",
       "source_review": "Owner-supplied Day of Demo deck; current specialist source review and three controlled Generate/Apply/Save sessions. Owner approved display of the fictional demonstration Case number once in the HTML route sidebar.",
       "static_validation": "PASS",
       "browser_validation": "NOT_VERIFIED at commit; local Chromium executable unavailable",
@@ -366,6 +366,11 @@
           "scope": "Owner approved a second public display of the original fictional Case number in a prominent green Phase 7 callout, before the sidecar. Sidebar display retained; no other timing or phase changes.",
           "validation": "PASS: order, case number in both intended locations, other phases unchanged, JS syntax. Browser not independently retested."
         }
+      },
+      "super_six_sidecar_revision": {
+        "scope": "Owner-approved Phase 7: copyable prepared Case number; Super Six only in SSA Agent Support sidecar; remove obsolete Benefits & Payments route and separate checklist step. Preserve other phases, timings, slides and surviving text-profile IDs.",
+        "static_validation": "PASS: 12 phases, 40 minutes, 39 narrated steps, 55 slide notes, unique IDs, JS parse, stable surviving profile IDs.",
+        "browser_validation": "NOT_VERIFIED for this revision"
       }
     },
     "baseline_timing_minutes": [
