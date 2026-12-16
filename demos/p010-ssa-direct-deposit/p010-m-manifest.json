@@ -361,7 +361,11 @@
       "phase7_switch_order": {
         "scope": "Case switch cue first, sidecar introduction second, Step A opens Super Six. No timing, other phases, or Case number changes.",
         "static_validation": "PASS: order, other phase content, 40 spoken steps, 55 slide notes, and JS syntax.",
-        "browser_validation": "NOT_VERIFIED for this revision"
+        "browser_validation": "NOT_VERIFIED for this revision",
+        "prominent_case_callout": {
+          "scope": "Owner approved a second public display of the original fictional Case number in a prominent green Phase 7 callout, before the sidecar. Sidebar display retained; no other timing or phase changes.",
+          "validation": "PASS: order, case number in both intended locations, other phases unchanged, JS syntax. Browser not independently retested."
+        }
       }
     },
     "baseline_timing_minutes": [
