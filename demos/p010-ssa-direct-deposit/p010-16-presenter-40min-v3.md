@@ -12,7 +12,7 @@ Open the demo portal, Contact Center, previously populated Elena Case in a separ
 | Phase | Presenter | Screen | Minutes |
 |---|---|---|---:|
 | 1. Opening and scope | Lead presenter | Slides 1–4 — vision, journey, scope and connected workspace | 2.5 |
-| 2. Elena's online experience | Lead presenter | Slide 5 — Meet Elena Martinez → my Social Security demonstration portal → Benefits & payments → Direct deposit | 2 |
+| 2. Elena's online experience | Lead presenter | Slide 5 — Meet Elena Martinez → my Social Security demonstration portal → Direct deposit → Benefits & payments | 2 |
 | 3. Stage 1A · Voice with Sam | Lead presenter | Telephone or rehearsed voice preview | 4 |
 | 4. Stage 1B · Portal chat | Lead presenter | my Social Security → Overview → chat | 2 |
 | 5. Stage 2 · Chat handoff | Lead presenter | Portal → Contact Center → Inbox → Open work items | 3 |
@@ -51,7 +51,7 @@ The journey has three connected experiences: constituent engagement, CSR-assiste
 That is the vision: a connected experience across channels, people and systems. Let’s meet Elena and see why that matters to her.
 
 ## Elena's online experience — Phase 02 / 12 · 02:30–04:30 · 2 min
-**Screen:** Slide 5 — Meet Elena Martinez → my Social Security demonstration portal → Benefits & payments → Direct deposit
+**Screen:** Slide 5 — Meet Elena Martinez → my Social Security demonstration portal → Direct deposit → Benefits & payments
 **Owner:** Lead presenter.
 
 **Say this**
@@ -59,7 +59,7 @@ Meet Elena Martinez. She recently changed banks, could not complete her online d
 
 ### Explore the portal and the online obstacle
 **Click / show / do**
-Show slide 5 — Meet Elena Martinez (approximately 45 seconds). Switch to the portal. Select Benefits & payments; show benefit summary and payment history. Select Direct deposit (or Manage direct deposit); point to the prepared additional-verification notice.
+Show slide 5 — Meet Elena Martinez (approximately 45 seconds). Switch to the portal. Select Direct deposit (or Manage direct deposit); point to the additional-verification notice. Then select Benefits & payments in the left navigation; highlight the $1,875 monthly benefit, October 21, 2026 last displayed payment and November 18, 2026 next scheduled payment.
 
 **Say this**
 This is where Elena can review information and attempt to manage her payment destination. When the online process needs additional verification, she can seek assistance without having to navigate away from the service context.
@@ -71,7 +71,7 @@ This is where Elena can review information and attempt to manage her payment des
 Use the prepared portal notice or slide 17 if portal rendering is unavailable.
 
 **Close & Transition · say this**
-What we’re looking at here is Elena’s my Social Security portal. It provides a self-service experience where she can review her benefits, payment history, direct deposit information and communications, as well as access assistance when needed. In Elena’s case, her online direct deposit change requires additional verification, and she has also reported a missing payment. Let’s now explore how conversational AI can help her begin that conversation by phone.
+What we’re looking at here is Elena’s my Social Security portal. She can review her benefits, payment history, direct deposit information and communications, and get assistance when needed. Her primary concern is that her online direct deposit change requires additional verification. [Select Benefits & payments in the left navigation.] In addition, Elena has another concern. Her monthly benefit is $1,875, and the last payment displayed is October 21, 2026. Her next scheduled payment is shown as November 18, 2026, which she reports has not arrived. We now understand both concerns: the direct deposit change and the missing payment. We do not yet know whether they are connected. Let’s see how conversational AI can assist her by phone.
 
 ## Stage 1A · Voice with Sam — Phase 03 / 12 · 04:30–08:30 · 4 min
 **Screen:** Telephone or rehearsed voice preview
