@@ -71,7 +71,7 @@ This is where Elena can review information and attempt to manage her payment des
 Use the prepared portal notice or slide 17 if portal rendering is unavailable.
 
 **Close & Transition · say this**
-Elena’s experience highlights two distinct concerns that need to be understood before we can determine the appropriate next steps. Let’s hear how she can begin that conversation by phone.
+What we’re looking at here is Elena’s my Social Security portal. It provides a self-service experience where she can review her benefits, payment history, direct deposit information and communications, as well as access assistance when needed. In Elena’s case, her online direct deposit change requires additional verification, and she has also reported a missing payment. Let’s now explore how conversational AI can help her begin that conversation by phone.
 
 ## Stage 1A · Voice with Sam — Phase 03 / 12 · 04:30–08:30 · 4 min
 **Screen:** Telephone or rehearsed voice preview
