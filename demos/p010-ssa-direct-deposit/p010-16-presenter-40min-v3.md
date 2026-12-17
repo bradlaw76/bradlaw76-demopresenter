@@ -30,7 +30,7 @@ Open the demo portal, Contact Center, previously populated Elena Case in a separ
 **Owner:** Lead presenter.
 
 **Say this**
-Today we will follow one constituent through three connected experiences: engagement, CSR-assisted service, and research and resolution, focusing on direct deposit and a missing payment.
+Today we will follow one constituent through three connected experiences: engagement, CSR-assisted service, and research and resolution. Our primary scenario is CT-07 Direct Deposit; Elena’s reported missing payment is a related concern within that same scenario.
 
 Throughout today's demonstration, you'll see AI working alongside SSA employees, not replacing their professional judgment. AI helps gather information, organize evidence, and recommend next steps. The authorized SSA employee remains accountable for the determination. In a production implementation, those capabilities would operate within established security, authorization, and auditing controls.
 
@@ -343,7 +343,7 @@ Super Six brings the verification requirements into a structured experience with
 **Owner:** Lead presenter.
 
 **Say this**
-When a constituent contacts Social Security about a missing payment, the CSR needs to understand more than just the reason for the call. They need access to the constituent's benefit information, payment history, previous interactions and any outstanding service requests.
+When a constituent contacts Social Security about a direct deposit change (CT-07), the CSR needs to understand more than just the reason for the call. They need access to the constituent's benefit information, payment history, previous interactions and any outstanding service requests.
 
 Rather than requiring the CSR to piece this information together across multiple applications, we're bringing the relevant information into a single workspace.
 
@@ -384,7 +384,7 @@ Say: Before we move into research and specialist collaboration, are there any br
 30–60 seconds, time permitting. Keep the timer running; skip if behind and defer deeper questions to the dedicated discussion. Recover time from optional demonstrations, not the research-to-resolution journey.
 
 **Close & Transition · say this**
-The Case workspace brings relevant information and service classification together without asking the CSR to reconstruct the constituent’s story. Let’s see how the Research Hub guides the CSR toward resolution.
+The Case workspace brings relevant information and service classification together without asking the CSR to reconstruct the constituent’s story. We’ll use the Research Hub first for CT-07 Direct Deposit, then switch to the related missing-payment concern on the same Case.
 
 ## Research Hub — resolve and investigate — Phase 09 / 12 · 22:00–28:00 · 6 min
 **Screen:** SSA Agent Support → SSA Research Hub → Knowledge Center / Research / Human Review
@@ -397,19 +397,19 @@ An experienced CSR may already know which systems to check, which questions to a
 
 By embedding that guidance directly into the workspace, we can help representatives follow a more consistent approach to researching and resolving constituent concerns.
 
-### 1 · Online direct deposit change
+### Primary concern · CT-07 Direct Deposit
 **Click / show / do**
 Open SSA Agent Support → SSA Research Hub → All Topics → 1. Direct deposit destination-change request. Choose the question matching Elena’s additional-verification notice. Briefly point to the corresponding concern and required verification guidance. Return to All Topics.
 
 **Say this**
 Elena tried to update her bank information online, but additional verification was required. The CSR can see guidance for that specific concern. That explains why the online change could not proceed; it does not establish why her payment is missing.
 
-### 2 · Missing payment — select and research
+### SWITCH CONCERN · Missing payment
 **Click / show / do**
 All Topics → 2. Direct deposit & banking → Deposit not received → Missing direct deposit payment → Continue to Resolve. Briefly show 1. Resolve, then select 2. Research. Scroll to the embedded research agent if available and use the initial guidance prompt.
 
 **Say this**
-Now I’m switching concerns, not Cases. The missing payment requires its own investigation. The Research Hub adapts the guidance to that concern; the contextual assistant can help identify evidence gaps and possible next steps.
+Up to this point, we’ve focused on CT-07 Direct Deposit. I’m now switching to Elena’s related missing-payment concern, not a different scenario or Case. The missing payment requires its own investigation. The Research Hub adapts the guidance to that concern; the contextual assistant can help identify evidence gaps and possible next steps.
 
 **Agent prompt 1 — initial guidance**
 > What should I review for a constituent who has not received her expected Social Security payment and was unable to update her direct deposit information online because additional verification was required?
@@ -450,14 +450,14 @@ The cause of the missing payment remains unresolved, so specialist expertise is 
 If the banner says Historical findings; separate concern not researched, return to All Topics and reselect topic 2 → Deposit not received → Missing direct deposit payment. If the agent is unavailable, explain the evidence gaps and continue to the active investigation; use slides 34–41 if needed.
 
 **Close & Transition · say this**
-We’ve addressed the online verification obstacle and separately identified the need for missing-payment research. The same Case remains with the CSR. Let’s see how the existing investigation moves into the payment specialist’s workspace.
+We’ve reviewed the verification requirements for CT-07 Direct Deposit and switched to the related missing-payment investigation. The same Case remains with the CSR. Let’s see how the existing investigation moves into the payment specialist’s workspace.
 
 ## Payment Research Operations — A through G — Phase 10 / 12 · 28:00–34:00 · 6 min
 **Screen:** Research Hub → Human Review → Payment Research Operations
 **Owner:** Lead presenter.
 
 **Say this**
-Not every constituent concern can be resolved during the initial interaction. In some circumstances, additional research or specialized expertise is required.
+We are now following the related missing-payment investigation, still within Elena’s CT-07 Direct Deposit Case. Not every constituent concern can be resolved during the initial interaction. In some circumstances, additional research or specialized expertise is required.
 
 Rather than requiring the CSR to reconstruct the situation for another employee, the research request carries forward the relevant Case context, the question that needs to be answered and the information already collected.
 
@@ -611,7 +611,7 @@ The CSR can prepare a response based on the recorded findings, not an unsupporte
 Open Review & Resolution. Point to the case brief, remaining checklist and resolution fields. Confirm whether the Case is ready to resolve before returning to the conversation.
 
 **Say this**
-The investigation, follow-up and Case disposition are different milestones. The CSR determines when the matter is ready for appropriate resolution.
+We’re now back to the full CT-07 Direct Deposit Case, reviewing both the banking-change requirements and the related missing-payment findings separately. The investigation, follow-up and Case disposition are different milestones. The CSR determines when the matter is ready for appropriate resolution.
 
 ### Complete the service interaction
 **Action (green)**
