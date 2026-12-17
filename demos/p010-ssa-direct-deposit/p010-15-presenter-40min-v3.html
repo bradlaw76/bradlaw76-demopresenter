@@ -724,6 +724,20 @@ groups.forEach((group,i)=>{
     }
   }
 });
+// Present narration before its companion action, only after stable edit-profile
+// IDs and pristine export references have been assigned in the original order.
+// Moving existing nodes preserves all edit handlers, saved text and copy prompts.
+for(const body of document.querySelectorAll(".step > .stepbody")){
+  for(const narration of [...body.querySelectorAll(":scope > p.step-say")]){
+    const narrationLabel=narration.previousElementSibling;
+    const action=narrationLabel?.previousElementSibling;
+    const actionLabel=action?.previousElementSibling;
+    if(narrationLabel?.matches(".eyebrow")&&action?.matches("p:not(.step-say)")&&actionLabel?.matches(".eyebrow")){
+      body.insertBefore(narrationLabel,actionLabel);
+      body.insertBefore(narration,actionLabel);
+    }
+  }
+}
 function beginEdit(info){
   if(activeEdit){status("Save or cancel the current section first.");return}
   if(info.group.classList.contains("is-collapsed")){
